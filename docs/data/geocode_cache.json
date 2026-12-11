@@ -6,7 +6,9 @@
   "220 66 11 kv hebbal": null,
   "66 11kvs s urdigere": null,
   "aimangala": null,
+  "arshinaghatta": null,
   "baddihalli": null,
+  "balenahally": null,
   "banashankari 3rd stage arehalli": null,
   "beladhara": null,
   "bellavi": null,
@@ -15,6 +17,7 @@
     "lat": 12.92071,
     "lon": 77.67733
   },
+  "bharamasagara": null,
   "brigade orchade": null,
   "byandana halli": null,
   "bylakonena halli": null,
@@ -25,6 +28,8 @@
   "c t kere": null,
   "changavara": null,
   "chikkagollarahatti": null,
+  "chitradurga": null,
+  "chitrahalli": null,
   "devnahalli": null,
   "doddasarangi": null,
   "existing nrs db pura - vijayapura sc line": null,
@@ -33,12 +38,16 @@
     "lat": 12.99524,
     "lon": 77.47828
   },
+  "godabanahalu": null,
   "gowribidanur": null,
   "hagalawadi": null,
   "hangal": null,
   "harohalli line-1 bay at somanahalli": null,
+  "hd pura": null,
   "heggere": null,
   "hennurroad": null,
+  "hireguntanuru": null,
+  "holalkere": null,
   "hulimangala": {
     "lat": 12.8227,
     "lon": 77.64954
@@ -75,11 +84,16 @@
     "lat": 12.98456,
     "lon": 77.45405
   },
+  "madanayakanahalli": {
+    "lat": 13.05925,
+    "lon": 77.46151
+  },
   "masabul masabalu": null,
   "mathighatta gate": null,
   "melekote": null,
   "mussbevinahalli": null,
   "nagasamudra": null,
+  "pandarahally": null,
   "pillagumpa": null,
   "pipeline industrial area": {
     "lat": 13.04443,
@@ -103,11 +117,13 @@
     "lat": 12.86009,
     "lon": 77.78614
   },
+  "sas guttur": null,
   "seegehalli": {
     "lat": 13.01648,
     "lon": 77.71748
   },
   "shoba apartment": null,
+  "sirigere": null,
   "somalapura": {
     "lat": 12.9686,
     "lon": 77.86124
@@ -135,12 +151,14 @@
     "lat": 13.01553,
     "lon": 77.55513
   },
+  "turuvanur": null,
   "turuvekere": null,
   "ungra": null,
   "vaddarahalli": {
     "lat": 12.75222,
     "lon": 77.52708
   },
+  "vijapura": null,
   "widia": {
     "lat": 13.05119,
     "lon": 77.50731
