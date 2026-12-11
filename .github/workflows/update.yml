@@ -1,11 +1,12 @@
 name: Update BESCOM Outage Schedules
 
 on:
-  schedule:
-    # Primary daily run at 19:00 IST (13:30 UTC) + morning catch-up at 08:00 IST (02:30 UTC)
-    # (0 Gemini calls when already up to date; automatically resumes partial/failed runs)
-    - cron: "30 13 * * *"
-    - cron: "30 2 * * *"
+  # Note: Scheduled cron on GitHub's US-hosted runners is paused by default because
+  # bescom.karnataka.gov.in (NIC) may time out / geo-block non-India datacenter IPs.
+  # Uncomment below if running via an India-accessible runner or proxy.
+  # schedule:
+  #   - cron: "30 13 * * *"
+  #   - cron: "30 2 * * *"
   workflow_dispatch:
     inputs:
       skip_web_search:
