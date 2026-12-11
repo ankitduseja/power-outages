@@ -74,11 +74,11 @@ class TestArchiverAndRollingWindows(unittest.TestCase):
             self.assertEqual(analytics["totals"]["total_hours"], 18.0)
 
             # 4. Rolling all.ics keeps only last 14 days + upcoming (1 event)
-            all_ics = (docs / "feeds/all.ics").read_text(encoding="utf-8")
+            all_ics = (docs / "feeds/in/bengaluru/all.ics").read_text(encoding="utf-8")
             self.assertEqual(all_ics.count("BEGIN:VEVENT"), 1)
 
             # 5. Zero-404 guarantee: old Malleshwaram substation STILL has a valid empty .ics file!
-            old_sub_ics = docs / "feeds/substation/66-11kv-malleshwaram-muss.ics"
+            old_sub_ics = docs / "feeds/in/bengaluru/station/malleshwaram.ics"
             self.assertTrue(old_sub_ics.exists())
             old_sub_text = old_sub_ics.read_text(encoding="utf-8")
             self.assertIn("BEGIN:VCALENDAR", old_sub_text)

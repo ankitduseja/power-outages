@@ -1109,7 +1109,7 @@
             <line x1="8" y1="2" x2="8" y2="6"></line>
             <line x1="3" y1="10" x2="21" y2="10"></line>
           </svg>
-          <span>Subscribe (.ics)</span>
+          <span id="toggleSubscribeLabel">Subscribe (.ics)</span>
         </button>
         <button type="button" class="btn ghost" id="toggleFiltersBtn">Filters ▾</button>
       </div>
@@ -1119,8 +1119,8 @@
     <section class="panel drawer" id="subscribeDrawer">
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
         <div>
-          <strong id="feedLabel">All BESCOM Scheduled Outages</strong>
-          <div class="meta">Subscribe once to get automatic phone/Home Assistant reminders</div>
+          <strong id="feedLabel">All Bengaluru Outages</strong>
+          <div class="meta" id="feedSubtitle">Search your area above to get a calendar for only your power station</div>
         </div>
         <div class="btn-row">
           <button type="button" class="btn" id="gcalBtn" style="display:none"><span id="gcalBtnText">Add to Google Calendar</span></button>
@@ -1370,27 +1370,75 @@
       const subs = state.index.substations || [];
       const exact = subs.find((x) => x.slug === st.slug || x.name.toLowerCase() === st.name.toLowerCase());
       if (exact) return exact;
-      const core = st.name.toLowerCase().replace(/220\/66\/11|220\/66|66\/11|220|66|kv|muss|r\/s|s\/s|substation|station/g, "").trim();
-      if (core.length >= 4) return subs.find((x) => x.name.toLowerCase().includes(core));
+      const core = cleanPlaceKey(st.name).toLowerCase();
+      if (core.length >= 4) {
+        return subs.find((x) => {
+          const xc = cleanPlaceKey(x.name).toLowerCase();
+          return xc === core || hasWholeWord(xc, core) || hasWholeWord(core, xc);
+        }) || null;
+      }
       return null;
     }
 
+    function shortStationLabel(name) {
+      const cleaned = String(name || "")
+        .replace(/\b(?:400|220|110|66|33|11)(?:\/(?:220|110|66|33|11)){0,2}\s*kv\b/gi, "")
+        .replace(/\b(?:muss|r\/s|s\/s|gis|sub\s*-?\s*station|receiving\s+station|station)\b/gi, "")
+        .replace(/\s+/g, " ")
+        .trim();
+      return cleaned.length >= 3 ? cleaned : (name || "Station");
+    }
+
     function currentFeed() {
+      const regionPath = state.index.region_path || "in/bengaluru";
+      const stationPrefix = state.index.station_feed_prefix || `feeds/${regionPath}/station/`;
+
+      if (state.selectedStation) {
+        const st = state.selectedStation;
+        const idxHit = matchStationToFeed(st);
+        const icsPath = st.ics_path || (idxHit && idxHit.ics_path) || `${stationPrefix}${st.slug}.ics`;
+        const areaNote = state.selectedAreaLabel ? `Serving ${state.selectedAreaLabel} · ` : "";
+        return {
+          label: `Station Calendar: ${st.name}`,
+          shortLabel: shortStationLabel(st.name),
+          subtitle: `${areaNote}Only outages for this power station (including official upstream 220 kV alerts)`,
+          path: icsPath,
+          filtered: true,
+        };
+      }
       const sub = $("substationSelect").value;
       if (sub) {
         const hit = state.index.substations.find((x) => x.slug === sub);
-        if (hit) return { label: `Substation: ${hit.name}`, path: hit.ics_path, filtered: true };
+        if (hit) {
+          return {
+            label: `Station Calendar: ${hit.name}`,
+            shortLabel: shortStationLabel(hit.name),
+            subtitle: "Only outages for this power station (including official upstream 220 kV alerts)",
+            path: hit.ics_path,
+            filtered: true,
+          };
+        }
       }
       const div = $("divisionSelect").value;
       if (div) {
         const hit = state.index.divisions.find((x) => x.slug === div);
-        if (hit) return { label: `Division: ${hit.name}`, path: hit.ics_path, filtered: true };
+        if (hit) {
+          return {
+            label: `Division Calendar: ${hit.name}`,
+            shortLabel: hit.name,
+            subtitle: "All scheduled power cuts in this BESCOM division",
+            path: hit.ics_path,
+            filtered: true,
+          };
+        }
       }
-      if (state.selectedStation) {
-        const idxHit = matchStationToFeed(state.selectedStation);
-        if (idxHit) return { label: `Substation: ${idxHit.name}`, path: idxHit.ics_path, filtered: true };
-      }
-      return { label: "All BESCOM Scheduled Outages", path: state.index.all_ics_path || "feeds/all.ics", filtered: false };
+      return {
+        label: "All Bengaluru Outages",
+        shortLabel: "",
+        subtitle: "Search your area above to get a calendar for only your power station",
+        path: state.index.all_ics_path || `feeds/${regionPath}/all.ics`,
+        filtered: false,
+      };
     }
 
     function updateSubscribeBox() {
@@ -1401,10 +1449,24 @@
       const isIOS = state.detectedOS === "ios";
 
       $("feedLabel").textContent = feed.label;
+      if ($("feedSubtitle")) $("feedSubtitle").textContent = feed.subtitle;
       $("feedUrl").textContent = absUrl;
       $("webcalBtn").href = webcalUrl;
       $("downloadIcsBtn").href = absUrl;
-      $("downloadIcsBtn").setAttribute("download", feed.path.split("/").pop() || "bescom-outages.ics");
+      $("downloadIcsBtn").setAttribute("download", feed.path.split("/").pop() || "power-outages.ics");
+
+      const subToggleBtn = $("toggleSubscribeBtn");
+      const subToggleLbl = $("toggleSubscribeLabel");
+      if (subToggleBtn && subToggleLbl) {
+        if (feed.filtered && feed.shortLabel) {
+          subToggleBtn.className = "btn";
+          const clipped = feed.shortLabel.length > 18 ? feed.shortLabel.slice(0, 17) + "…" : feed.shortLabel;
+          subToggleLbl.textContent = `Subscribe: ${clipped}`;
+        } else {
+          subToggleBtn.className = "btn secondary";
+          subToggleLbl.textContent = "Subscribe (.ics)";
+        }
+      }
 
       if (isAndroid) {
         // Android has no native webcal:// handler; use Google Calendar + Download .ics instead
@@ -1590,6 +1652,7 @@
 
         rightBtns = `
           <div class="btn-row">
+            <button type="button" class="btn" id="bannerSubscribeBtn">Subscribe (.ics)</button>
             <span class="volt-pill">${escapeHtml(st.voltage || "66/11 kV")}</span>
             ${st.lat != null ? `<button type="button" class="btn secondary" id="showStationMapBtn">Map</button>` : ""}
             <button type="button" class="btn secondary" id="toggleStationDetailsBtn">${state.stationDetailsOpen ? "Hide grid ▴" : "Grid details ▾"}</button>
@@ -1626,6 +1689,14 @@
         ${detailsHtml}
       `;
 
+      const subBannerBtn = $("bannerSubscribeBtn");
+      if (subBannerBtn) {
+        subBannerBtn.addEventListener("click", () => {
+          $("subscribeDrawer").classList.add("open");
+          updateSubscribeBox();
+          $("subscribeDrawer").scrollIntoView({ behavior: "smooth", block: "nearest" });
+        });
+      }
       const detBtn = $("toggleStationDetailsBtn");
       if (detBtn) {
         detBtn.addEventListener("click", () => {
@@ -2469,6 +2540,37 @@
     }
 
     /* ---------------- OUTAGE VIEWS WITH LIVE NOW GRAPH MARKER ---------------- */
+    function eventMatchesSelectedStation(ev, st, q) {
+      const hay = [
+        ev.station, ev.division, ev.zone, ev.circle, ev.reason, ev.source_label,
+        ...(ev.substations || []), ...(ev.areas || []), ...(ev.feeders || []),
+      ].join(" ").toLowerCase();
+      if (q && hay.includes(q)) return true;
+
+      const stationTexts = [ev.station, ...(ev.substations || [])].map((x) => cleanPlaceKey(x).toLowerCase()).filter(Boolean);
+      const targetCores = new Set([cleanPlaceKey(st.name).toLowerCase(), (st.slug || "").replace(/-/g, " ")]);
+      for (const al of st.aliases || []) {
+        const c = cleanPlaceKey(al).toLowerCase();
+        if (c.length >= 3) targetCores.add(c);
+      }
+      if (st.upstream_station && String(st.upstream_source || "").toLowerCase() === "official") {
+        const uc = cleanPlaceKey(st.upstream_station).toLowerCase();
+        if (uc.length >= 3) targetCores.add(uc);
+      }
+
+      for (const sText of stationTexts) {
+        for (const tc of targetCores) {
+          if (tc.length < 3) continue;
+          if (sText === tc || (tc.length >= 4 && (hasWholeWord(sText, tc) || hasWholeWord(tc, sText)))) return true;
+        }
+      }
+      for (const area of ev.areas || []) {
+        const al = String(area).trim().toLowerCase();
+        if ((st.areas || []).some((a) => String(a).trim().toLowerCase() === al)) return true;
+      }
+      return false;
+    }
+
     function getFilteredEvents() {
       const q = $("searchInput").value.trim().toLowerCase();
       const divSlug = $("divisionSelect").value;
@@ -2476,7 +2578,8 @@
       const now = nowISTInfo();
 
       const divName = (state.index.divisions.find((d) => d.slug === divSlug) || {}).name || "";
-      const subName = (state.index.substations.find((s) => s.slug === subSlug) || {}).name || "";
+      const subObj = state.index.substations.find((s) => s.slug === subSlug) || null;
+      const subName = (subObj && subObj.name) || "";
 
       const list = state.events.filter((ev) => {
         if (state.timeFilter === "upcoming" && (ev.end_date || ev.date) < now.ymd) return false;
@@ -2487,9 +2590,13 @@
           if (!types.has(state.srcFilter)) return false;
         }
         if (divName && (ev.division || "").toLowerCase() !== divName.toLowerCase()) return false;
+        if (state.selectedStation) {
+          return eventMatchesSelectedStation(ev, state.selectedStation, q);
+        }
         if (subName) {
-          const allSubs = [ev.station, ...(ev.substations || [])].map((x) => String(x).toLowerCase());
-          if (!allSubs.includes(subName.toLowerCase())) return false;
+          const subCore = cleanPlaceKey(subName).toLowerCase();
+          const allSubs = [ev.station, ...(ev.substations || [])].map((x) => cleanPlaceKey(x).toLowerCase());
+          if (!allSubs.some((x) => x === subCore || (subCore.length >= 4 && hasWholeWord(x, subCore)))) return false;
         }
         if (q) {
           const hay = [

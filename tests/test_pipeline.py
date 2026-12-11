@@ -163,8 +163,8 @@ class TestPipeline(unittest.TestCase):
             indira = [e for e in all_data["events"] if "Indiranagar" in e["station"]][0]
             self.assertIn("+ News", indira["source_label"])
             self.assertEqual(len(indira["sources"]), 2)
-            self.assertTrue((docs / "feeds/substation/66-11kv-indiranagar-muss.ics").exists())
-            self.assertTrue((docs / "feeds/substation/66-11kv-hsr-layout.ics").exists())
+            self.assertTrue((docs / "feeds/in/bengaluru/station/indiranagar.ics").exists())
+            self.assertTrue((docs / "feeds/in/bengaluru/station/hsr-layout.ics").exists())
 
             # Run 2: same file hash -> 0 portal Gemini calls (skip_web_search=True -> 0 total)
             c2 = _MockGeminiClient(portal_events=[portal_ev], web_events=[])

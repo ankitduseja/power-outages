@@ -42,8 +42,8 @@
     "Fallback discovery failed for https://bescom.karnataka.gov.in/sitemap/en: HTTPSConnectionPool(host='bescom.karnataka.gov.in', port=443): Max retries exceeded with url: /sitemap/en (Caused by ConnectTimeoutError(<HTTPSConnection(host='bescom.karnataka.gov.in', port=443) at 0x7ab56df89df0>, 'Connection to bescom.karnataka.gov.in timed out. (connect timeout=25)'))",
     "Fallback discovery failed for https://bescom.karnataka.gov.in/english: HTTPSConnectionPool(host='bescom.karnataka.gov.in', port=443): Max retries exceeded with url: /english (Caused by ConnectTimeoutError(<HTTPSConnection(host='bescom.karnataka.gov.in', port=443) at 0x7ab56df8a7b0>, 'Connection to bescom.karnataka.gov.in timed out. (connect timeout=25)'))"
   ],
-  "total_events": 277,
-  "total_archived_events": 279,
+  "total_events": 276,
+  "total_archived_events": 278,
   "archived_months": 2,
   "upcoming_events": 1
 }

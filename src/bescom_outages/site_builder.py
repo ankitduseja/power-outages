@@ -11,8 +11,9 @@ from pathlib import Path
 from typing import Any
 
 from .archiver import compute_analytics, filter_rolling_window, update_monthly_archives
-from .ics_builder import build_ics, group_events_for_feeds
-from .models import OutageEvent, now_ist, now_utc_iso
+from .ics_builder import build_ics, group_events_for_canonical_feeds
+from .models import DEFAULT_CITY, DEFAULT_COUNTRY, OutageEvent, now_ist, now_utc_iso, slugify
+from .station_directory import canonicalize_station_directory
 
 DEFAULT_HOT_PAST_DAYS = 30
 DEFAULT_ICS_PAST_DAYS = 14
@@ -118,23 +119,54 @@ def write_site_artifacts(
     hot_past_days: int = DEFAULT_HOT_PAST_DAYS,
     ics_past_days: int = DEFAULT_ICS_PAST_DAYS,
     geocode_missing: bool = False,
+    country: str = DEFAULT_COUNTRY,
+    city: str = DEFAULT_CITY,
 ) -> dict[str, Any]:
-    """Write tiered JSON datasets (hot + monthly archive + analytics), status.json, and rolling .ics feeds.
+    """Write tiered JSON datasets (hot + monthly archive + analytics), status.json, and region-scoped .ics feeds.
 
-    Key guarantee: Every division/substation ever seen across archives keeps a valid .ics file
-    (even an empty ~300-byte VCALENDAR when 0 cuts fall in the rolling window) so existing
-    calendar subscriptions in Google Calendar, Apple Calendar, and Home Assistant never 404.
+    Feed URL layout (multi-country / multi-city ready):
+      feeds/<country>/<city>/all.ics
+      feeds/<country>/<city>/station/<canonical-slug>.ics
+      feeds/<country>/<city>/division/<slug>.ics
+
+    Key guarantee: Every canonical station in stations.json AND every station/division ever seen
+    across archives keeps a valid .ics file (even an empty ~300-byte VCALENDAR when 0 cuts fall
+    in the rolling window) so calendar subscriptions never 404.
     """
+    country_slug = slugify(country)
+    city_slug = slugify(city)
+    region_rel = f"{country_slug}/{city_slug}"
+
     data_dir = docs_dir / "data"
     archive_dir = data_dir / "archive"
     feeds_dir = docs_dir / "feeds"
-    div_dir = feeds_dir / "division"
-    sub_dir = feeds_dir / "substation"
-    for d in (data_dir, archive_dir, feeds_dir, div_dir, sub_dir):
+    region_feeds_dir = feeds_dir / country_slug / city_slug
+    div_dir = region_feeds_dir / "division"
+    station_dir = region_feeds_dir / "station"
+    for d in (data_dir, archive_dir, feeds_dir, region_feeds_dir, div_dir, station_dir):
         d.mkdir(parents=True, exist_ok=True)
 
     generated_at = now_utc_iso()
     today_ymd = now_ist().strftime("%Y-%m-%d")
+
+    # 0. Load & canonicalize station directory (if present) so every station gets a permanent .ics feed
+    stations_path = data_dir / "stations.json"
+    station_directory: list[dict[str, Any]] = []
+    if stations_path.exists():
+        st_doc = load_json(stations_path, {})
+        raw_stations = st_doc.get("stations") if isinstance(st_doc, dict) else []
+        if isinstance(raw_stations, list) and raw_stations:
+            station_directory = canonicalize_station_directory(
+                raw_stations, country=country_slug, city=city_slug
+            )
+            st_doc["country"] = country_slug
+            st_doc["city"] = city_slug
+            st_doc["region_path"] = region_rel
+            st_doc["station_count"] = len(station_directory)
+            st_doc["geo_located_count"] = sum(1 for s in station_directory if s.get("lat") is not None)
+            st_doc["stations"] = station_directory
+            write_json(stations_path, st_doc)
+    dir_slugs = {s["slug"]: s for s in station_directory}
 
     # 1. Permanently archive all events by YYYY-MM and compute lightweight analytics.json
     all_historical, archive_index = update_monthly_archives(archive_dir, events)
@@ -151,6 +183,9 @@ def write_site_artifacts(
         data_dir / "all.json",
         {
             "generated_at_utc": generated_at,
+            "country": country_slug,
+            "city": city_slug,
+            "region_path": region_rel,
             "window_past_days": hot_past_days,
             "event_count": len(hot_events),
             "upcoming_count": upcoming_count,
@@ -162,15 +197,15 @@ def write_site_artifacts(
     # 3. Rolling window for lean .ics feeds (default: last 14 days + all upcoming)
     ics_events = filter_rolling_window(all_historical, past_days=ics_past_days)
 
-    # Group BOTH all-time (so known feeds never 404) and rolling ICS events
-    hist_divs, hist_subs = group_events_for_feeds(all_historical)
-    ics_divs, ics_subs = group_events_for_feeds(ics_events)
-    hot_divs, hot_subs = group_events_for_feeds(hot_events)
+    # Group all-time + rolling ICS + hot events against canonical stations (with upstream 220 kV & area routing)
+    hist_divs, hist_stations = group_events_for_canonical_feeds(all_historical, station_directory)
+    ics_divs, ics_stations = group_events_for_canonical_feeds(ics_events, station_directory)
+    hot_divs, hot_stations = group_events_for_canonical_feeds(hot_events, station_directory)
 
-    (feeds_dir / "all.ics").write_text(
-        build_ics(ics_events, "BESCOM Scheduled Power Outages (All)"),
-        encoding="utf-8",
-    )
+    all_ics_content = build_ics(ics_events, f"BESCOM Scheduled Power Outages ({city_slug.title()} - All)")
+    (region_feeds_dir / "all.ics").write_text(all_ics_content, encoding="utf-8")
+    # Keep root feeds/all.ics synced for top-level compatibility
+    (feeds_dir / "all.ics").write_text(all_ics_content, encoding="utf-8")
 
     div_index: list[dict[str, Any]] = []
     for slug, (label, hist_evs) in sorted(hist_divs.items(), key=lambda x: x[1][0].lower()):
@@ -188,21 +223,33 @@ def write_site_artifacts(
                 "event_count": len(active_hot_evs),
                 "total_archived_count": len(hist_evs),
                 "upcoming_count": sum(1 for e in active_hot_evs if (e.end_date or e.date) >= today_ymd),
-                "ics_path": f"feeds/division/{fname}",
+                "ics_path": f"feeds/{region_rel}/division/{fname}",
             }
         )
 
     sub_index: list[dict[str, Any]] = []
-    for slug, (label, hist_evs) in sorted(hist_subs.items(), key=lambda x: x[1][0].lower()):
+    for slug, (label, hist_evs, _hist_up) in sorted(hist_stations.items(), key=lambda x: x[1][0].lower()):
         fname = f"{slug}.ics"
-        active_ics_evs = ics_subs[slug][1] if slug in ics_subs else []
-        active_hot_evs = hot_subs[slug][1] if slug in hot_subs else []
-        (sub_dir / fname).write_text(
-            build_ics(active_ics_evs, f"BESCOM Power Outages - {label}"),
+        active_ics_evs, active_ics_up = (
+            (ics_stations[slug][1], ics_stations[slug][2]) if slug in ics_stations else ([], set())
+        )
+        active_hot_evs = hot_stations[slug][1] if slug in hot_stations else []
+        (station_dir / fname).write_text(
+            build_ics(
+                active_ics_evs,
+                f"BESCOM Power Outages - {label}",
+                upstream_event_ids=active_ics_up,
+            ),
             encoding="utf-8",
         )
         sub_areas: list[str] = []
         seen_a: set[str] = set()
+        if slug in dir_slugs:
+            for a in dir_slugs[slug].get("areas") or []:
+                k = str(a).lower()
+                if k not in seen_a:
+                    seen_a.add(k)
+                    sub_areas.append(str(a))
         for e in hist_evs:
             for a in e.areas:
                 k = a.lower()
@@ -213,17 +260,23 @@ def write_site_artifacts(
             {
                 "slug": slug,
                 "name": label,
+                "in_directory": slug in dir_slugs,
                 "event_count": len(active_hot_evs),
                 "total_archived_count": len(hist_evs),
                 "upcoming_count": sum(1 for e in active_hot_evs if (e.end_date or e.date) >= today_ymd),
-                "ics_path": f"feeds/substation/{fname}",
+                "ics_path": f"feeds/{region_rel}/station/{fname}",
                 "areas": sub_areas[:30],
             }
         )
 
     index_payload = {
         "generated_at_utc": generated_at,
-        "all_ics_path": "feeds/all.ics",
+        "country": country_slug,
+        "city": city_slug,
+        "region_path": region_rel,
+        "all_ics_path": f"feeds/{region_rel}/all.ics",
+        "station_feed_prefix": f"feeds/{region_rel}/station/",
+        "division_feed_prefix": f"feeds/{region_rel}/division/",
         "hot_window_past_days": hot_past_days,
         "ics_window_past_days": ics_past_days,
         "archive_index_path": "data/archive/index.json",

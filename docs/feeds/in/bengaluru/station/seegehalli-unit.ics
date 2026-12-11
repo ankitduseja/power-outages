@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BESCOM Outages Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BESCOM Power Outages - Seegehalli unit
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-10_seegehalli-unit_0700@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261210T070000
+DTEND;TZID=Asia/Kolkata:20261210T180000
+SUMMARY:Power Cut: Seegehalli unit [News / Press]
+DESCRIPTION:Source: News (oneindia.com)\nSource Link: News (oneindia.com) (
+ Bangalore Power Cut Today - Bescom Power Cut In Bengaluru) - https://www.o
+ neindia.com/power-cut-bengaluru-292.html\nStation: Seegehalli unit\nSubsta
+ tions: Seegehalli unit\nReason: routine work
+LOCATION:Seegehalli unit
+URL:https://www.oneindia.com/power-cut-bengaluru-292.html
+CATEGORIES:BESCOM,Power Outage,News / Press
+END:VEVENT
+END:VCALENDAR

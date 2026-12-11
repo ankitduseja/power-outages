@@ -1,38 +1,15 @@
 {
   "generated_at_utc": "2026-12-10T11:51:10Z",
-  "station_count": 191,
-  "geo_located_count": 134,
+  "station_count": 183,
+  "geo_located_count": 130,
   "sources": [
     "Official BESCOM/KPTCL Line Clear Schedules",
     "OpenStreetMap (power=substation, Bengaluru)"
   ],
   "stations": [
     {
-      "name": "(1)220kV KIADB HP line 1&2 and (2) Haraluru Muddenahalli line 1&2 from 400/220 kV DHP station,(3) 220kV Bus1,Bus2 & Transfer Bus",
-      "slug": "1-220kv-kiadb-hp-line-1-2-and-2-haraluru-muddenahalli-line-1-2-from-400-220-kv-dhp-station-3-220kv-bus1-bus2-transfer-bus",
-      "voltage": "220 kV",
-      "zone": "BRAZ",
-      "circle": "BRC",
-      "division": "Hosakote ,Nandagudi,Devanahalli",
-      "kptcl_circle": "BRAZ",
-      "kptcl_division": "400kV Devanahalli HW park",
-      "peak_load_mw": "",
-      "capacity_mva": "",
-      "feeders": [],
-      "areas": [],
-      "downstream_stations": [],
-      "upstream_station": "",
-      "upstream_source": "",
-      "operator": "KPTCL / BESCOM",
-      "lat": null,
-      "lon": null,
-      "sources": [
-        "BESCOM Official Line Clear"
-      ]
-    },
-    {
       "name": "220 Khodays glass factory station",
-      "slug": "220-khodays-glass-factory-station",
+      "slug": "khodays-glass-factory",
       "voltage": "220/66 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -60,11 +37,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/khodays-glass-factory.ics",
+      "aliases": [
+        "220 Khodays glass factory station"
       ]
     },
     {
       "name": "220/33kV GIS Sub Station, Central Silk Board",
-      "slug": "220-33kv-gis-sub-station-central-silk-board",
+      "slug": "central-silk-board",
       "voltage": "220/33 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -85,11 +68,17 @@
       "lon": 77.62457,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/central-silk-board.ics",
+      "aliases": [
+        "220/33kV GIS Sub Station, Central Silk Board"
       ]
     },
     {
       "name": "220/66/11 kV Nagarabhavi",
-      "slug": "220-66-11-kv-nagarabhavi",
+      "slug": "nagarabhavi",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ North",
       "circle": "North",
@@ -110,11 +99,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nagarabhavi.ics",
+      "aliases": [
+        "220/66/11 kV Nagarabhavi"
       ]
     },
     {
       "name": "220/66/11 kV NRS R/s station",
-      "slug": "220-66-11-kv-nrs-r-s-station",
+      "slug": "nrs",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ NORTH & BMAZ SOUTH",
       "circle": "West and North",
@@ -146,11 +141,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nrs.ics",
+      "aliases": [
+        "220/66/11 kV NRS R/s station"
       ]
     },
     {
       "name": "220/66/11kV Dabaspete",
-      "slug": "220-66-11kv-dabaspete",
+      "slug": "dabaspete",
       "voltage": "220/66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -189,11 +190,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/dabaspete.ics",
+      "aliases": [
+        "220/66/11kV Dabaspete"
       ]
     },
     {
       "name": "220/66/11kV GIS Brindavanaand",
-      "slug": "220-66-11kv-gis-brindavanaand",
+      "slug": "brindavanaand",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ North",
       "circle": "BMAZ North",
@@ -213,11 +220,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/brindavanaand.ics",
+      "aliases": [
+        "220/66/11kV GIS Brindavanaand"
       ]
     },
     {
       "name": "220/66/11KV HAL R/S",
-      "slug": "220-66-11kv-hal-r-s",
+      "slug": "hal",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ NORTH & BMAZ SOUTH",
       "circle": "South and East",
@@ -251,11 +264,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/hal.ics",
+      "aliases": [
+        "220/66/11KV HAL R/S"
       ]
     },
     {
       "name": "220/66/11kV Haralur Muddenahalli Receiving Station",
-      "slug": "220-66-11kv-haralur-muddenahalli-receiving-station",
+      "slug": "haralur-muddenahalli",
       "voltage": "220/66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -278,11 +297,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/haralur-muddenahalli.ics",
+      "aliases": [
+        "220/66/11kV Haralur Muddenahalli Receiving Station"
       ]
     },
     {
       "name": "220/66/11kv Hebbal",
-      "slug": "220-66-11kv-hebbal",
+      "slug": "hebbal",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "North",
@@ -340,24 +365,31 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/hebbal.ics",
+      "aliases": [
+        "220/66/11kv Hebbal"
       ]
     },
     {
       "name": "220/66/11kV HSR Layout R/s",
-      "slug": "220-66-11kv-hsr-layout-r-s",
+      "slug": "hsr-layout",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ South",
       "circle": "South",
       "division": "HSR Layout",
       "kptcl_circle": "Tr(Op) South Circle",
       "kptcl_division": "HSR Layout",
-      "peak_load_mw": "",
+      "peak_load_mw": "13 MW",
       "capacity_mva": "150MVA",
       "feeders": [
         "HSR F5",
         "F25",
         "F23",
-        "F26"
+        "F26",
+        "All 11 kV feeders"
       ],
       "areas": [
         "Bommanahalli",
@@ -378,45 +410,18 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
-      ]
-    },
-    {
-      "name": "220/66/11kV HSR Layout R/s (66/11kV side only)",
-      "slug": "220-66-11kv-hsr-layout-r-s-66-11kv-side-only",
-      "voltage": "220/66/11 kV",
-      "zone": "BMAZ SOUTH",
-      "circle": "South",
-      "division": "HSR Layout",
-      "kptcl_circle": "Tr(Op) South Circle",
-      "kptcl_division": "HSR Layout",
-      "peak_load_mw": "13 MW",
-      "capacity_mva": "31.5MVA",
-      "feeders": [
-        "All 11 kV feeders"
       ],
-      "areas": [
-        "Bommanahalli",
-        "HSR Layout",
-        "Kudulu",
-        "Jakkasandra",
-        "Kaikondanahalli",
-        "Somasundarapalya",
-        "Hosapalya",
-        "Koramanagala"
-      ],
-      "downstream_stations": [],
-      "upstream_station": "",
-      "upstream_source": "",
-      "operator": "KPTCL / BESCOM",
-      "lat": null,
-      "lon": null,
-      "sources": [
-        "BESCOM Official Line Clear"
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/hsr-layout.ics",
+      "aliases": [
+        "220/66/11kV HSR Layout R/s",
+        "220/66/11kV HSR Layout R/s (66/11kV side only)"
       ]
     },
     {
       "name": "220/66/11kV ITI GIS station",
-      "slug": "220-66-11kv-iti-gis-station",
+      "slug": "iti",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "East",
@@ -453,11 +458,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/iti.ics",
+      "aliases": [
+        "220/66/11kV ITI GIS station"
       ]
     },
     {
       "name": "220/66/11kV KIADB R/S",
-      "slug": "220-66-11kv-kiadb-r-s",
+      "slug": "kiadb",
       "voltage": "220/66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -486,11 +497,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kiadb.ics",
+      "aliases": [
+        "220/66/11kV KIADB R/S"
       ]
     },
     {
       "name": "220/66/11kV KORAMANGALA R/s",
-      "slug": "220-66-11kv-koramangala-r-s",
+      "slug": "koramangala",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ South",
       "circle": "South",
@@ -538,11 +555,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/koramangala.ics",
+      "aliases": [
+        "220/66/11kV KORAMANGALA R/s"
       ]
     },
     {
-      "name": "220/66/11kV Manyatha Tech Park GIS Station.",
-      "slug": "220-66-11kv-manyatha-tech-park-gis-station",
+      "name": "220/66/11kV Manyatha Tech Park GIS Station",
+      "slug": "manyatha-tech-park",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "North",
@@ -561,11 +584,18 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/manyatha-tech-park.ics",
+      "aliases": [
+        "220/66/11kV Manyatha Tech Park GIS Station.",
+        "220/66/11kV Manyatha Tech Park GIS Station"
       ]
     },
     {
       "name": "220/66/11kV NIMHANS R/s",
-      "slug": "220-66-11kv-nimhans-r-s",
+      "slug": "nimhans",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -597,11 +627,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nimhans.ics",
+      "aliases": [
+        "220/66/11kV NIMHANS R/s"
       ]
     },
     {
       "name": "220/66/11KV RS Naganathapura",
-      "slug": "220-66-11kv-rs-naganathapura",
+      "slug": "rs-naganathapura",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -649,11 +685,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/rs-naganathapura.ics",
+      "aliases": [
+        "220/66/11KV RS Naganathapura"
       ]
     },
     {
       "name": "220/66/11kV SRS Peenya",
-      "slug": "220-66-11kv-srs-peenya",
+      "slug": "srs-peenya",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "BMAZ NORTH",
@@ -693,11 +735,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/srs-peenya.ics",
+      "aliases": [
+        "220/66/11kV SRS Peenya"
       ]
     },
     {
       "name": "220/66/kV Keonics Out door GIS stations",
-      "slug": "220-66-kv-keonics-out-door-gis-stations",
+      "slug": "220-66-kv-keonics-out-door-stations",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -720,39 +768,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
-      ]
-    },
-    {
-      "name": "220k BIAL-Hoodi Line and 220kV Devanahalli-Haralur Muddenahalli Line 1 and 2",
-      "slug": "220k-bial-hoodi-line-and-220kv-devanahalli-haralur-muddenahalli-line-1-and-2",
-      "voltage": "400/220/66 kV",
-      "zone": "BRAZ",
-      "circle": "BRC",
-      "division": "Haralur",
-      "kptcl_circle": "BMAZ",
-      "kptcl_division": "KPTCL",
-      "peak_load_mw": "",
-      "capacity_mva": "",
-      "feeders": [
-        "All 11 kV feeders"
       ],
-      "areas": [
-        "Haralur"
-      ],
-      "downstream_stations": [],
-      "upstream_station": "",
-      "upstream_source": "",
-      "operator": "KPTCL / BESCOM",
-      "lat": 12.9952,
-      "lon": 77.71167,
-      "sources": [
-        "BESCOM Official Line Clear",
-        "OpenStreetMap"
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/220-66-kv-keonics-out-door-stations.ics",
+      "aliases": [
+        "220/66/kV Keonics Out door GIS stations"
       ]
     },
     {
       "name": "220KV BAIL BEGUR (220KV NRS Dbpura)",
-      "slug": "220kv-bail-begur-220kv-nrs-dbpura",
+      "slug": "bail-begur-nrs-dbpura",
       "voltage": "220 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -773,11 +799,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bail-begur-nrs-dbpura.ics",
+      "aliases": [
+        "220KV BAIL BEGUR (220KV NRS Dbpura)"
       ]
     },
     {
       "name": "220kV BIAL and downstream stations",
-      "slug": "220kv-bial-and-downstream-stations",
+      "slug": "bial",
       "voltage": "220/66 kV",
       "zone": "BRAZ",
       "circle": "BRAZ",
@@ -808,11 +840,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bial.ics",
+      "aliases": [
+        "220kV BIAL and downstream stations"
       ]
     },
     {
       "name": "220kV KIADB HP & Downstream stations",
-      "slug": "220kv-kiadb-hp-downstream-stations",
+      "slug": "kiadb-hp",
       "voltage": "220 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -833,11 +871,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kiadb-hp.ics",
+      "aliases": [
+        "220kV KIADB HP & Downstream stations"
       ]
     },
     {
       "name": "220KV Nelamangala Line-2 Bay (220KV NRS Dbpura)",
-      "slug": "220kv-nelamangala-line-2-bay-220kv-nrs-dbpura",
+      "slug": "nelamangala-bay-nrs-dbpura",
       "voltage": "220 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -858,41 +902,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
-      ]
-    },
-    {
-      "name": "66/11 kV Bevoor, Sankalagere, Dashavara and Vandaraguppe",
-      "slug": "66-11-kv-bevoor-sankalagere-dashavara-and-vandaraguppe",
-      "voltage": "66/11 kV",
-      "zone": "BRAZ",
-      "circle": "BRC",
-      "division": "Devanahalli",
-      "kptcl_circle": "BRAZ",
-      "kptcl_division": "DBPura",
-      "peak_load_mw": "55 MW",
-      "capacity_mva": "",
-      "feeders": [
-        "100MVA Power Transformer-2 NRS DBPura"
       ],
-      "areas": [
-        "Devanahalli",
-        "Brigade Orchids",
-        "Kundana and Tubgere sorrounding areas",
-        "AFTL IPP"
-      ],
-      "downstream_stations": [],
-      "upstream_station": "",
-      "upstream_source": "",
-      "operator": "KPTCL / BESCOM",
-      "lat": null,
-      "lon": null,
-      "sources": [
-        "BESCOM Official Line Clear"
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nelamangala-bay-nrs-dbpura.ics",
+      "aliases": [
+        "220KV Nelamangala Line-2 Bay (220KV NRS Dbpura)"
       ]
     },
     {
       "name": "66/11 kV Kengeri satellite Town station",
-      "slug": "66-11-kv-kengeri-satellite-town-station",
+      "slug": "kengeri-satellite-town",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH & BMAZ SOUTH",
       "circle": "East,West,South",
@@ -913,11 +933,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kengeri-satellite-town.ics",
+      "aliases": [
+        "66/11 kV Kengeri satellite Town station"
       ]
     },
     {
       "name": "66/11 kv Mathikere sub station",
-      "slug": "66-11-kv-mathikere-sub-station",
+      "slug": "mathikere",
       "voltage": "66/11 kV",
       "zone": "BMAZ North",
       "circle": "BMAZ NORTH",
@@ -958,11 +984,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/mathikere.ics",
+      "aliases": [
+        "66/11 kv Mathikere sub station"
       ]
     },
     {
       "name": "66/11 kV Nandini Layout Substation",
-      "slug": "66-11-kv-nandini-layout-substation",
+      "slug": "nandini-layout",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -983,11 +1015,17 @@
       "lon": 77.5382,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nandini-layout.ics",
+      "aliases": [
+        "66/11 kV Nandini Layout Substation"
       ]
     },
     {
       "name": "66/11 kV REMCO GIS station",
-      "slug": "66-11-kv-remco-gis-station",
+      "slug": "remco",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "North West",
@@ -1019,11 +1057,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/remco.ics",
+      "aliases": [
+        "66/11 kV REMCO GIS station"
       ]
     },
     {
       "name": "66/11 kV Shoba Indra prastha Station",
-      "slug": "66-11-kv-shoba-indra-prastha-station",
+      "slug": "shoba-indra-prastha",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH & BMAZ SOUTH",
       "circle": "North, West",
@@ -1051,11 +1095,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/shoba-indra-prastha.ics",
+      "aliases": [
+        "66/11 kV Shoba Indra prastha Station"
       ]
     },
     {
       "name": "66/11 kV Srigandhakaval MUSS",
-      "slug": "66-11-kv-srigandhakaval-muss",
+      "slug": "srigandhakaval",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "North",
@@ -1087,11 +1137,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/srigandhakaval.ics",
+      "aliases": [
+        "66/11 kV Srigandhakaval MUSS"
       ]
     },
     {
       "name": "66/11 kV Telecom Layout station",
-      "slug": "66-11-kv-telecom-layout-station",
+      "slug": "telecom-layout",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH & BMAZ SOUTH",
       "circle": "West and North",
@@ -1120,11 +1176,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/telecom-layout.ics",
+      "aliases": [
+        "66/11 kV Telecom Layout station"
       ]
     },
     {
       "name": "66/11 kV Victoria Station",
-      "slug": "66-11-kv-victoria-station",
+      "slug": "victoria",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH & BMAZ SOUTH",
       "circle": "West, East and South Circle",
@@ -1172,11 +1234,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/victoria.ics",
+      "aliases": [
+        "66/11 kV Victoria Station"
       ]
     },
     {
       "name": "66/11 kV Vidhanasoudha Station",
-      "slug": "66-11-kv-vidhanasoudha-station",
+      "slug": "vidhanasoudha",
       "voltage": "66/11 kV",
       "zone": "BMAZ North",
       "circle": "East and North Circle",
@@ -1199,11 +1267,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/vidhanasoudha.ics",
+      "aliases": [
+        "66/11 kV Vidhanasoudha Station"
       ]
     },
     {
       "name": "66/11kv Abbigere",
-      "slug": "66-11kv-abbigere",
+      "slug": "abbigere",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "North",
@@ -1236,11 +1310,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/abbigere.ics",
+      "aliases": [
+        "66/11kv Abbigere"
       ]
     },
     {
       "name": "66/11kV Alur",
-      "slug": "66-11kv-alur",
+      "slug": "alur",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -1267,11 +1347,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/alur.ics",
+      "aliases": [
+        "66/11kV Alur"
       ]
     },
     {
       "name": "66/11kV Apparel park S/S",
-      "slug": "66-11kv-apparel-park-s-s",
+      "slug": "apparel-park",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -1295,11 +1381,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/apparel-park.ics",
+      "aliases": [
+        "66/11kV Apparel park S/S"
       ]
     },
     {
       "name": "66/11kV Arehalli",
-      "slug": "66-11kv-arehalli",
+      "slug": "arehalli",
       "voltage": "66/11 kV",
       "zone": "BMAZ South",
       "circle": "South",
@@ -1328,11 +1420,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/arehalli.ics",
+      "aliases": [
+        "66/11kV Arehalli"
       ]
     },
     {
       "name": "66/11kV Attur Yelahanka sub station",
-      "slug": "66-11kv-attur-yelahanka-sub-station",
+      "slug": "attur-yelahanka",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "North",
@@ -1377,11 +1475,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/attur-yelahanka.ics",
+      "aliases": [
+        "66/11kV Attur Yelahanka sub station"
       ]
     },
     {
       "name": "66/11kV Austin Town S/s",
-      "slug": "66-11kv-austin-town-s-s",
+      "slug": "austin-town",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH & BMAZ SOUTH",
       "circle": "South and East",
@@ -1430,11 +1534,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/austin-town.ics",
+      "aliases": [
+        "66/11kV Austin Town S/s"
       ]
     },
     {
       "name": "66/11kV Averahalli",
-      "slug": "66-11kv-averahalli",
+      "slug": "averahalli",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -1476,11 +1586,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/averahalli.ics",
+      "aliases": [
+        "66/11kV Averahalli"
       ]
     },
     {
       "name": "66/11KV Bagmane Tech Muss",
-      "slug": "66-11kv-bagmane-tech-muss",
+      "slug": "bagmane-tech",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH & BMAZ SOUTH",
       "circle": "South and East",
@@ -1505,11 +1621,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bagmane-tech.ics",
+      "aliases": [
+        "66/11KV Bagmane Tech Muss"
       ]
     },
     {
       "name": "66/11kV Banaswadi Station",
-      "slug": "66-11kv-banaswadi-station",
+      "slug": "banaswadi",
       "voltage": "66/11 kV",
       "zone": "BMAZ",
       "circle": "EAST",
@@ -1557,11 +1679,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/banaswadi.ics",
+      "aliases": [
+        "66/11kV Banaswadi Station"
       ]
     },
     {
       "name": "66/11kV Bannerghatta station",
-      "slug": "66-11kv-bannerghatta-station",
+      "slug": "bannerghatta",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "BMAZ South/BRAZ",
@@ -1596,11 +1724,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bannerghatta.ics",
+      "aliases": [
+        "66/11kV Bannerghatta station"
       ]
     },
     {
       "name": "66/11kV Bharathiyacity",
-      "slug": "66-11kv-bharathiyacity",
+      "slug": "bharathiyacity",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "North",
@@ -1638,11 +1772,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bharathiyacity.ics",
+      "aliases": [
+        "66/11kV Bharathiyacity"
       ]
     },
     {
       "name": "66/11KV BTM Layout",
-      "slug": "66-11kv-btm-layout",
+      "slug": "btm-layout",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -1672,11 +1812,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/btm-layout.ics",
+      "aliases": [
+        "66/11KV BTM Layout"
       ]
     },
     {
       "name": "66/11kv Byadarahalli",
-      "slug": "66-11kv-byadarahalli",
+      "slug": "byadarahalli",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "West",
@@ -1703,11 +1849,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/byadarahalli.ics",
+      "aliases": [
+        "66/11kv Byadarahalli"
       ]
     },
     {
       "name": "66/11kV Byatarayanapura",
-      "slug": "66-11kv-byatarayanapura",
+      "slug": "byatarayanapura",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "North",
@@ -1747,11 +1899,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/byatarayanapura.ics",
+      "aliases": [
+        "66/11kV Byatarayanapura"
       ]
     },
     {
       "name": "66/11kV Cessna sub-stationnaformer 1 & 2",
-      "slug": "66-11kv-cessna-sub-stationnaformer-1-2",
+      "slug": "cessna-sub-stationnaformer-1-2",
       "voltage": "66/11 kV",
       "zone": "BMAZ South",
       "circle": "South",
@@ -1783,11 +1941,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/cessna-sub-stationnaformer-1-2.ics",
+      "aliases": [
+        "66/11kV Cessna sub-stationnaformer 1 & 2"
       ]
     },
     {
       "name": "66/11kV Devarabisanahalli S/s",
-      "slug": "66-11kv-devarabisanahalli-s-s",
+      "slug": "devarabisanahalli",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -1825,11 +1989,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/devarabisanahalli.ics",
+      "aliases": [
+        "66/11kV Devarabisanahalli S/s"
       ]
     },
     {
       "name": "66/11kV DLF(Annabel)",
-      "slug": "66-11kv-dlf-annabel",
+      "slug": "dlf-annabel",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -1852,11 +2022,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/dlf-annabel.ics",
+      "aliases": [
+        "66/11kV DLF(Annabel)"
       ]
     },
     {
       "name": "66/11kV Electronic City Ph-2 Sec-1 (Velankani) S/s",
-      "slug": "66-11kv-electronic-city-ph-2-sec-1-velankani-s-s",
+      "slug": "electronic-city-ph-2-sec-1-velankani",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -1885,11 +2061,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/electronic-city-ph-2-sec-1-velankani.ics",
+      "aliases": [
+        "66/11kV Electronic City Ph-2 Sec-1 (Velankani) S/s"
       ]
     },
     {
       "name": "66/11kv Elita Promonade muss",
-      "slug": "66-11kv-elita-promonade-muss",
+      "slug": "elita-promonade",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -1915,11 +2097,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/elita-promonade.ics",
+      "aliases": [
+        "66/11kv Elita Promonade muss"
       ]
     },
     {
       "name": "66/11KV Exora Business Muss",
-      "slug": "66-11kv-exora-business-muss",
+      "slug": "exora-business",
       "voltage": "220/66 kV",
       "zone": "BMAZ South",
       "circle": "South",
@@ -1955,11 +2143,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/exora-business.ics",
+      "aliases": [
+        "66/11KV Exora Business Muss"
       ]
     },
     {
       "name": "66/11KV Gokula",
-      "slug": "66-11kv-gokula",
+      "slug": "gokula",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "North",
@@ -2003,11 +2197,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/gokula.ics",
+      "aliases": [
+        "66/11KV Gokula"
       ]
     },
     {
       "name": "66/11kV GTP S/s",
-      "slug": "66-11kv-gtp-s-s",
+      "slug": "gtp",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -2034,11 +2234,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/gtp.ics",
+      "aliases": [
+        "66/11kV GTP S/s"
       ]
     },
     {
       "name": "66/11kV HBR Layout S/s",
-      "slug": "66-11kv-hbr-layout-s-s",
+      "slug": "hbr-layout",
       "voltage": "220/66/11 kV",
       "zone": "BMAZ North",
       "circle": "East Circle",
@@ -2079,11 +2285,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/hbr-layout.ics",
+      "aliases": [
+        "66/11kV HBR Layout S/s"
       ]
     },
     {
       "name": "66/11kV IISC",
-      "slug": "66-11kv-iisc",
+      "slug": "iisc",
       "voltage": "66/11 kV",
       "zone": "BMAZ North",
       "circle": "North",
@@ -2127,11 +2339,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/iisc.ics",
+      "aliases": [
+        "66/11kV IISC"
       ]
     },
     {
       "name": "66/11kV ISKCON",
-      "slug": "66-11kv-iskcon",
+      "slug": "iskcon",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -2162,11 +2380,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/iskcon.ics",
+      "aliases": [
+        "66/11kV ISKCON"
       ]
     },
     {
       "name": "66/11kV Jayadeva S/s",
-      "slug": "66-11kv-jayadeva-s-s",
+      "slug": "jayadeva",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -2207,11 +2431,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/jayadeva.ics",
+      "aliases": [
+        "66/11kV Jayadeva S/s"
       ]
     },
     {
       "name": "66/11kV K & C Valley MUSS",
-      "slug": "66-11kv-k-c-valley-muss",
+      "slug": "k-c-valley",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -2237,11 +2467,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/k-c-valley.ics",
+      "aliases": [
+        "66/11kV K & C Valley MUSS"
       ]
     },
     {
       "name": "66/11kV Kadubisanahalli MUSS",
-      "slug": "66-11kv-kadubisanahalli-muss",
+      "slug": "kadubisanahalli",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -2275,11 +2511,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kadubisanahalli.ics",
+      "aliases": [
+        "66/11kV Kadubisanahalli MUSS"
       ]
     },
     {
       "name": "66/11KV Kadugodi/66KV I/C & O/G lines and& 2",
-      "slug": "66-11kv-kadugodi-66kv-i-c-o-g-lines-and-2",
+      "slug": "kadugodi-i-c-o-g-lines-and-2",
       "voltage": "66/11 kV",
       "zone": "BMAZ North",
       "circle": "East",
@@ -2299,11 +2541,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kadugodi-i-c-o-g-lines-and-2.ics",
+      "aliases": [
+        "66/11KV Kadugodi/66KV I/C & O/G lines and& 2"
       ]
     },
     {
       "name": "66/11kV Kanaswadi S/S",
-      "slug": "66-11kv-kanaswadi-s-s",
+      "slug": "kanaswadi",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC Kengeri",
@@ -2341,11 +2589,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kanaswadi.ics",
+      "aliases": [
+        "66/11kV Kanaswadi S/S"
       ]
     },
     {
       "name": "66/11kV KATIGENAHALLI GIS",
-      "slug": "66-11kv-katigenahalli-gis",
+      "slug": "katigenahalli",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "EAST",
@@ -2376,11 +2630,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/katigenahalli.ics",
+      "aliases": [
+        "66/11kV KATIGENAHALLI GIS"
       ]
     },
     {
       "name": "66/11Kv KHB Colony s/s",
-      "slug": "66-11kv-khb-colony-s-s",
+      "slug": "khb-colony",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "North",
@@ -2422,11 +2682,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/khb-colony.ics",
+      "aliases": [
+        "66/11Kv KHB Colony s/s"
       ]
     },
     {
       "name": "66/11kV Kumbalagodu",
-      "slug": "66-11kv-kumbalagodu",
+      "slug": "kumbalagodu",
       "voltage": "220/66 kV",
       "zone": "BMAZ SOUTH",
       "circle": "BMAZ West",
@@ -2468,11 +2734,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kumbalagodu.ics",
+      "aliases": [
+        "66/11kV Kumbalagodu"
       ]
     },
     {
       "name": "66/11kV MUSS Nelagedaranahalli",
-      "slug": "66-11kv-muss-nelagedaranahalli",
+      "slug": "nelagedaranahalli",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "BMAZ NORTH",
@@ -2507,11 +2779,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nelagedaranahalli.ics",
+      "aliases": [
+        "66/11kV MUSS Nelagedaranahalli"
       ]
     },
     {
       "name": "66/11kV MUSS Welcast",
-      "slug": "66-11kv-muss-welcast",
+      "slug": "welcast",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "BMAZ NORTH",
@@ -2541,11 +2819,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/welcast.ics",
+      "aliases": [
+        "66/11kV MUSS Welcast"
       ]
     },
     {
       "name": "66/11kV Nandini L/o MUSS",
-      "slug": "66-11kv-nandini-l-o-muss",
+      "slug": "nandini-l-o",
       "voltage": "66/11 kV",
       "zone": "BMAZ North",
       "circle": "North",
@@ -2589,11 +2873,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nandini-l-o.ics",
+      "aliases": [
+        "66/11kV Nandini L/o MUSS"
       ]
     },
     {
       "name": "66/11kV National College GIS",
-      "slug": "66-11kv-national-college-gis",
+      "slug": "national-college",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -2626,11 +2916,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/national-college.ics",
+      "aliases": [
+        "66/11kV National College GIS"
       ]
     },
     {
       "name": "66/11kV Nelamangala",
-      "slug": "66-11kv-nelamangala",
+      "slug": "nelamangala",
       "voltage": "400/220/66 kV",
       "zone": "BRAZ",
       "circle": "South Circle",
@@ -2650,11 +2946,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nelamangala.ics",
+      "aliases": [
+        "66/11kV Nelamangala"
       ]
     },
     {
       "name": "66/11kV Platinumcity",
-      "slug": "66-11kv-platinumcity",
+      "slug": "platinumcity",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "North",
@@ -2689,11 +2991,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/platinumcity.ics",
+      "aliases": [
+        "66/11kV Platinumcity"
       ]
     },
     {
       "name": "66/11kV Pottery Road MUSS",
-      "slug": "66-11kv-pottery-road-muss",
+      "slug": "pottery-road",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "EAST",
@@ -2731,11 +3039,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/pottery-road.ics",
+      "aliases": [
+        "66/11kV Pottery Road MUSS"
       ]
     },
     {
       "name": "66/11kV Prestige Falcon City Substation",
-      "slug": "66-11kv-prestige-falcon-city-substation",
+      "slug": "prestige-falcon-city",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -2758,11 +3072,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/prestige-falcon-city.ics",
+      "aliases": [
+        "66/11kV Prestige Falcon City Substation"
       ]
     },
     {
       "name": "66/11kV Prestige jindal City",
-      "slug": "66-11kv-prestige-jindal-city",
+      "slug": "prestige-jindal-city",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRAZ",
@@ -2791,11 +3111,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/prestige-jindal-city.ics",
+      "aliases": [
+        "66/11kV Prestige jindal City"
       ]
     },
     {
       "name": "66/11kV Provident",
-      "slug": "66-11kv-provident",
+      "slug": "provident",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "BMAZ West",
@@ -2819,11 +3145,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/provident.ics",
+      "aliases": [
+        "66/11kV Provident"
       ]
     },
     {
       "name": "66/11kV PURVANKARA MUSS",
-      "slug": "66-11kv-purvankara-muss",
+      "slug": "purvankara",
       "voltage": "66/11 kV",
       "zone": "BMAZ NORTH",
       "circle": "EAST",
@@ -2862,11 +3194,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/purvankara.ics",
+      "aliases": [
+        "66/11kV PURVANKARA MUSS"
       ]
     },
     {
       "name": "66/11kV Rajankunte",
-      "slug": "66-11kv-rajankunte",
+      "slug": "rajankunte",
       "voltage": "66/11 kV",
       "zone": "BMAZ North",
       "circle": "North",
@@ -2892,11 +3230,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/rajankunte.ics",
+      "aliases": [
+        "66/11kV Rajankunte"
       ]
     },
     {
       "name": "66/11kV RMV",
-      "slug": "66-11kv-rmv",
+      "slug": "rmv",
       "voltage": "66/11 kV",
       "zone": "BMAZ North",
       "circle": "North",
@@ -2942,11 +3286,17 @@
       "sources": [
         "BESCOM Official Line Clear",
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/rmv.ics",
+      "aliases": [
+        "66/11kV RMV"
       ]
     },
     {
       "name": "66/11kV S/s Brigade Orchade",
-      "slug": "66-11kv-s-s-brigade-orchade",
+      "slug": "brigade-orchade",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC Kengeri",
@@ -2977,11 +3327,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/brigade-orchade.ics",
+      "aliases": [
+        "66/11kV S/s Brigade Orchade"
       ]
     },
     {
       "name": "66/11kV S/s D.Cross",
-      "slug": "66-11kv-s-s-d-cross",
+      "slug": "d-cross",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -3008,11 +3364,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/d-cross.ics",
+      "aliases": [
+        "66/11kV S/s D.Cross"
       ]
     },
     {
       "name": "66/11kV S/s Devnahalli",
-      "slug": "66-11kv-s-s-devnahalli",
+      "slug": "devnahalli",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC Kengeri",
@@ -3037,11 +3399,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/devnahalli.ics",
+      "aliases": [
+        "66/11kV S/s Devnahalli"
       ]
     },
     {
       "name": "66/11kV S/s Doddabelavangala",
-      "slug": "66-11kv-s-s-doddabelavangala",
+      "slug": "doddabelavangala",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -3080,11 +3448,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/doddabelavangala.ics",
+      "aliases": [
+        "66/11kV S/s Doddabelavangala"
       ]
     },
     {
       "name": "66/11kV S/s Gundamgere",
-      "slug": "66-11kv-s-s-gundamgere",
+      "slug": "gundamgere",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -3105,11 +3479,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/gundamgere.ics",
+      "aliases": [
+        "66/11kV S/s Gundamgere"
       ]
     },
     {
       "name": "66/11kV S/s Gundamgerre",
-      "slug": "66-11kv-s-s-gundamgerre",
+      "slug": "gundamgerre",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC Kengeri",
@@ -3145,11 +3525,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/gundamgerre.ics",
+      "aliases": [
+        "66/11kV S/s Gundamgerre"
       ]
     },
     {
       "name": "66/11kV S/s Kundanna",
-      "slug": "66-11kv-s-s-kundanna",
+      "slug": "kundanna",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC Kengeri",
@@ -3185,11 +3571,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kundanna.ics",
+      "aliases": [
+        "66/11kV S/s Kundanna"
       ]
     },
     {
       "name": "66/11kV S/s Saslu",
-      "slug": "66-11kv-s-s-saslu",
+      "slug": "saslu",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -3219,11 +3611,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/saslu.ics",
+      "aliases": [
+        "66/11kV S/s Saslu"
       ]
     },
     {
       "name": "66/11kV S/s Tubagere",
-      "slug": "66-11kv-s-s-tubagere",
+      "slug": "tubagere",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC Kengeri",
@@ -3247,11 +3645,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/tubagere.ics",
+      "aliases": [
+        "66/11kV S/s Tubagere"
       ]
     },
     {
       "name": "66/11kV S/s Vijaypura & Jangamkotte",
-      "slug": "66-11kv-s-s-vijaypura-jangamkotte",
+      "slug": "vijaypura-jangamkotte",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC Kengeri",
@@ -3276,11 +3680,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/vijaypura-jangamkotte.ics",
+      "aliases": [
+        "66/11kV S/s Vijaypura & Jangamkotte"
       ]
     },
     {
       "name": "66/11kV Sarakki Sub-Station",
-      "slug": "66-11kv-sarakki-sub-station",
+      "slug": "sarakki",
       "voltage": "66/11 kV",
       "zone": "BMAZ SOUTH",
       "circle": "South",
@@ -3323,11 +3733,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/sarakki.ics",
+      "aliases": [
+        "66/11kV Sarakki Sub-Station"
       ]
     },
     {
       "name": "66/11kV T.Begur",
-      "slug": "66-11kv-t-begur",
+      "slug": "t-begur",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -3350,11 +3766,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/t-begur.ics",
+      "aliases": [
+        "66/11kV T.Begur"
       ]
     },
     {
       "name": "66/11kV Thyamagondlu",
-      "slug": "66-11kv-thyamagondlu",
+      "slug": "thyamagondlu",
       "voltage": "66/11 kV",
       "zone": "BRAZ",
       "circle": "BRC",
@@ -3375,11 +3797,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/thyamagondlu.ics",
+      "aliases": [
+        "66/11kV Thyamagondlu"
       ]
     },
     {
       "name": "66/11kV WIDIA Sub Station",
-      "slug": "66-11kv-widia-sub-station",
+      "slug": "widia",
       "voltage": "66/11 kV",
       "zone": "BMAZ North",
       "circle": "BMAZ North",
@@ -3411,70 +3839,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
-      ]
-    },
-    {
-      "name": "66kV Adu-Line 1 & Adu-Line 2, 2xansformers at 66/11kV Leelaventure station",
-      "slug": "66kv-adu-line-1-adu-line-2-2xansformers-at-66-11kv-leelaventure-station",
-      "voltage": "66 kV",
-      "zone": "BMAZ NORTH & BMAZ SOUTH",
-      "circle": "East",
-      "division": "Indirangara",
-      "kptcl_circle": "Tr(Op) South Circle",
-      "kptcl_division": "TL and SS Div Hoody",
-      "peak_load_mw": "",
-      "capacity_mva": "2×20MVA",
-      "feeders": [
-        "All 11 kV feeders",
-        "F1",
-        "F3",
-        "F2",
-        "F5",
-        "F6",
-        "F7",
-        "F8",
-        "F9",
-        "F10",
-        "F12",
-        "F14"
       ],
-      "areas": [],
-      "downstream_stations": [],
-      "upstream_station": "",
-      "upstream_source": "",
-      "operator": "KPTCL / BESCOM",
-      "lat": null,
-      "lon": null,
-      "sources": [
-        "BESCOM Official Line Clear"
-      ]
-    },
-    {
-      "name": "A Station",
-      "slug": "a-station",
-      "voltage": "220 kV",
-      "zone": "Bengaluru",
-      "circle": "",
-      "division": "",
-      "kptcl_circle": "",
-      "kptcl_division": "",
-      "peak_load_mw": "",
-      "capacity_mva": "",
-      "feeders": [],
-      "areas": [],
-      "downstream_stations": [],
-      "upstream_station": "",
-      "upstream_source": "",
-      "operator": "KPTCL",
-      "lat": 12.9829,
-      "lon": 77.5754,
-      "sources": [
-        "OpenStreetMap"
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/widia.ics",
+      "aliases": [
+        "66/11kV WIDIA Sub Station"
       ]
     },
     {
       "name": "AIR SPT Substation",
-      "slug": "air-spt-substation",
+      "slug": "air-spt",
       "voltage": "66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -3495,11 +3870,17 @@
       "lon": 77.48914,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/air-spt.ics",
+      "aliases": [
+        "AIR SPT Substation"
       ]
     },
     {
       "name": "Anjanapura Substation",
-      "slug": "anjanapura-substation",
+      "slug": "anjanapura",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -3520,6 +3901,12 @@
       "lon": 77.5557,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/anjanapura.ics",
+      "aliases": [
+        "Anjanapura Substation"
       ]
     },
     {
@@ -3545,29 +3932,12 @@
       "lon": 77.74357,
       "sources": [
         "OpenStreetMap"
-      ]
-    },
-    {
-      "name": "B Station",
-      "slug": "b-station",
-      "voltage": "66 kV",
-      "zone": "Bengaluru",
-      "circle": "",
-      "division": "",
-      "kptcl_circle": "",
-      "kptcl_division": "",
-      "peak_load_mw": "",
-      "capacity_mva": "",
-      "feeders": [],
-      "areas": [],
-      "downstream_stations": [],
-      "upstream_station": "220/66/11kV KORAMANGALA R/s",
-      "upstream_source": "nearest_220kv (3.6 km)",
-      "operator": "KPTCL",
-      "lat": 12.97403,
-      "lon": 77.61376,
-      "sources": [
-        "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/attibele.ics",
+      "aliases": [
+        "Attibele"
       ]
     },
     {
@@ -3593,6 +3963,12 @@
       "lon": 77.69385,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bagmane-wtc.ics",
+      "aliases": [
+        "Bagmane WTC"
       ]
     },
     {
@@ -3618,6 +3994,12 @@
       "lon": 77.53875,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/banashankari.ics",
+      "aliases": [
+        "Banashankari"
       ]
     },
     {
@@ -3641,6 +4023,12 @@
       "lon": 77.56122,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bel.ics",
+      "aliases": [
+        "BEL"
       ]
     },
     {
@@ -3666,11 +4054,17 @@
       "lon": 77.58469,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bg-road.ics",
+      "aliases": [
+        "BG Road"
       ]
     },
     {
       "name": "Bidadi Substation",
-      "slug": "bidadi-substation",
+      "slug": "bidadi",
       "voltage": "400/220 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -3691,6 +4085,12 @@
       "lon": 77.40501,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bidadi.ics",
+      "aliases": [
+        "Bidadi Substation"
       ]
     },
     {
@@ -3716,6 +4116,12 @@
       "lon": 77.66094,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/biocon.ics",
+      "aliases": [
+        "Biocon"
       ]
     },
     {
@@ -3741,11 +4147,17 @@
       "lon": 77.74919,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bmrcl-rss.ics",
+      "aliases": [
+        "BMRCL RSS"
       ]
     },
     {
       "name": "BMTC Substation",
-      "slug": "bmtc-substation",
+      "slug": "bmtc",
       "voltage": "66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -3766,11 +4178,17 @@
       "lon": 77.59405,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bmtc.ics",
+      "aliases": [
+        "BMTC Substation"
       ]
     },
     {
       "name": "Brigade Gateway Substation",
-      "slug": "brigade-gateway-substation",
+      "slug": "brigade-gateway",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -3791,6 +4209,12 @@
       "lon": 77.55551,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/brigade-gateway.ics",
+      "aliases": [
+        "Brigade Gateway Substation"
       ]
     },
     {
@@ -3816,6 +4240,12 @@
       "lon": 77.72243,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/brigade-tech-gardens-brookefield.ics",
+      "aliases": [
+        "Brigade Tech Gardens Brookefield"
       ]
     },
     {
@@ -3841,11 +4271,17 @@
       "lon": 77.73522,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/budigere.ics",
+      "aliases": [
+        "Budigere"
       ]
     },
     {
       "name": "Bylakere 66kV Substation",
-      "slug": "bylakere-66kv-substation",
+      "slug": "bylakere",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -3866,29 +4302,12 @@
       "lon": 77.5202,
       "sources": [
         "OpenStreetMap"
-      ]
-    },
-    {
-      "name": "C Station",
-      "slug": "c-station",
-      "voltage": "66 kV",
-      "zone": "Bengaluru",
-      "circle": "",
-      "division": "",
-      "kptcl_circle": "",
-      "kptcl_division": "",
-      "peak_load_mw": "",
-      "capacity_mva": "",
-      "feeders": [],
-      "areas": [],
-      "downstream_stations": [],
-      "upstream_station": "A Station",
-      "upstream_source": "nearest_220kv (2.8 km)",
-      "operator": "KPTCL",
-      "lat": 12.99236,
-      "lon": 77.59941,
-      "sources": [
-        "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/bylakere.ics",
+      "aliases": [
+        "Bylakere 66kV Substation"
       ]
     },
     {
@@ -3914,6 +4333,12 @@
       "lon": 77.70773,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/chandapura.ics",
+      "aliases": [
+        "Chandapura"
       ]
     },
     {
@@ -3939,6 +4364,12 @@
       "lon": 77.52871,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/chandra-layout.ics",
+      "aliases": [
+        "Chandra Layout"
       ]
     },
     {
@@ -3964,6 +4395,12 @@
       "lon": 77.72947,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/chokkasandra.ics",
+      "aliases": [
+        "Chokkasandra"
       ]
     },
     {
@@ -3989,11 +4426,17 @@
       "lon": 77.5813,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/cpri.ics",
+      "aliases": [
+        "CPRI"
       ]
     },
     {
       "name": "Doddabettahalli 66kV Substation",
-      "slug": "doddabettahalli-66kv-substation",
+      "slug": "doddabettahalli",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4014,11 +4457,17 @@
       "lon": 77.55041,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/doddabettahalli.ics",
+      "aliases": [
+        "Doddabettahalli 66kV Substation"
       ]
     },
     {
       "name": "Domasandra Substation",
-      "slug": "domasandra-substation",
+      "slug": "domasandra",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4039,6 +4488,12 @@
       "lon": 77.73559,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/domasandra.ics",
+      "aliases": [
+        "Domasandra Substation"
       ]
     },
     {
@@ -4064,6 +4519,12 @@
       "lon": 77.60494,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/east-division-compound.ics",
+      "aliases": [
+        "East Division Compound"
       ]
     },
     {
@@ -4089,11 +4550,17 @@
       "lon": 77.82214,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/ekarajapura.ics",
+      "aliases": [
+        "Ekarajapura"
       ]
     },
     {
       "name": "Electric Sub-Station",
-      "slug": "electric-sub-station",
+      "slug": "electric",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4114,6 +4581,12 @@
       "lon": 77.66803,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/electric.ics",
+      "aliases": [
+        "Electric Sub-Station"
       ]
     },
     {
@@ -4139,11 +4612,17 @@
       "lon": 77.67589,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/electronic-city-phase-2.ics",
+      "aliases": [
+        "Electronic City Phase 2"
       ]
     },
     {
       "name": "EPIP Whitefield Substation",
-      "slug": "epip-whitefield-substation",
+      "slug": "epip-whitefield",
       "voltage": "220/66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4164,11 +4643,17 @@
       "lon": 77.71768,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/epip-whitefield.ics",
+      "aliases": [
+        "EPIP Whitefield Substation"
       ]
     },
     {
       "name": "ETV Substation",
-      "slug": "etv-substation",
+      "slug": "etv",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4187,6 +4672,12 @@
       "lon": 77.6907,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/etv.ics",
+      "aliases": [
+        "ETV Substation"
       ]
     },
     {
@@ -4212,11 +4703,17 @@
       "lon": 77.58565,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/federal-moghul.ics",
+      "aliases": [
+        "Federal Moghul"
       ]
     },
     {
       "name": "Golf Links Substation",
-      "slug": "golf-links-substation",
+      "slug": "golf-links",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4237,6 +4734,12 @@
       "lon": 77.64136,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/golf-links.ics",
+      "aliases": [
+        "Golf Links Substation"
       ]
     },
     {
@@ -4262,11 +4765,17 @@
       "lon": 77.76112,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/hagadur.ics",
+      "aliases": [
+        "Hagadur"
       ]
     },
     {
       "name": "Hinduja Ecopolis Substation",
-      "slug": "hinduja-ecopolis-substation",
+      "slug": "hinduja-ecopolis",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4287,6 +4796,12 @@
       "lon": 77.61561,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/hinduja-ecopolis.ics",
+      "aliases": [
+        "Hinduja Ecopolis Substation"
       ]
     },
     {
@@ -4310,6 +4825,12 @@
       "lon": 77.54715,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/hmt.ics",
+      "aliases": [
+        "HMT"
       ]
     },
     {
@@ -4335,11 +4856,17 @@
       "lon": 77.78877,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/hoskote.ics",
+      "aliases": [
+        "Hoskote"
       ]
     },
     {
       "name": "ISRO Layout Substation",
-      "slug": "isro-layout-substation",
+      "slug": "isro-layout",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4360,11 +4887,17 @@
       "lon": 77.55698,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/isro-layout.ics",
+      "aliases": [
+        "ISRO Layout Substation"
       ]
     },
     {
       "name": "ITC Substation",
-      "slug": "itc-substation",
+      "slug": "itc",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4383,6 +4916,12 @@
       "lon": 77.6236,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/itc.ics",
+      "aliases": [
+        "ITC Substation"
       ]
     },
     {
@@ -4408,6 +4947,12 @@
       "lon": 77.73653,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/itpl.ics",
+      "aliases": [
+        "ITPL"
       ]
     },
     {
@@ -4433,11 +4978,17 @@
       "lon": 77.84561,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/jadigenahalli.ics",
+      "aliases": [
+        "Jadigenahalli"
       ]
     },
     {
       "name": "Jayanagar Substation",
-      "slug": "jayanagar-substation",
+      "slug": "jayanagar",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4458,11 +5009,17 @@
       "lon": 77.58336,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/jayanagar.ics",
+      "aliases": [
+        "Jayanagar Substation"
       ]
     },
     {
       "name": "Jigani Substation",
-      "slug": "jigani-substation",
+      "slug": "jigani",
       "voltage": "220/66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4483,11 +5040,17 @@
       "lon": 77.64488,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/jigani.ics",
+      "aliases": [
+        "Jigani Substation"
       ]
     },
     {
       "name": "Kachamaranahalli Substation",
-      "slug": "kachamaranahalli-substation",
+      "slug": "kachamaranahalli",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4508,11 +5071,17 @@
       "lon": 77.73028,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kachamaranahalli.ics",
+      "aliases": [
+        "Kachamaranahalli Substation"
       ]
     },
     {
       "name": "Kambipura Substation",
-      "slug": "kambipura-substation",
+      "slug": "kambipura",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4533,6 +5102,12 @@
       "lon": 77.45235,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kambipura.ics",
+      "aliases": [
+        "Kambipura Substation"
       ]
     },
     {
@@ -4558,6 +5133,12 @@
       "lon": 77.59168,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kanteerava-stadium.ics",
+      "aliases": [
+        "Kanteerava Stadium"
       ]
     },
     {
@@ -4583,6 +5164,12 @@
       "lon": 77.47466,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kengeri-s-town.ics",
+      "aliases": [
+        "Kengeri S Town"
       ]
     },
     {
@@ -4608,6 +5195,12 @@
       "lon": 77.6634,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/keonic-city.ics",
+      "aliases": [
+        "Keonic City"
       ]
     },
     {
@@ -4633,11 +5226,17 @@
       "lon": 77.57736,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/khb-yelahanka.ics",
+      "aliases": [
+        "KHB Yelahanka"
       ]
     },
     {
       "name": "Kodigehalli Substation",
-      "slug": "kodigehalli-substation",
+      "slug": "kodigehalli",
       "voltage": "66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4658,6 +5257,12 @@
       "lon": 77.4525,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kodigehalli.ics",
+      "aliases": [
+        "Kodigehalli Substation"
       ]
     },
     {
@@ -4683,11 +5288,17 @@
       "lon": 77.75474,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/kondaspura.ics",
+      "aliases": [
+        "Kondaspura"
       ]
     },
     {
       "name": "KPTCL HMT Layout",
-      "slug": "kptcl-hmt-layout",
+      "slug": "hmt-layout",
       "voltage": "66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4708,11 +5319,17 @@
       "lon": 77.50023,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/hmt-layout.ics",
+      "aliases": [
+        "KPTCL HMT Layout"
       ]
     },
     {
       "name": "KPTCL Power substation",
-      "slug": "kptcl-power-substation",
+      "slug": "power",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4733,11 +5350,17 @@
       "lon": 77.67964,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/power.ics",
+      "aliases": [
+        "KPTCL Power substation"
       ]
     },
     {
       "name": "KPTCL Ramanagara Circle",
-      "slug": "kptcl-ramanagara-circle",
+      "slug": "ramanagara-circle",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4758,11 +5381,17 @@
       "lon": 77.52074,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/ramanagara-circle.ics",
+      "aliases": [
+        "KPTCL Ramanagara Circle"
       ]
     },
     {
       "name": "L&T Substation",
-      "slug": "l-t-substation",
+      "slug": "l-t",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4781,11 +5410,17 @@
       "lon": 77.58839,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/l-t.ics",
+      "aliases": [
+        "L&T Substation"
       ]
     },
     {
       "name": "LR Bande Substation",
-      "slug": "lr-bande-substation",
+      "slug": "lr-bande",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4806,6 +5441,12 @@
       "lon": 77.61033,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/lr-bande.ics",
+      "aliases": [
+        "LR Bande Substation"
       ]
     },
     {
@@ -4831,6 +5472,12 @@
       "lon": 77.54829,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/mahalakshmi-layout.ics",
+      "aliases": [
+        "Mahalakshmi Layout"
       ]
     },
     {
@@ -4856,6 +5503,12 @@
       "lon": 77.73394,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/manduru.ics",
+      "aliases": [
+        "Manduru"
       ]
     },
     {
@@ -4881,6 +5534,12 @@
       "lon": 77.61921,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/manyata.ics",
+      "aliases": [
+        "Manyata"
       ]
     },
     {
@@ -4906,6 +5565,12 @@
       "lon": 77.55865,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/mattikere.ics",
+      "aliases": [
+        "Mattikere"
       ]
     },
     {
@@ -4931,11 +5596,17 @@
       "lon": 77.50618,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/mei-layout.ics",
+      "aliases": [
+        "MEI Layout"
       ]
     },
     {
       "name": "MUSS NGEF",
-      "slug": "muss-ngef",
+      "slug": "ngef",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4956,11 +5627,17 @@
       "lon": 77.65783,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/ngef.ics",
+      "aliases": [
+        "MUSS NGEF"
       ]
     },
     {
       "name": "Mylasandra Substation",
-      "slug": "mylasandra-substation",
+      "slug": "mylasandra",
       "voltage": "400/220/66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -4981,11 +5658,17 @@
       "lon": 77.62423,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/mylasandra.ics",
+      "aliases": [
+        "Mylasandra Substation"
       ]
     },
     {
       "name": "Nagarbhavi KPTCL",
-      "slug": "nagarbhavi-kptcl",
+      "slug": "nagarbhavi",
       "voltage": "220 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5006,11 +5689,17 @@
       "lon": 77.51178,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nagarbhavi.ics",
+      "aliases": [
+        "Nagarbhavi KPTCL"
       ]
     },
     {
       "name": "Nandhini Layout Substation",
-      "slug": "nandhini-layout-substation",
+      "slug": "nandhini-layout",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5031,6 +5720,12 @@
       "lon": 77.5382,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nandhini-layout.ics",
+      "aliases": [
+        "Nandhini Layout Substation"
       ]
     },
     {
@@ -5077,11 +5772,17 @@
       "lon": null,
       "sources": [
         "BESCOM Official Line Clear"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/nrs-dbpura.ics",
+      "aliases": [
+        "NRS DBPura"
       ]
     },
     {
       "name": "Padmanabha Nagar Substation",
-      "slug": "padmanabha-nagar-substation",
+      "slug": "padmanabha-nagar",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5102,11 +5803,17 @@
       "lon": 77.56075,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/padmanabha-nagar.ics",
+      "aliases": [
+        "Padmanabha Nagar Substation"
       ]
     },
     {
       "name": "Platinum City Power Station",
-      "slug": "platinum-city-power-station",
+      "slug": "platinum-city-power",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5127,11 +5834,17 @@
       "lon": 77.53148,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/platinum-city-power.ics",
+      "aliases": [
+        "Platinum City Power Station"
       ]
     },
     {
       "name": "Prestige Shantiniketan Substation",
-      "slug": "prestige-shantiniketan-substation",
+      "slug": "prestige-shantiniketan",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5152,11 +5865,17 @@
       "lon": 77.7264,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/prestige-shantiniketan.ics",
+      "aliases": [
+        "Prestige Shantiniketan Substation"
       ]
     },
     {
       "name": "Prestige Tech Forest Substation",
-      "slug": "prestige-tech-forest-substation",
+      "slug": "prestige-tech-forest",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5177,11 +5896,17 @@
       "lon": 77.74761,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/prestige-tech-forest.ics",
+      "aliases": [
+        "Prestige Tech Forest Substation"
       ]
     },
     {
       "name": "Puttenahalli Substation",
-      "slug": "puttenahalli-substation",
+      "slug": "puttenahalli",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5202,11 +5927,17 @@
       "lon": 77.58391,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/puttenahalli.ics",
+      "aliases": [
+        "Puttenahalli Substation"
       ]
     },
     {
       "name": "Raheja Mansion Substation",
-      "slug": "raheja-mansion-substation",
+      "slug": "raheja-mansion",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5227,6 +5958,12 @@
       "lon": 77.62666,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/raheja-mansion.ics",
+      "aliases": [
+        "Raheja Mansion Substation"
       ]
     },
     {
@@ -5252,6 +5989,12 @@
       "lon": 77.52854,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/rajajeshwari-nagar.ics",
+      "aliases": [
+        "Rajajeshwari Nagar"
       ]
     },
     {
@@ -5277,6 +6020,12 @@
       "lon": 77.56641,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/rmv-layout.ics",
+      "aliases": [
+        "RMV Layout"
       ]
     },
     {
@@ -5302,11 +6051,17 @@
       "lon": 77.58205,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/sahakar-nagara.ics",
+      "aliases": [
+        "Sahakar Nagara"
       ]
     },
     {
       "name": "Sarjapur Substation",
-      "slug": "sarjapur-substation",
+      "slug": "sarjapur",
       "voltage": "220/66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5327,11 +6082,17 @@
       "lon": 77.7947,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/sarjapur.ics",
+      "aliases": [
+        "Sarjapur Substation"
       ]
     },
     {
       "name": "Sobha Dream Acres Substation",
-      "slug": "sobha-dream-acres-substation",
+      "slug": "sobha-dream-acres",
       "voltage": "220/66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5352,6 +6113,12 @@
       "lon": 77.7231,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/sobha-dream-acres.ics",
+      "aliases": [
+        "Sobha Dream Acres Substation"
       ]
     },
     {
@@ -5377,11 +6144,17 @@
       "lon": 77.49148,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/soladevanahalli.ics",
+      "aliases": [
+        "Soladevanahalli"
       ]
     },
     {
       "name": "Somanahalli Substation",
-      "slug": "somanahalli-substation",
+      "slug": "somanahalli",
       "voltage": "400/220/66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5402,11 +6175,17 @@
       "lon": 77.50737,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/somanahalli.ics",
+      "aliases": [
+        "Somanahalli Substation"
       ]
     },
     {
       "name": "Somashettihalli 66kV Substation",
-      "slug": "somashettihalli-66kv-substation",
+      "slug": "somashettihalli",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5427,11 +6206,17 @@
       "lon": 77.51801,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/somashettihalli.ics",
+      "aliases": [
+        "Somashettihalli 66kV Substation"
       ]
     },
     {
       "name": "St Johns Wood Substation",
-      "slug": "st-johns-wood-substation",
+      "slug": "st-johns-wood",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5452,11 +6237,17 @@
       "lon": 77.60965,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/st-johns-wood.ics",
+      "aliases": [
+        "St Johns Wood Substation"
       ]
     },
     {
       "name": "Subramanyapura Substation",
-      "slug": "subramanyapura-substation",
+      "slug": "subramanyapura",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5477,6 +6268,12 @@
       "lon": 77.54691,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/subramanyapura.ics",
+      "aliases": [
+        "Subramanyapura Substation"
       ]
     },
     {
@@ -5502,6 +6299,12 @@
       "lon": 77.70117,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/surya-city.ics",
+      "aliases": [
+        "Surya City"
       ]
     },
     {
@@ -5527,6 +6330,12 @@
       "lon": 77.6758,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/tata-p-p-solar.ics",
+      "aliases": [
+        "Tata P.P. Solar"
       ]
     },
     {
@@ -5552,6 +6361,12 @@
       "lon": 77.51542,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/tataguni.ics",
+      "aliases": [
+        "Tataguni"
       ]
     },
     {
@@ -5577,11 +6392,17 @@
       "lon": 77.42398,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/toyota.ics",
+      "aliases": [
+        "Toyota"
       ]
     },
     {
       "name": "VIdyanagara Substation",
-      "slug": "vidyanagara-substation",
+      "slug": "vidyanagara",
       "voltage": "66/11 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5602,6 +6423,12 @@
       "lon": 77.63149,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/vidyanagara.ics",
+      "aliases": [
+        "VIdyanagara Substation"
       ]
     },
     {
@@ -5627,11 +6454,17 @@
       "lon": 77.53631,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/vijaya-nagar.ics",
+      "aliases": [
+        "Vijaya Nagar"
       ]
     },
     {
       "name": "Vikas Tech Park Substation",
-      "slug": "vikas-tech-park-substation",
+      "slug": "vikas-tech-park",
       "voltage": "220/66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5652,6 +6485,12 @@
       "lon": 77.69673,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/vikas-tech-park.ics",
+      "aliases": [
+        "Vikas Tech Park Substation"
       ]
     },
     {
@@ -5677,6 +6516,12 @@
       "lon": 77.52067,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/vrishabavathi-valley.ics",
+      "aliases": [
+        "Vrishabavathi Valley"
       ]
     },
     {
@@ -5702,6 +6547,12 @@
       "lon": 77.52607,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/wellcast-steel.ics",
+      "aliases": [
+        "Wellcast Steel"
       ]
     },
     {
@@ -5727,6 +6578,12 @@
       "lon": 77.58496,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/wheel-axle.ics",
+      "aliases": [
+        "Wheel & Axle"
       ]
     },
     {
@@ -5752,11 +6609,17 @@
       "lon": 77.58211,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/yelahanka-ccpp.ics",
+      "aliases": [
+        "Yelahanka CCPP"
       ]
     },
     {
       "name": "Yelahanka Powergrid Substation",
-      "slug": "yelahanka-powergrid-substation",
+      "slug": "yelahanka",
       "voltage": "400/220 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5777,11 +6640,17 @@
       "lon": 77.55716,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/yelahanka.ics",
+      "aliases": [
+        "Yelahanka Powergrid Substation"
       ]
     },
     {
       "name": "Yerandanahalli Substation",
-      "slug": "yerandanahalli-substation",
+      "slug": "yerandanahalli",
       "voltage": "220/66 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5802,11 +6671,17 @@
       "lon": 77.68332,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/yerandanahalli.ics",
+      "aliases": [
+        "Yerandanahalli Substation"
       ]
     },
     {
       "name": "Zuzuvadi Substation",
-      "slug": "zuzuvadi-substation",
+      "slug": "zuzuvadi",
       "voltage": "110 kV",
       "zone": "Bengaluru",
       "circle": "",
@@ -5827,7 +6702,16 @@
       "lon": 77.80028,
       "sources": [
         "OpenStreetMap"
+      ],
+      "country": "in",
+      "city": "bengaluru",
+      "ics_path": "feeds/in/bengaluru/station/zuzuvadi.ics",
+      "aliases": [
+        "Zuzuvadi Substation"
       ]
     }
-  ]
+  ],
+  "country": "in",
+  "city": "bengaluru",
+  "region_path": "in/bengaluru"
 }

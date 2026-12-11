@@ -8,6 +8,8 @@ import re
 from typing import Any
 
 IST = timezone(timedelta(hours=5, minutes=30))
+DEFAULT_COUNTRY = "in"
+DEFAULT_CITY = "bengaluru"
 
 # Common Bengaluru/BESCOM spelling variations normalized for cleaner feeds & dedup.
 SPELLING_ALIASES: dict[str, str] = {
@@ -49,9 +51,13 @@ SPELLING_ALIASES: dict[str, str] = {
 }
 
 STATION_NOISE_RE = re.compile(
-    r"\b(220/66/11\s*kv|220/66\s*kv|66/11\s*kv|220\s*kv|66\s*kv|11\s*kv|"
-    r"muss|r/s|s/s|ss|gis|sub\s*-?\s*station|station|receiving\s+station|"
-    r"and\s+downstream(?:\s+stations)?|downstream(?:\s+stations)?|line\s*-?\s*\d*)\b",
+    r"\b("
+    r"400/220/66\s*kv|400/220\s*kv|220/66/11\s*kv|220/66\s*kv|220/33\s*kv|110/11\s*kv|66/11\s*kv|33/11\s*kv|"
+    r"400\s*kv|220\s*kv|110\s*kv|66\s*kv|33\s*kv|11\s*kv|"
+    r"power\s+distribution\s+cent(?:re|er)|distribution\s+cent(?:re|er)|receiving\s+station|"
+    r"sub\s*-?\s*station|muss|r/s|s/s|ss|gis|station|powergrid|pgcil|bescom|kptcl|"
+    r"side\s+only|and\s+downstream(?:\s+stations)?|downstream(?:\s+stations)?|line\s*-?\s*\d*"
+    r")\b",
     re.I,
 )
 
@@ -99,11 +105,21 @@ def slugify(value: str) -> str:
 
 
 def canonical_station_key(station: str) -> str:
-    """Strip voltage/suffix noise to produce a comparison key for deduplication."""
+    """Strip voltage/suffix noise to produce a comparison key for deduplication and canonical feeds."""
     s = normalize_place_name(station).lower()
+    s = re.sub(r"\(\s*(?:66/11|220|66|11)?\s*kv?\s*side(?:\s+only)?\s*\)", " ", s, flags=re.I)
     s = STATION_NOISE_RE.sub(" ", s)
+    s = re.sub(r"^(?:400|220|110|66|33|11)\s+", "", s.strip())
     s = re.sub(r"[^a-z0-9]+", " ", s).strip()
     return s
+
+
+def canonical_station_slug(station: str) -> str:
+    """Convert any station label into a clean, permanent, voltage-agnostic URL slug."""
+    key = canonical_station_key(station)
+    if key and len(key) >= 2:
+        return slugify(key)
+    return slugify(station)
 
 
 def validate_date(date_str: str) -> str | None:

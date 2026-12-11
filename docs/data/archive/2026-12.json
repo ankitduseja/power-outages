@@ -1,8 +1,8 @@
 {
   "month": "2026-12",
-  "generated_at_utc": "2026-12-11T10:42:42Z",
-  "event_count": 6,
-  "total_duration_hours": 66.0,
+  "generated_at_utc": "2026-12-11T16:45:23Z",
+  "event_count": 5,
+  "total_duration_hours": 55.0,
   "events": [
     {
       "id": "2026-12-09_kodigehalli_0700",
@@ -79,7 +79,7 @@
       ]
     },
     {
-      "id": "2026-12-10_tavarekere-bescom-subdivision_0700",
+      "id": "2026-12-10_tavarekere-subdivision_0700",
       "date": "2026-12-10",
       "end_date": "2026-12-10",
       "start_time": "07:00",
@@ -91,38 +91,7 @@
       "circle": "",
       "division": "",
       "substations": [
-        "Tavarekere BESCOM subdivision"
-      ],
-      "feeders": [],
-      "areas": [],
-      "reason": "routine work",
-      "alternate_supply": "",
-      "source_type": "web_news",
-      "source_label": "News (oneindia.com)",
-      "source_url": "https://www.oneindia.com/power-cut-bengaluru-292.html",
-      "sources": [
-        {
-          "source_type": "web_news",
-          "source_label": "News (oneindia.com)",
-          "source_url": "https://www.oneindia.com/power-cut-bengaluru-292.html",
-          "discovered_at_utc": "2026-12-10T11:24:06Z",
-          "source_document": "Bangalore Power Cut Today - Bescom Power Cut In Bengaluru"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-10_tavarekere-subdivision_0700",
-      "date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "start_time": "07:00",
-      "end_time": "18:00",
-      "start_iso": "2026-12-10T07:00:00+05:30",
-      "end_iso": "2026-12-10T18:00:00+05:30",
-      "station": "Tavarekere subdivision",
-      "zone": "Bengaluru East/West/South/North/General Bengaluru scope scope overview unspecified as subdivision matches general area coverage directly linked in region list naming Tavarekere subdivision, Seegehalli unit, Tavarekere BESCOM subdivision matching area scope explicitly listed below text context breakdown details inside schedule dataset section tables directly cited context properly across single entry table items as primary regional breakdown metadata provided cleanly inside source text cleanly listed clearly throughout listed segments appropriately mapped properly without data loss constraints applied cleanly across listed regions matching properly specified standard schemas consistently across fields explicitly defined accurately today context item mapping context details smoothly under standard boundaries provided safely overall breakdown appropriately within article sections properly linked today date dataset explicitly provided below accurately under standard region tags accordingly seamlessly inside text layout framework correctly mapped via listed items properly structured under region name tag schema uniformly across fields mapping standard JSON template elements perfectly without schema errors or syntax violations safely under rules defined completely without warnings or syntax errors safely across the execution framework successfully processed item dataset correctly structured securely overall under single array context properly matched standard constraints defined completely today context mapping item entries completely without gaps securely overall structure successfully verified accordingly overall correctly executed smoothly standard standard item context mapping table properly within target format safely structure layout sequence accurately validated output format cleanly applied accordingly framework sequence properly applied cleanly without error constraints mapped properly across targeted dataset entries smoothly accordingly securely overall execution cleanly standard output schema successfully rendered uniformly under listed parameters successfully without syntax errors cleanly executed today context item metadata sequence properly generated correctly overall dataset structure nicely standardized cleanly without issues standard execution successfully verified overall accurately standard schema correctly structured consistently overall properly completed successfully.)",
-      "circle": "",
-      "division": "",
-      "substations": [
+        "Tavarekere BESCOM subdivision",
         "Tavarekere subdivision"
       ],
       "feeders": [],

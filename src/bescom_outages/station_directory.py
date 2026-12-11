@@ -20,7 +20,16 @@ import zipfile
 import requests
 
 from .fetcher import build_http_session, fetch_portal_documents
-from .models import canonical_station_key, clean_whitespace, normalize_place_name, now_utc_iso, slugify
+from .models import (
+    DEFAULT_CITY,
+    DEFAULT_COUNTRY,
+    canonical_station_key,
+    canonical_station_slug,
+    clean_whitespace,
+    normalize_place_name,
+    now_utc_iso,
+    slugify,
+)
 
 BENGALURU_BBOX = (12.75, 77.35, 13.25, 77.88)  # (south, west, north, east)
 
@@ -97,6 +106,88 @@ PUBLIC_OSM_SEED_STATIONS: list[dict[str, Any]] = [
     {"name": "66/11 kV Mathikere Substation", "key": "mathikere", "lat": 13.0382, "lon": 77.5587, "voltage": "66/11 kV", "operator": "KPTCL"},
     {"name": "66/11 kV Gokula Substation", "key": "gokula", "lat": 13.0442, "lon": 77.5539, "voltage": "66/11 kV", "operator": "KPTCL"},
 ]
+
+
+_MULTI_LINE_STATION_RE = re.compile(
+    r"^\(\d+\)|line\s*1\s*(?:&|and)\s*2|\btransfer\s+bus\b|\b2x\w*formers\b",
+    re.I,
+)
+
+
+def is_valid_canonical_station_name(name: str) -> bool:
+    """Reject multi-line transmission-corridor descriptions from becoming standalone station slugs."""
+    s = clean_whitespace(name)
+    if not s or len(s) > 70:
+        return False
+    if _MULTI_LINE_STATION_RE.search(s):
+        return False
+    # Reject comma-lists of 3+ unrelated station names glued into one row
+    if s.count(",") >= 2:
+        return False
+    key = canonical_station_key(s)
+    return len(key) >= 2
+
+
+def canonicalize_station_directory(
+    stations: list[dict[str, Any]],
+    country: str = DEFAULT_COUNTRY,
+    city: str = DEFAULT_CITY,
+) -> list[dict[str, Any]]:
+    """Deduplicate stations by canonical slug, merge metadata/aliases, and attach scoped .ics paths."""
+    country_slug = slugify(country)
+    city_slug = slugify(city)
+    by_slug: dict[str, dict[str, Any]] = {}
+
+    for raw in stations:
+        name = clean_station_display_name(str(raw.get("name") or ""))
+        if not is_valid_canonical_station_name(name):
+            continue
+        c_slug = canonical_station_slug(name)
+        if not c_slug or c_slug == "unknown":
+            continue
+
+        rec_aliases: list[str] = []
+        for a in [raw.get("name"), name, *(raw.get("aliases") or [])]:
+            a_clean = clean_whitespace(str(a or ""))
+            if a_clean and a_clean not in rec_aliases:
+                rec_aliases.append(a_clean)
+
+        if c_slug not in by_slug:
+            entry = dict(raw)
+            entry["name"] = name
+            entry["slug"] = c_slug
+            entry["country"] = country_slug
+            entry["city"] = city_slug
+            entry["ics_path"] = f"feeds/{country_slug}/{city_slug}/station/{c_slug}.ics"
+            entry["aliases"] = rec_aliases
+            entry.pop("key", None)
+            by_slug[c_slug] = entry
+        else:
+            existing = by_slug[c_slug]
+            # Prefer shorter/cleaner display name without parenthetical suffixes
+            if "(" in existing["name"] and "(" not in name:
+                existing["name"] = name
+            for fld in ("voltage", "zone", "circle", "division", "kptcl_circle", "kptcl_division", "peak_load_mw", "capacity_mva", "upstream_station", "upstream_source", "operator"):
+                if not existing.get(fld) and raw.get(fld):
+                    existing[fld] = raw[fld]
+            if existing.get("lat") is None and raw.get("lat") is not None:
+                existing["lat"] = raw["lat"]
+                existing["lon"] = raw["lon"]
+            for list_fld in ("areas", "feeders", "downstream_stations", "sources"):
+                cur = list(existing.get(list_fld) or [])
+                seen_low = {str(x).lower() for x in cur}
+                for item in raw.get(list_fld) or []:
+                    if str(item).lower() not in seen_low:
+                        seen_low.add(str(item).lower())
+                        cur.append(item)
+                existing[list_fld] = cur[:30]
+            seen_al = {a.lower() for a in existing["aliases"]}
+            for a in rec_aliases:
+                if a.lower() not in seen_al:
+                    seen_al.add(a.lower())
+                    existing["aliases"].append(a)
+
+    return sorted(by_slug.values(), key=lambda x: x["name"].lower())
 
 
 def clean_station_display_name(raw_station: str) -> str:
@@ -525,15 +616,19 @@ def merge_station_directory(
             st["upstream_station"] = best_tx["name"]
             st["upstream_source"] = f"nearest_220kv ({best_d:.1f} km)"
 
-    # Clean internal 'key' field and sort alphabetically
-    final_list: list[dict[str, Any]] = []
+    # Clean internal 'key' field, merge duplicates by canonical slug, and attach scoped .ics paths
+    raw_list: list[dict[str, Any]] = []
     for st in sorted(stations, key=lambda x: x["name"].lower()):
         rec = {k: v for k, v in st.items() if k != "key"}
-        final_list.append(rec)
-    return final_list
+        raw_list.append(rec)
+    return canonicalize_station_directory(raw_list)
 
 
-def build_and_write_station_directory(out_path: Path) -> dict[str, Any]:
+def build_and_write_station_directory(
+    out_path: Path,
+    country: str = DEFAULT_COUNTRY,
+    city: str = DEFAULT_CITY,
+) -> dict[str, Any]:
     sess = build_http_session()
     files, _, _ = fetch_portal_documents(session=sess)
     bescom_stations = extract_bescom_excel_stations(files)
@@ -543,10 +638,17 @@ def build_and_write_station_directory(out_path: Path) -> dict[str, Any]:
     for seed in PUBLIC_OSM_SEED_STATIONS:
         if seed["key"] not in existing_osm_keys:
             osm_stations.append(dict(seed))
-    merged = merge_station_directory(bescom_stations, osm_stations)
+    merged = canonicalize_station_directory(
+        merge_station_directory(bescom_stations, osm_stations),
+        country=country,
+        city=city,
+    )
 
     payload = {
         "generated_at_utc": now_utc_iso(),
+        "country": slugify(country),
+        "city": slugify(city),
+        "region_path": f"{slugify(country)}/{slugify(city)}",
         "station_count": len(merged),
         "geo_located_count": sum(1 for s in merged if s.get("lat") is not None),
         "sources": [

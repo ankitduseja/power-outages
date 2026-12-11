@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-11T10:42:42Z",
+  "generated_at_utc": "2026-12-11T16:45:23Z",
   "month_count": 2,
-  "total_events": 279,
+  "total_events": 278,
   "months": [
     {
       "month": "2026-12",
-      "event_count": 6,
-      "total_duration_hours": 66.0,
+      "event_count": 5,
+      "total_duration_hours": 55.0,
       "path": "data/archive/2026-12.json"
     },
     {

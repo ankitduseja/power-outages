@@ -1,0 +1,528 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BESCOM Outages Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BESCOM Scheduled Power Outages (Bengaluru - All)
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-11-03_existing-nrs-db-pura-vijayapura-sc_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261103T100000
+DTEND;TZID=Asia/Kolkata:20261130T180000
+SUMMARY:Power Cut: Existing 66kV NRS DB Pura - Vijayapura SC line [BESCOM P
+ ortal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: Existing 66kV NRS DB Pura - Vijayapu
+ ra SC line\nDivision: BRAZ / Bengaluru Rural Urban Circle / Devanahalli\nS
+ ubstations: Existing 66kV NRS DB Pura - Vijayapura SC line\nReason: For er
+ ection of additional towers and replacement of conductor in the existing l
+ ine corridor in the work of line strenthening of Existing 66kV NRS DB Pura
+  Vijayapura SC line
+LOCATION:Devanahalli
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27_pottery-road_0900@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261127T090000
+DTEND;TZID=Asia/Kolkata:20261129T193000
+SUMMARY:Power Cut: 66/11kV Pottery Road MUSS [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11kV Pottery Road MUSS\nDivision:
+  BMAZ North / East circle / Shivajinagar\nSubstations: 66/11kV Pottery Roa
+ d MUSS\nReason: Switchgears replacement of Bank-2 and its connected feeder
+ \nAlternate Supply: Yes\, loads will be changed over by BESCOM on other Ba
+ nks and neighbouring sub-stations
+LOCATION:Shivajinagar
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28_davanagere_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261128T100000
+DTEND;TZID=Asia/Kolkata:20261128T170000
+SUMMARY:Power Cut: 66/11 KV MUSS Davanagere [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11 KV MUSS Davanagere\nDivision: 
+ Tumkur / CTAZ / Davangere\nSubstations: 66/11 KV MUSS Davanagere\, 220kV S
+ RS Davangere\, 66kV Yaragunta line\, 66kV Davanagere line\, 66/11kV MUSS Y
+ ARAGUNTA\, Obajjihalli\nFeeders: F1 SVT\, F2 MCCB\, F4 BT\, F5 Mauneshwar\
+ , F6 DCM\, F7 G&S\, F8 KTJ\, F9 PJ\, F10 CGH\, F11 LF1\, F12 Basaveshwara\
+ , F13 Trishul\, F14 Jayanagara\, F15 Ejukola\, F16 Nijalingappa\, F17 Maga
+ nagara Palike\, F18 Durgambhika\, All 11kV feeders emnating from YARAGUNTA
+  & OBHAJJIHALLI stations\, All 11kV feeders emnating from Davanagere stati
+ ons\, F1 Chittanahalli\, F2 sri sai\, F3-kakkaragolla\, F4-Avaragolla\, F5
+ -Devarahatti\, F6-shivali\, F7-Shivanagara\, F8-Vijayanagar\, F9-shaneshwa
+ ra\, F10-water works\, F11-Bathi\, F12- Narayana\, F13-industrial\, F14-Ya
+ ragunta\, F15-commercial\, F16-SJM\, F17-Amruth nagar\, F18-Neelanahalli\,
+  F19-STP\, F20-kodihalli\, F01 Arasapura\, F2-anjaneya\, F3-maganahalli\, 
+ F4-Obajjihalli\, F5-water works\, F6-Hale kadlebalu\, F9-udaipur\, F8-srin
+ agara camp\nAffected Areas: Mahanagarapalike\, Jayanagara\, Mandipete\, G&
+ H\, Mouneshwar\, KTJ\, PJ\, CGH\, Trishul\, Swimmingpool\, Durgambika\, KS
+ RTC\, Sai\, Bashaweshara\, LF1\, DCM\, BT surrounding Areas\, Arasapura\, 
+ anjaneya\, maganahalli\, Obajjihalli\, Hale kadlebalu\, srinagara and uday
+ apura surrounding areas\, water works\, Bathi\, Narayana\, industrial\, Ya
+ ragunta\, commercial\, SJM\, Amruth nagar\, Neelanahalli\, STP\, kodihalli
+ \, srinagara\, udayapura surrounding areas\nReason: Quarterly /monthly/yea
+ rly meintenance and transformer-2 tan delta test 66kv breakers sevicing an
+ d 66kv CTs oil arresting work\nAlternate Supply: No
+LOCATION:Mahanagarapalike\, Jayanagara\, Mandipete\, G&H\, Mouneshwar\, KTJ
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28_indiranagar_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261128T100000
+DTEND;TZID=Asia/Kolkata:20261128T160000
+SUMMARY:Power Cut: Indiranagar [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: Indiranagar\nDivision: BMAZ North / 
+ East / Hoodi\nSubstations: Indiranagar\nReason: For carrying out CRM test\
+ , Breaker timing test\, SF6 Purity test+Condition monitoring activites Con
+ dition monitoring of 220kV System at 220kV EDC.\nAlternate Supply: Yes
+LOCATION:Hoodi
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29_yarandanahalli_0700@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261129T070000
+DTEND;TZID=Asia/Kolkata:20261129T180000
+SUMMARY:Power Cut: 220/66/11KV R/s Yarandanahalli [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 220/66/11KV R/s Yarandanahalli\nDivi
+ sion: Yarandanahalli / BRAZ / Chandapura\nSubstations: 220/66/11KV R/s Yar
+ andanahalli\nAffected Areas: Yarandanahalli and surrounding area\nReason: 
+ Replacement of 11kV Bank 2 Switchgear\nAlternate Supply: No
+LOCATION:Yarandanahalli and surrounding area
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29_bhaktharahalli_0700@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261129T070000
+DTEND;TZID=Asia/Kolkata:20261129T170000
+SUMMARY:Power Cut: 66/11kV Bhaktharahalli [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11kV Bhaktharahalli\nDivision: Tu
+ makuru / CTAZ / Kunigal\nSubstations: 66/11kV Bhaktharahalli\nFeeders: F1-
+ Kallupalya\, F2-Teredakuppe\, F3-Gangammannagudde\, F4-Kamanahally\, F5-Ba
+ nnimarada Katte.NJY\, F6-Bhaktharahalli NJY\, F7-Gidadhapalya\, F8-Chikkam
+ alavadi\, F9-Kodihalli palya\, F10-Vanigere IP\, F11.Bagenahalli NJY\nReas
+ on: Quaterly maintenance\nAlternate Supply: Power Supply to 11kV IP feeder
+ s will be provided before LC Period and Componsated After LC
+LOCATION:Kunigal
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29_thippuru_0700@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261129T070000
+DTEND;TZID=Asia/Kolkata:20261129T170000
+SUMMARY:Power Cut: 66/11kV Thippuru [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11kV Thippuru\nDivision: Tumakuru
+  / CTAZ / Kunigal\nSubstations: 66/11kV Thippuru\nFeeders: F1 Siddapura\, 
+ F2 Singonahalli\, F3 Industrial\, F4 Kad shettihalli\, F5 HPCL Solar Impor
+ t\, F6 RCCL Solar Import\nReason: Quaterly maintenance\nAlternate Supply: 
+ Power Supply to 11kV IP feeders will be provided before LC Period and Comp
+ onsated After LC
+LOCATION:Kunigal
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29_b-20mva-transformer-3_0900@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261129T090000
+DTEND;TZID=Asia/Kolkata:20261129T160000
+SUMMARY:Power Cut: 66/11kv B-station 20MVA Transformer -3 [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11kv B-station 20MVA Transformer 
+ -3\nDivision: BMAZ South and East / South Circle / Indiranagar/Shivaji nag
+ ar\nSubstations: 66/11kv B-station 20MVA Transformer -3\, 66/11kv B-statio
+ n\nReason: 400kV GIS Station auxiliary feeder Bus coupling work to be Quat
+ erly maintenance and carrying out tan delta test\, CRM Test\, hotline obse
+ rvations\nAlternate Supply: Arranged by BESCOM
+LOCATION:Indiranagar/Shivaji nagar
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29_hosakote_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261129T100000
+DTEND;TZID=Asia/Kolkata:20261129T160000
+SUMMARY:Power Cut: Hosakote [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: Hosakote\nDivision: BRAZ / BRAZ / BI
+ AL Division\nSubstations: Hosakote\, 220kV R/s KIADB HP and its down strea
+ m 220kV Ekarajapura\, 66/11kV Volvo\, 66/11kV Pillagumpa\, 66/11kV Sulibel
+ e\, 66/11kV Channarayaptna\, 66/11kV Nandagudi\, Devanahalli\, 220/66/11kV
+  KIADB R/S\, 220KV BIAL BEGUR (220KV NRS Dbpura)\, Hosakote Division\, 220
+ kV BIAL BEGUR\, 66kV Vidyangara\, 66kV Budigere\, BIAL-1&2 EHT\, ITC EHT\n
+ Feeders: 220KV KIADB Line Bay\nAffected Areas: Grindwell Nortan\, Orient B
+ ell ceramics\, SHELL\, BPH minor irigation\, BOEING\, KIADB industrial are
+ as\, 66kV Indo MIM\, 66kV HSS\nReason: For quarterly maintenance work of 2
+ 20kV KIADB HP & Downstream stations \,Nandagudi\,Devanhalli\nAlternate Sup
+ ply: No
+LOCATION:Grindwell Nortan\, Orient Bell ceramics\, SHELL\, BPH minor irigat
+ ion\, BOEING\, KIADB industrial areas
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29_prestige-city_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261129T100000
+DTEND;TZID=Asia/Kolkata:20261129T170000
+SUMMARY:Power Cut: 66/11kV S/s Prestige city [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11kV S/s Prestige city\nDivision:
+  Yarandanahalli / BRAZ / Chandapura\nSubstations: 66/11kV S/s Prestige cit
+ y\nAffected Areas: Surrounding areas of Prestige city S/s\nReason: 3rd Qua
+ rter maintenance\nAlternate Supply: Not arranged
+LOCATION:Surrounding areas of Prestige city S/s
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29_srs-peenya_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261129T100000
+DTEND;TZID=Asia/Kolkata:20261129T170000
+SUMMARY:Power Cut: 220/66/11kV SRS Peenya [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 220/66/11kV SRS Peenya\nDivision: BM
+ AZ North / BMAZ North-Circle / Peenya Division\nSubstations: 220/66/11kV S
+ RS Peenya\nFeeders: F30-Kempegowda Nagar\, F1-Yeshwanthpur\, F23-Laggere\,
+  F15-Welcast\, F2-Peenya 1st Stage\, F5-Jindal\, F12-ISRO\, F28-Aux-2\nRea
+ son: Proposed for Half yealy/Third quarter maintenance work on 20 MVA TR-1
+  & 31.5MVA TR-4 and respective Banks\, Feeders due to Hotspots in feeder p
+ otheads and 11kV bus bar.\nAlternate Supply: Possible alternate power supp
+ ly to be change over by BESCOM staff.
+LOCATION:Peenya Division
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29_kanakapura_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261129T100000
+DTEND;TZID=Asia/Kolkata:20261129T163000
+SUMMARY:Power Cut: Kanakapura [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: Kanakapura\nDivision: Ramanagara / B
+ RAZ / Ramanagara\nSubstations: Kanakapura\, Ranganadoddi 66/11kV\, 66/11kV
+  Sanjeevayyanadoddi\, 66/11kV Chikkenahalli\, 66/11kV Allimaranahalli\nFee
+ ders: 66kV KIADB Harohalli - Sanjeevayyanadoddi\, 66kV Somanahalli - Sanje
+ evayyanadoddi\, 66kV Somanahalli- Orchid-2 - KIADB Harohalli Line\, 66kV K
+ anakapura - Chikkenahalli Line\nAffected Areas: Ranganadoddi Limits\, KIAD
+  Industrial Area\, Harohalli Town\, KIADB-Harohalli Industrial Area Phase-
+ 1 & 2\, Sanjeevayyanadoddi Limits\, Chikkenahalli & Allimaranahalli Limits
+ \nReason: 3rd Quarter Maintenance\nAlternate Supply: NO
+LOCATION:Ranganadoddi Limits\, KIAD Industrial Area\, Harohalli Town\, KIAD
+ B-Harohalli Industrial Area Phase-1 & 2\, Sanjeevayyanadoddi Limits\, Chik
+ kenahalli & Allimaranahalli Limits
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30_dyavaranhally_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261130T100000
+DTEND;TZID=Asia/Kolkata:20261130T170000
+SUMMARY:Power Cut: 66/11KV Dyavaranhally [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11KV Dyavaranhally\nDivision: Tum
+ kur / CTAZ / Davanagere\nSubstations: 66/11KV Dyavaranhally\nAffected Area
+ s: Devaramarikunte\, Dodderi\, Meera Sabhihalli\, karikere\, purlahalli\, 
+ jajuru\, bharama Sagara\, ranikere\, suranahalli\, waderahalli\, chennamma
+  nagathihalli\, matsamudra\nReason: Quarterly maintenance\nAlternate Suppl
+ y: not
+LOCATION:Devaramarikunte\, Dodderi\, Meera Sabhihalli\, karikere\, purlahal
+ li\, jajuru
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30_mylanahally_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261130T100000
+DTEND;TZID=Asia/Kolkata:20261130T170000
+SUMMARY:Power Cut: 66/11KV Mylanahally [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11KV Mylanahally\nDivision: Tumku
+ r / CTAZ / Davanagere\nSubstations: 66/11KV Mylanahally\nAffected Areas: O
+ balapura\, Ghatparthy\, Chitranayakanahalli\, Basapura\, Mylanahally\, Don
+ ehalli\, Thippareddyhalli\, Gudihalli\, K.D.Kote\, Kamasamudra\, Kaluvehal
+ li\nReason: Quarterly maintenance\nAlternate Supply: not
+LOCATION:Obalapura\, Ghatparthy\, Chitranayakanahalli\, Basapura\, Mylanaha
+ lly\, Donehalli
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30_vishweshwarapura_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261130T100000
+DTEND;TZID=Asia/Kolkata:20261130T170000
+SUMMARY:Power Cut: 66/11KV Vishweshwarapura [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11KV Vishweshwarapura\nDivision: 
+ Tumkur / CTAZ / Davanagere\nSubstations: 66/11KV Vishweshwarapura\nAffecte
+ d Areas: vishweshwarapura\, Rangavvanahally\, gowdrahatty\, chikkaullarthi
+ \, karikere\, kerehindlalambhanihatty\, duggavara\, kaluvehally\nReason: Q
+ uarterly maintenance\nAlternate Supply: not
+LOCATION:vishweshwarapura\, Rangavvanahally\, gowdrahatty\, chikkaullarthi\
+ , karikere\, kerehindlalambhanihatty
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30_benkikere_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261130T100000
+DTEND;TZID=Asia/Kolkata:20261130T170000
+SUMMARY:Power Cut: Benkikere [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: Benkikere\nDivision: Tumkur / CTAZ /
+  Davanagere\nSubstations: Benkikere\nFeeders: F1-mavinakote Feeder\, 11kV 
+ F2-kyasinakere Feeder\, 11kV F3-sasvehalli Feeder\, 11kV F4-rampura Feeder
+ \, 11kV F5-siddeshwara Nagara Feeder\, 11kV F6-sadashivapura Feeder\, 11kV
+  F7-bagewadi Feeder\, 11kV F8-lingapura Feeder\, 11kV F9-chikkabasuru Feed
+ er\, 11kV F10-hanagawadi Feeder\, 11kV F11-hotyaapura Feeder\, 11kV F12-be
+ nakanahalli Feeder\, 11kV F13-hirebasuru Feeder\, F1-thyagadakatte Ip Feed
+ er\, 11kV F8-kulagatte Njy Feeder\, 11kV F7-byranahalli Ip Feeder\, 11kV F
+ 6-kyasinakere Ip Feeder\, 11kV F5-channenahalli Ip Feeder\, 11kV F4-hunasa
+ ghatta Ip Feeder\, 11kV F3-chilapura Ip Feeder\, 11kV F2-chennamunbapura N
+ jy\nReason: quarterly maintenance\nAlternate Supply: no
+LOCATION:Davanagere
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30_kanakapura-kunuru_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261130T100000
+DTEND;TZID=Asia/Kolkata:20261130T163000
+SUMMARY:Power Cut: 66kV Kanakapura-Kunuru Line [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66kV Kanakapura-Kunuru Line\nDivisio
+ n: BRAZ / Ramanagara / Kanakapura\nSubstations: 66kV Kanakapura-Kunuru Lin
+ e\, 66/11kV Kunuru\, 66/11kV Harobele\, 66/11kV Hukunda\, 66/11kV Kodihall
+ i\, 66/11kV Bijjahalli\, 66/11kV Hunasanahalli\nReason: 3rd Quarter Mainte
+ nance\nAlternate Supply: NO
+LOCATION:Kanakapura
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30_austin-town_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261130T100000
+DTEND;TZID=Asia/Kolkata:20261130T160000
+SUMMARY:Power Cut: 66/11kV Austin Town S/s [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11kV Austin Town S/s\nDivision: B
+ MAZ North Tr(Op) & BMAZ South and East / HSR Layout & BMAZ South / Koraman
+ gala\, Indiranagar and Jayanagar\nSubstations: 66/11kV Austin Town S/s\nAf
+ fected Areas: Brenton Road\, Shobha pearl\, ICICI bank\, Embassy heights\,
+  Abharan jewells\, Herban life\, RMZ\, Ashok nagar\, Garudamall\, Air Forc
+ e Hosp\, Domlur\, Austin Town\, Vivek nagar\, Trinity Church\, Vijaj bank\
+ , Hotel Taj\, Victoria layout\, Museum Road\, Albert street\, king street\
+ , Museum cross road\, Lavelle road\, St. mark road\, Y.G.Palya\, KSRP\, IT
+ C hotel\, Richmond road\, Vannerpet\, Life Style\, M.G.Road\, Hayes Road\,
+  Convent Road\, S.L.Apartment\, Richmond Town\, Najappa circle\, Stain gar
+ den\nReason: 1. Periodical Maintenance work( 3rd Quarterly) of 66kV lines\
+ , 3x20MVA Tr's\, Bus GOS\, line GOS\, 66kV Breakers\, 66kV CT's and 66kV P
+ T's. 2. Periodical Maintenance work of 11kV switchgears 3. Attending hot l
+ ine observations\nAlternate Supply: Load Change over=15MW by BESCOM
+LOCATION:Brenton Road\, Shobha pearl\, ICICI bank\, Embassy heights\, Abhar
+ an jewells\, Herban life
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30_somanahalli_1000@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261130T100000
+DTEND;TZID=Asia/Kolkata:20261130T150000
+SUMMARY:Power Cut: 220/66/11kV R/S\, Somanahalli [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 220/66/11kV R/S\, Somanahalli\nDivis
+ ion: BMAZ South Tr(Op) / Somanahalli / O&M Division\, BESCOM\, Kengeri\nSu
+ bstations: 220/66/11kV R/S\, Somanahalli\nReason: For carrying out periodi
+ cal maintenance works as per maintenance schedule for 3rd quarter of FY 20
+ 26-27. No load will be affected as 220kV Somanahalli-Keonics line is in ti
+ e with 220kV Somanahalli-Keonics line bay at 220/66/11kV R/S\, Somanahalli
+ \, Bengaluru.\nAlternate Supply: No load will be affected as 220kV Somanah
+ alli-Keonics line is in tie with 220kV Sobha Dream Acres station through 2
+ 20kV Hoody Station.
+LOCATION:O&M Division\, BESCOM\, Kengeri
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09_kodigehalli_0700@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261209T070000
+DTEND;TZID=Asia/Kolkata:20261209T180000
+SUMMARY:Power Cut: 66/11 kV Kodigehalli [News / Press]
+DESCRIPTION:Source: News (thedailyjagran.com)\nSource 1: News (thedailyjagr
+ an.com) (Bengaluru Power Cut On Dec 9-10: BESCOM Announces 11-Hour Electri
+ city Shutdown In Several Areas\; Check Timing) - https://www.thedailyjagra
+ n.com/india/news/bengaluru-power-cut-on-dec-9-and-dec-10-bescom-announces-
+ 11hour-electricity-shutdown-in-several-areas-check-timing-10339142\nSource
+  2: News (newsx.com) (Bengaluru Power Cut On December 9-10: 11-Hour Electr
+ icity Shutdown To Hit Multiple Areas\, Check Full List) - https://www.news
+ x.com/india/bengaluru-power-cut-on-december-9-10-11-hour-electricity-shutd
+ own-to-hit-multiple-areas-check-full-list-297817/\nStation: 66/11 kV Kodig
+ ehalli\nDivision: Bengaluru Rural / Urban Multi-Area (Tavarekere subdivisi
+ on / Seegehalli unit - Kodigehalli MUSS context in article text for feeder
+  maintenance at the 66/11kV power distribution centre in Kodigehalli\, Tav
+ arekere BESCOM subdivision\, Seegehalli unit context). Note: Bengaluru has
+  multiple Kodigehallis\, but article specifies Seegehalli/Tavarekere subdi
+ vision jurisdiction/feeder link to Kodigehalli 66/11kV distribution centre
+ \, though localized context refers to Seegehalli and Tavarekere areas. / T
+ avarekere BESCOM subdivision\nSubstations: 66/11 kV Kodigehalli\, 66/11 kV
+  Kodigehalli power distribution centre\, 66/11 kV Kodigehalli power distri
+ bution centre (Tavarekere BESCOM subdivision)\, Kodigehalli 66/11kV power 
+ distribution centre
+LOCATION:Tavarekere BESCOM subdivision
+URL:https://www.thedailyjagran.com/india/news/bengaluru-power-cut-on-dec-9-
+ and-dec-10-bescom-announces-11hour-electricity-shutdown-in-several-areas-c
+ heck-timing-10339142
+CATEGORIES:BESCOM,Power Outage,News / Press
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10_seegehalli-unit_0700@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261210T070000
+DTEND;TZID=Asia/Kolkata:20261210T180000
+SUMMARY:Power Cut: Seegehalli unit [News / Press]
+DESCRIPTION:Source: News (oneindia.com)\nSource Link: News (oneindia.com) (
+ Bangalore Power Cut Today - Bescom Power Cut In Bengaluru) - https://www.o
+ neindia.com/power-cut-bengaluru-292.html\nStation: Seegehalli unit\nSubsta
+ tions: Seegehalli unit\nReason: routine work
+LOCATION:Seegehalli unit
+URL:https://www.oneindia.com/power-cut-bengaluru-292.html
+CATEGORIES:BESCOM,Power Outage,News / Press
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10_tavarekere-subdivision_0700@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261210T070000
+DTEND;TZID=Asia/Kolkata:20261210T180000
+SUMMARY:Power Cut: Tavarekere BESCOM subdivision [News / Press]
+DESCRIPTION:Source: News (oneindia.com)\nSource Link: News (oneindia.com) (
+ Bangalore Power Cut Today - Bescom Power Cut In Bengaluru) - https://www.o
+ neindia.com/power-cut-bengaluru-292.html\nStation: Tavarekere BESCOM subdi
+ vision\nSubstations: Tavarekere BESCOM subdivision\, Tavarekere subdivisio
+ n\nReason: routine work
+LOCATION:Tavarekere BESCOM subdivision
+URL:https://www.oneindia.com/power-cut-bengaluru-292.html
+CATEGORIES:BESCOM,Power Outage,News / Press
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10_kodigehalli_0700@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261210T070000
+DTEND;TZID=Asia/Kolkata:20261210T180000
+SUMMARY:Power Cut: 66/11 kV Kodigehalli [News / Press]
+DESCRIPTION:Source: News (thedailyjagran.com)\nSource 1: News (thedailyjagr
+ an.com) (Bengaluru Power Cut On Dec 9-10: BESCOM Announces 11-Hour Electri
+ city Shutdown In Several Areas\; Check Timing) - https://www.thedailyjagra
+ n.com/india/news/bengaluru-power-cut-on-dec-9-and-dec-10-bescom-announces-
+ 11hour-electricity-shutdown-in-several-areas-check-timing-10339142\nSource
+  2: News (newsx.com) (Bengaluru Power Cut On December 9-10: 11-Hour Electr
+ icity Shutdown To Hit Multiple Areas\, Check Full List) - https://www.news
+ x.com/india/bengaluru-power-cut-on-december-9-10-11-hour-electricity-shutd
+ own-to-hit-multiple-areas-check-full-list-297817/\nStation: 66/11 kV Kodig
+ ehalli\nDivision: BESCOM Seegehalli unit / Tavarekere subdivision area net
+ works and industrial feeders supplied by Kodigehalli MUSS/distribution cen
+ tre on Dec 10\, 2026 from 07:00 to 18:00 IST for feeder maintenance work c
+ overing Chikkagollarahatti\, Machohalli\, Kachohalli\, Bylakonena Halli\, 
+ Byandana Halli\, Vaddarahalli\, Masabul/Masabalu\, Rashi Residency\, Seege
+ halli\, Kadabagere\, Kachohalli Industrial Area\, Machohalli Industrial Ar
+ ea\, Kalpa Industrial Area\, Forest Gate Industrial Area\, Pipeline Indust
+ rial Area\, K.G. Lakkenahalli. / Tavarekere BESCOM subdivision\nSubstation
+ s: 66/11 kV Kodigehalli\, 66/11 kV Kodigehalli power distribution centre\,
+  Kodigehalli 66/11kV power distribution centre
+LOCATION:Tavarekere BESCOM subdivision
+URL:https://www.thedailyjagran.com/india/news/bengaluru-power-cut-on-dec-9-
+ and-dec-10-bescom-announces-11hour-electricity-shutdown-in-several-areas-c
+ heck-timing-10339142
+CATEGORIES:BESCOM,Power Outage,News / Press
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11_tavarekere-subdivision_0700@bescom-outages
+DTSTAMP:20261211T164529Z
+DTSTART;TZID=Asia/Kolkata:20261211T070000
+DTEND;TZID=Asia/Kolkata:20261211T180000
+SUMMARY:Power Cut: Tavarekere subdivision [News / Press]
+DESCRIPTION:Source: News (oneindia.com)\nSource Link: News (oneindia.com) (
+ Bangalore Power Cut Today - Bescom Power Cut In Bengaluru) - https://www.o
+ neindia.com/power-cut-bengaluru-292.html\nStation: Tavarekere subdivision\
+ nSubstations: Tavarekere subdivision\nReason: routine work
+LOCATION:Tavarekere subdivision
+URL:https://www.oneindia.com/power-cut-bengaluru-292.html
+CATEGORIES:BESCOM,Power Outage,News / Press
+END:VEVENT
+END:VCALENDAR

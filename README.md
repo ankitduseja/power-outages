@@ -33,9 +33,9 @@ Once GitHub Pages is enabled (Source: `main` branch, `/docs` folder):
 | `/data/geocode_cache.json` | Cached Bengaluru coordinates for locality/subdivision outage names |
 | `/data/index.json` | Directory of all divisions & substations with `.ics` paths |
 | `/data/status.json` | Scraper health, consecutive failure count, and parse errors |
-| `/feeds/all.ics` | Rolling calendar (last 14 days + upcoming) of all BESCOM outages |
-| `/feeds/division/<slug>.ics` | Rolling calendar filtered to a BESCOM division (e.g. `indiranagar.ics`; never 404s when empty) |
-| `/feeds/substation/<slug>.ics` | Rolling calendar filtered to a substation (e.g. `66-11kv-indiranagar-muss.ics`; never 404s when empty) |
+| `/feeds/<country>/<city>/all.ics` | Rolling city-wide calendar (e.g., `/feeds/in/bengaluru/all.ics`; last 14 days + upcoming) |
+| `/feeds/<country>/<city>/station/<slug>.ics` | Dedicated per-station calendar (e.g., `/feeds/in/bengaluru/station/indiranagar.ics`; always exists even with 0 active cuts, includes official upstream 220 kV alerts) |
+| `/feeds/<country>/<city>/division/<slug>.ics` | Rolling division calendar (e.g., `/feeds/in/bengaluru/division/indiranagar.ics`; never 404s when empty) |
 
 ---
 
@@ -47,7 +47,7 @@ Once GitHub Pages is enabled (Source: `main` branch, `/docs` folder):
 3. In **Apple Calendar** → *File → New Calendar Subscription* → paste the `.ics` URL.
 
 ### Home Assistant (Remote Calendar + Health Sensor)
-1. Add the built-in **Remote Calendar** integration pointing to your substation `.ics` URL (e.g., `https://<user>.github.io/power-outages/feeds/substation/66-11kv-whitefield.ics`).
+1. Add the built-in **Remote Calendar** integration pointing to your station `.ics` URL (e.g., `https://<user>.github.io/power-outages/feeds/in/bengaluru/station/epip-whitefield.ics`).
 2. Optionally add a `rest` sensor pointing to `https://<user>.github.io/power-outages/data/status.json` to get notified if `status != "ok"` or `consecutive_failures >= 2`.
 
 ---
