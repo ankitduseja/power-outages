@@ -1,8 +1,8 @@
 {
-  "status": "ok",
-  "last_run_utc": "2026-12-11T10:02:57Z",
-  "consecutive_failures": 0,
-  "files_discovered": 5,
+  "status": "error",
+  "last_run_utc": "2026-12-11T10:35:23Z",
+  "consecutive_failures": 2,
+  "files_discovered": 0,
   "new_files_detected": 0,
   "new_files_parsed": 0,
   "last_new_file_utc": "2026-12-10T18:54:11Z",
@@ -12,19 +12,19 @@
     "page_319": {
       "page_id": "page_319",
       "url": "https://bescom.karnataka.gov.in/319/planned-outages/en",
-      "ok": true,
-      "http_status": 200,
-      "files_found": 2,
-      "error": null,
+      "ok": false,
+      "http_status": null,
+      "files_found": 0,
+      "error": "HTTPSConnectionPool(host='bescom.karnataka.gov.in', port=443): Max retries exceeded with url: /319/planned-outages/en (Caused by ConnectTimeoutError(<HTTPSConnection(host='bescom.karnataka.gov.in', port=443) at 0x7ab56df89520>, 'Connection to bescom.karnataka.gov.in timed out. (connect timeout=25)'))",
       "fallback_discovered": false
     },
     "page_320": {
       "page_id": "page_320",
       "url": "https://bescom.karnataka.gov.in/320/Planned%20Outages%20-%20BESCOM%20Works/en",
-      "ok": true,
-      "http_status": 200,
-      "files_found": 3,
-      "error": null,
+      "ok": false,
+      "http_status": null,
+      "files_found": 0,
+      "error": "HTTPSConnectionPool(host='bescom.karnataka.gov.in', port=443): Max retries exceeded with url: /320/Planned%20Outages%20-%20BESCOM%20Works/en (Caused by ConnectTimeoutError(<HTTPSConnection(host='bescom.karnataka.gov.in', port=443) at 0x7ab56df89250>, 'Connection to bescom.karnataka.gov.in timed out. (connect timeout=25)'))",
       "fallback_discovered": false
     },
     "web_search": {
@@ -38,7 +38,10 @@
     }
   },
   "parse_errors": [],
-  "warnings": [],
+  "warnings": [
+    "Fallback discovery failed for https://bescom.karnataka.gov.in/sitemap/en: HTTPSConnectionPool(host='bescom.karnataka.gov.in', port=443): Max retries exceeded with url: /sitemap/en (Caused by ConnectTimeoutError(<HTTPSConnection(host='bescom.karnataka.gov.in', port=443) at 0x7ab56df89df0>, 'Connection to bescom.karnataka.gov.in timed out. (connect timeout=25)'))",
+    "Fallback discovery failed for https://bescom.karnataka.gov.in/english: HTTPSConnectionPool(host='bescom.karnataka.gov.in', port=443): Max retries exceeded with url: /english (Caused by ConnectTimeoutError(<HTTPSConnection(host='bescom.karnataka.gov.in', port=443) at 0x7ab56df8a7b0>, 'Connection to bescom.karnataka.gov.in timed out. (connect timeout=25)'))"
+  ],
   "total_events": 277,
   "total_archived_events": 279,
   "archived_months": 2,

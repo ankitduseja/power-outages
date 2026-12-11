@@ -1,15 +1,32 @@
 {
   "100mva power transformer-1": null,
   "100mva power transformer-2": null,
+  "100mva power transformer-2 nrs dbpura": null,
+  "20 mva power transformer-2 at somanahalli bengaluru": null,
+  "220 66 11 kv hebbal": null,
+  "66 11kvs s urdigere": null,
+  "aimangala": null,
   "baddihalli": null,
   "banashankari 3rd stage arehalli": null,
   "beladhara": null,
   "bellavi": null,
   "benkikere": null,
+  "bg kere": {
+    "lat": 12.92071,
+    "lon": 77.67733
+  },
+  "brigade orchade": null,
   "byandana halli": null,
   "bylakonena halli": null,
+  "c n halli": {
+    "lat": 12.99987,
+    "lon": 77.54203
+  },
   "c t kere": null,
+  "changavara": null,
   "chikkagollarahatti": null,
+  "devnahalli": null,
+  "doddasarangi": null,
   "existing nrs db pura - vijayapura sc line": null,
   "forest gate industrial area": null,
   "g hosahalli": {
@@ -18,11 +35,15 @@
   },
   "gowribidanur": null,
   "hagalawadi": null,
+  "hangal": null,
   "harohalli line-1 bay at somanahalli": null,
+  "heggere": null,
+  "hennurroad": null,
   "hulimangala": {
     "lat": 12.8227,
     "lon": 77.64954
   },
+  "javagondanahalli": null,
   "kachohalli": {
     "lat": 13.00975,
     "lon": 77.47947
@@ -44,6 +65,8 @@
     "lon": 77.72728
   },
   "kolala": null,
+  "kora": null,
+  "kundanna": null,
   "machohalli": {
     "lat": 13.00656,
     "lon": 77.45206
@@ -53,10 +76,18 @@
     "lon": 77.45405
   },
   "masabul masabalu": null,
+  "mathighatta gate": null,
+  "melekote": null,
+  "mussbevinahalli": null,
+  "nagasamudra": null,
   "pillagumpa": null,
   "pipeline industrial area": {
     "lat": 13.04443,
     "lon": 77.52425
+  },
+  "rampura": {
+    "lat": 12.84113,
+    "lon": 77.32713
   },
   "rashi residency": {
     "lat": 12.98817,
@@ -76,13 +107,21 @@
     "lat": 13.01648,
     "lon": 77.71748
   },
+  "shoba apartment": null,
   "somalapura": {
     "lat": 12.9686,
     "lon": 77.86124
   },
   "somanahalli-bidadi line-1 bay at somanahalli": null,
+  "somanahalli-kanakapura line 1 bay at somanahalli bengaluru": null,
   "somanahalli-tatguni line bay at somanahalli": null,
   "srs davanagere": null,
+  "srs davangere": null,
+  "t gollahalli": {
+    "lat": 12.82153,
+    "lon": 77.58527
+  },
+  "t k halli-akkurmole": null,
   "tavarekere": {
     "lat": 12.922,
     "lon": 77.60963
@@ -91,10 +130,19 @@
     "lat": 12.72431,
     "lon": 77.64801
   },
+  "tubagere": null,
+  "tumkur": {
+    "lat": 13.01553,
+    "lon": 77.55513
+  },
   "turuvekere": null,
   "ungra": null,
   "vaddarahalli": {
     "lat": 12.75222,
     "lon": 77.52708
+  },
+  "widia": {
+    "lat": 13.05119,
+    "lon": 77.50731
   }
 }
