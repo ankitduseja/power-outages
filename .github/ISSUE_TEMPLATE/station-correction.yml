@@ -1,0 +1,55 @@
+name: Substation / Area Mapping Correction
+description: Suggest a correction or addition to the Bengaluru area-to-substation directory (stations.json).
+title: "[Station Correction] "
+labels: ["station-data", "community-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Spotted a wrong substation, upstream 220 kV station, BESCOM division, or load capacity for a Bengaluru area?
+        Fill out the fields below to help keep the community directory accurate.
+        **Please do not include personal home addresses, phone numbers, or BESCOM RR/Account numbers.**
+
+  - type: input
+    id: area
+    attributes:
+      label: Bengaluru Area / Locality
+      description: General neighborhood or layout name (e.g. Indiranagar 2nd Stage, Whitefield, HSR Sector 2).
+      placeholder: e.g. Indiranagar 2nd Stage
+    validations:
+      required: true
+
+  - type: input
+    id: current_station
+    attributes:
+      label: Currently Shown Substation (if any)
+      description: What the app currently displays for this area.
+      placeholder: e.g. 66/11 kV Indiranagar MUSS
+
+  - type: input
+    id: correct_station
+    attributes:
+      label: Correct 66/11 kV Substation / MUSS
+      description: The actual serving 66/11 kV substation or MUSS.
+      placeholder: e.g. 66/11 kV HAL MUSS
+    validations:
+      required: true
+
+  - type: input
+    id: upstream_station
+    attributes:
+      label: Upstream 220 kV Receiving Station (optional)
+      placeholder: e.g. 220/66 kV Hoodi Receiving Station
+
+  - type: input
+    id: division_capacity
+    attributes:
+      label: BESCOM Division & Capacity / Peak Load (optional)
+      placeholder: e.g. Indiranagar Division (E4), 2x31.5 MVA / 30 MW
+
+  - type: textarea
+    id: source
+    attributes:
+      label: Reference / Source (optional)
+      description: Link to a BESCOM Line Clear PDF/Excel notice, KPTCL announcement, or OpenStreetMap node.
+      placeholder: https://bescom.karnataka.gov.in/...

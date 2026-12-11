@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BESCOM Outages Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BESCOM Power Outages - Hosakote Division
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-11-29_hosakote_1000@bescom-outages
+DTSTAMP:20261211T100334Z
+DTSTART;TZID=Asia/Kolkata:20261129T100000
+DTEND;TZID=Asia/Kolkata:20261129T160000
+SUMMARY:Power Cut: Hosakote [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: Hosakote\nDivision: BRAZ / BRAZ / BI
+ AL Division\nSubstations: Hosakote\, 220kV R/s KIADB HP and its down strea
+ m 220kV Ekarajapura\, 66/11kV Volvo\, 66/11kV Pillagumpa\, 66/11kV Sulibel
+ e\, 66/11kV Channarayaptna\, 66/11kV Nandagudi\, Devanahalli\, 220/66/11kV
+  KIADB R/S\, 220KV BIAL BEGUR (220KV NRS Dbpura)\, Hosakote Division\, 220
+ kV BIAL BEGUR\, 66kV Vidyangara\, 66kV Budigere\, BIAL-1&2 EHT\, ITC EHT\n
+ Feeders: 220KV KIADB Line Bay\nAffected Areas: Grindwell Nortan\, Orient B
+ ell ceramics\, SHELL\, BPH minor irigation\, BOEING\, KIADB industrial are
+ as\, 66kV Indo MIM\, 66kV HSS\nReason: For quarterly maintenance work of 2
+ 20kV KIADB HP & Downstream stations \,Nandagudi\,Devanhalli\nAlternate Sup
+ ply: No
+LOCATION:Grindwell Nortan\, Orient Bell ceramics\, SHELL\, BPH minor irigat
+ ion\, BOEING\, KIADB industrial areas
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+END:VCALENDAR

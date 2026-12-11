@@ -1,0 +1,5833 @@
+{
+  "generated_at_utc": "2026-12-10T11:51:10Z",
+  "station_count": 191,
+  "geo_located_count": 134,
+  "sources": [
+    "Official BESCOM/KPTCL Line Clear Schedules",
+    "OpenStreetMap (power=substation, Bengaluru)"
+  ],
+  "stations": [
+    {
+      "name": "(1)220kV KIADB HP line 1&2 and (2) Haraluru Muddenahalli line 1&2 from 400/220 kV DHP station,(3) 220kV Bus1,Bus2 & Transfer Bus",
+      "slug": "1-220kv-kiadb-hp-line-1-2-and-2-haraluru-muddenahalli-line-1-2-from-400-220-kv-dhp-station-3-220kv-bus1-bus2-transfer-bus",
+      "voltage": "220 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Hosakote ,Nandagudi,Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "400kV Devanahalli HW park",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "220 Khodays glass factory station",
+      "slug": "220-khodays-glass-factory-station",
+      "voltage": "220/66 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "HSR Layout and Jayanagara",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "Subramanyapura",
+      "peak_load_mw": "12 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Konanakunte",
+        "Thalaghattapura",
+        "Doddakallasandra",
+        "Shreenidhi layout",
+        "Avalahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.87357,
+      "lon": 77.5658,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/33kV GIS Sub Station, Central Silk Board",
+      "slug": "220-33kv-gis-sub-station-central-silk-board",
+      "voltage": "220/33 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "220 33Kv Central Silk Board"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "BMRCL",
+      "lat": 12.91562,
+      "lon": 77.62457,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/11 kV Nagarabhavi",
+      "slug": "220-66-11-kv-nagarabhavi",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "North",
+      "division": "Rajajinagar",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "NRS",
+      "peak_load_mw": "5 MW",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [
+        "66/11kV Nagarabhavi"
+      ],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "220/66/11 kV NRS R/s station",
+      "slug": "220-66-11-kv-nrs-r-s-station",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ NORTH & BMAZ SOUTH",
+      "circle": "West and North",
+      "division": "Rajajinagar",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "NRS",
+      "peak_load_mw": "35 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "24.06.2026"
+      ],
+      "areas": [
+        "Manjunathnagara",
+        "Shivanagara",
+        "Gayithrinagara",
+        "Prakash nagara",
+        "LN pura Subramanyanagara",
+        "Vijayanagar",
+        "Rajajinagar 2nd block",
+        "6th Block Rajajinagar",
+        "Amarjyothi",
+        "Nagara"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "220/66/11kV Dabaspete",
+      "slug": "220-66-11kv-dabaspete",
+      "voltage": "220/66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Nelamangala",
+      "kptcl_circle": "Ramanagara",
+      "kptcl_division": "Nelamangala",
+      "peak_load_mw": "130 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Dabaspete",
+        "Lakkuru",
+        "Devarahosahalli",
+        "Halenijagal",
+        "Honnenahalli",
+        "Veerasagara",
+        "Kamalapura",
+        "Beeragondanahalli",
+        "Kengal Kempohalli",
+        "Hosahalli",
+        "Kerekathiganuru",
+        "Melekathiganuru",
+        "lakshmipura",
+        "Narasipura",
+        "Agakuppe"
+      ],
+      "downstream_stations": [
+        "66kV stations and 11kV Feeders catering"
+      ],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "220/66/11kV GIS Brindavanaand",
+      "slug": "220-66-11kv-gis-brindavanaand",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "BMAZ North",
+      "division": "N4, N5 and N6 Peenya",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "Peenya",
+      "peak_load_mw": "",
+      "capacity_mva": "31.5MVA",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.01729,
+      "lon": 77.50673,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/11KV HAL R/S",
+      "slug": "220-66-11kv-hal-r-s",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ NORTH & BMAZ SOUTH",
+      "circle": "South and East",
+      "division": "Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "TL and SS Div Hoody",
+      "peak_load_mw": "",
+      "capacity_mva": "31.5MVA",
+      "feeders": [
+        "All 11 kV feeders",
+        "F4",
+        "F6",
+        "F10",
+        "F19"
+      ],
+      "areas": [
+        "some portions of Indiranagara",
+        "J.B nagar",
+        "dommlur",
+        "sanjayanagara",
+        "some portions of malleshpalya",
+        "ADA",
+        "LIC colony"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.96863,
+      "lon": 77.66224,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/11kV Haralur Muddenahalli Receiving Station",
+      "slug": "220-66-11kv-haralur-muddenahalli-receiving-station",
+      "voltage": "220/66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Haralur",
+      "kptcl_circle": "BMAZ",
+      "kptcl_division": "KPTCL",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Haralur"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "220/66/11kv Hebbal",
+      "slug": "220-66-11kv-hebbal",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "North",
+      "division": "c2,c5,e1,c4 ,bensondown",
+      "kptcl_circle": "BMAZ north",
+      "kptcl_division": "hebbal",
+      "peak_load_mw": "45 MW",
+      "capacity_mva": "20MVA",
+      "feeders": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F12",
+        "F13",
+        "F14"
+      ],
+      "areas": [
+        "Annad Nagar",
+        "outer ring road",
+        "cholanagar",
+        "Guddappa reddy layout",
+        "millers road",
+        "nandhi durga layout",
+        "Mei block",
+        "Axis Bank JC nagar and jayamahal 1st main road RT Nagar",
+        "Fun World Benson down",
+        "fun world",
+        "TV tower",
+        "Hebbal",
+        "Munareddypalya",
+        "Ramanth Nagar",
+        "Ganaga nagar",
+        "chamudhi nagar",
+        "Dinnur and Dinnur main road",
+        "P&T colony",
+        "EX service men colony RT nagar 2nd block Nruppa layout",
+        "MLA layout",
+        "Ganganagar extension",
+        "RBI colony",
+        "HMT layout",
+        "Pillappa block and vasanthappa block"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.03051,
+      "lon": 77.58238,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/11kV HSR Layout R/s",
+      "slug": "220-66-11kv-hsr-layout-r-s",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ South",
+      "circle": "South",
+      "division": "HSR Layout",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "",
+      "capacity_mva": "150MVA",
+      "feeders": [
+        "HSR F5",
+        "F25",
+        "F23",
+        "F26"
+      ],
+      "areas": [
+        "Bommanahalli",
+        "HSR Layout",
+        "Kudulu",
+        "Jakkasandra",
+        "Kaikondanahalli",
+        "Somasundarapalya",
+        "Hosapalya",
+        "Koramanagala"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.90223,
+      "lon": 77.64956,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/11kV HSR Layout R/s (66/11kV side only)",
+      "slug": "220-66-11kv-hsr-layout-r-s-66-11kv-side-only",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "HSR Layout",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "13 MW",
+      "capacity_mva": "31.5MVA",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Bommanahalli",
+        "HSR Layout",
+        "Kudulu",
+        "Jakkasandra",
+        "Kaikondanahalli",
+        "Somasundarapalya",
+        "Hosapalya",
+        "Koramanagala"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "220/66/11kV ITI GIS station",
+      "slug": "220-66-11kv-iti-gis-station",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "East",
+      "division": "Whitefield and indirangara",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "TL and SS Div Hoody",
+      "peak_load_mw": "",
+      "capacity_mva": "31.5MVA",
+      "feeders": [
+        "F6",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F11",
+        "F12",
+        "F16 & F17",
+        "F1",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F13",
+        "F14",
+        "F15 & F18"
+      ],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.00509,
+      "lon": 77.6866,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/11kV KIADB R/S",
+      "slug": "220-66-11kv-kiadb-r-s",
+      "voltage": "220/66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "60 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "KIADB industrial areas",
+        "66kV Indo MIM",
+        "66kV HSS"
+      ],
+      "downstream_stations": [
+        "66kV Indo MIM",
+        "66kV HSS"
+      ],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.15007,
+      "lon": 77.70151,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/11kV KORAMANGALA R/s",
+      "slug": "220-66-11kv-koramangala-r-s",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ South",
+      "circle": "South",
+      "division": "Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "20 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "S4 Sub-Division:- F1",
+        "F3",
+        "F4",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12",
+        "F14",
+        "F16 and S2 Sub-Division:- F5"
+      ],
+      "areas": [
+        "Forum mall",
+        "Netravati block",
+        "Jyothinivas collage",
+        "Godavari block",
+        "Kirloskar",
+        "S.T Bed",
+        "Pranidaya sanga",
+        "Judicial block",
+        "KML Village",
+        "Kapila block",
+        "Kalyan mantapa",
+        "Raheja tower",
+        "BWSSB",
+        "Prestige star tech park"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.94316,
+      "lon": 77.62404,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/11kV Manyatha Tech Park GIS Station.",
+      "slug": "220-66-11kv-manyatha-tech-park-gis-station",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "North",
+      "division": "Shivajinagar Division",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "Hebbal",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "220/66/11kV NIMHANS R/s",
+      "slug": "220-66-11kv-nimhans-r-s",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "Jayanagara and Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "24 MW",
+      "capacity_mva": "150MVA",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "S1-Nimhans",
+        "KIDWAI",
+        "Rajiv Gandhi",
+        "Sanjay Gandhi",
+        "Indira Gandhi",
+        "Jayanagar-1st",
+        "Bannerghatta road W2- RV road",
+        "MNK park",
+        "Gandhi bazar"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.94146,
+      "lon": 77.59154,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/11KV RS Naganathapura",
+      "slug": "220-66-11kv-rs-naganathapura",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "HSR Layout",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "45 MW",
+      "capacity_mva": "150MVA",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Madhura garments",
+        "Novel",
+        "Kudlu",
+        "Mico Bosch",
+        "Electronic City",
+        "AECS ''B'' BLOCK",
+        "Muneshwara Layout.Balaji L/O",
+        "Doddanagamangala",
+        "Chikka Thougur",
+        "Parappana Agrahara",
+        "Metro shop",
+        "Robert Bosch Automation India Pvt Ltd",
+        "Purvankara Apartment",
+        "Bellandur-2\"",
+        "Klassic Landmark",
+        "Naganathapura",
+        "Shobha apartment",
+        "Huskur",
+        "HP digital",
+        "CK nagar",
+        "Singasandra",
+        "Kasavanahalli",
+        "AECS A layout",
+        "Hongasandra",
+        "Ozone tech park"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.87388,
+      "lon": 77.65781,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/11kV SRS Peenya",
+      "slug": "220-66-11kv-srs-peenya",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "BMAZ NORTH",
+      "division": "Peenya Division (N4,N5,N7)",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "SRS Peenya,",
+      "peak_load_mw": "21 MW",
+      "capacity_mva": "31.5MVA",
+      "feeders": [
+        "66kV Abbigere S/s"
+      ],
+      "areas": [
+        "Grujalkshmi Appartment",
+        "Peenya 3rd stage",
+        "Dynamatic",
+        "Narayanapura",
+        "Rajgopal nagar",
+        "Vidhana Soudha",
+        "ISRO",
+        "GoraguntePalya (Related Feeders F4",
+        "Peenya 4th cross",
+        "TVS cross",
+        "yeshwanthpur",
+        "Vaishnavi",
+        "Kempegowda nagar",
+        "laggere",
+        "welcast",
+        "peenya",
+        "jindal"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.02908,
+      "lon": 77.52554,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220/66/kV Keonics Out door GIS stations",
+      "slug": "220-66-kv-keonics-out-door-gis-stations",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "HSR Layout, Chandapura",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "No areas affected"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "220k BIAL-Hoodi Line and 220kV Devanahalli-Haralur Muddenahalli Line 1 and 2",
+      "slug": "220k-bial-hoodi-line-and-220kv-devanahalli-haralur-muddenahalli-line-1-and-2",
+      "voltage": "400/220/66 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Haralur",
+      "kptcl_circle": "BMAZ",
+      "kptcl_division": "KPTCL",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Haralur"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.9952,
+      "lon": 77.71167,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220KV BAIL BEGUR (220KV NRS Dbpura)",
+      "slug": "220kv-bail-begur-220kv-nrs-dbpura",
+      "voltage": "220 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "220kV BIAL and downstream stations",
+      "slug": "220kv-bial-and-downstream-stations",
+      "voltage": "220/66 kV",
+      "zone": "BRAZ",
+      "circle": "BRAZ",
+      "division": "Hosakote",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "BIAL",
+      "peak_load_mw": "100 MW",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "220kV BIAL BEGUR",
+        "66kV Vidyangara",
+        "66kV Budigere",
+        "66kV Mandur",
+        "BIAL-1&2 EHT",
+        "ITC EHT"
+      ],
+      "downstream_stations": [
+        "66kV Vidyangara",
+        "66kV Budigere",
+        "66kV Mandur"
+      ],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.20018,
+      "lon": 77.68009,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "220kV KIADB HP & Downstream stations",
+      "slug": "220kv-kiadb-hp-downstream-stations",
+      "voltage": "220 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Hosakote Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "BIAL Division",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [
+        "21.06.2026"
+      ],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "220KV Nelamangala Line-2 Bay (220KV NRS Dbpura)",
+      "slug": "220kv-nelamangala-line-2-bay-220kv-nrs-dbpura",
+      "voltage": "220 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11 kV Bevoor, Sankalagere, Dashavara and Vandaraguppe",
+      "slug": "66-11-kv-bevoor-sankalagere-dashavara-and-vandaraguppe",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "55 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "100MVA Power Transformer-2 NRS DBPura"
+      ],
+      "areas": [
+        "Devanahalli",
+        "Brigade Orchids",
+        "Kundana and Tubgere sorrounding areas",
+        "AFTL IPP"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11 kV Kengeri satellite Town station",
+      "slug": "66-11-kv-kengeri-satellite-town-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH & BMAZ SOUTH",
+      "circle": "East,West,South",
+      "division": "RR Nagar, Rajaji nagar, Kengeri, Jayanagar, Vidhanasoudha",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "NRS",
+      "peak_load_mw": "10 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11 kv Mathikere sub station",
+      "slug": "66-11-kv-mathikere-sub-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "BMAZ NORTH",
+      "division": "Malleswram division, C3 & C6 ,C4 division",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "SRS Peenya,",
+      "peak_load_mw": "10 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11"
+      ],
+      "areas": [
+        "LG Halli",
+        "Dollars Colony",
+        "80ft Road Adithya Kalyana Mantapa",
+        "Pampa Nagar",
+        "MSRE",
+        "Pipe line road",
+        "SBM Colony Bandappa Garden",
+        "VR Layout"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kv Hebbal",
+      "upstream_source": "nearest_220kv (2.7 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.03677,
+      "lon": 77.55844,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11 kV Nandini Layout Substation",
+      "slug": "66-11-kv-nandini-layout-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Nandini Layout"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV SRS Peenya",
+      "upstream_source": "nearest_220kv (2.4 km)",
+      "operator": "KPTCL",
+      "lat": 13.011,
+      "lon": 77.5382,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11 kV REMCO GIS station",
+      "slug": "66-11-kv-remco-gis-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "North West",
+      "division": "RR Nagara Division, Rajajinagar",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "NRS",
+      "peak_load_mw": "20 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Nayandanahalli",
+        "Deepanjali Nagara",
+        "Byatarayapura",
+        "Gangondanahalli",
+        "Aziz Sait industrial area",
+        "Bapuji Nagara",
+        "Mutachari Industrial area",
+        "Muneshwara block",
+        "Ranganatha Colony"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Nagarbhavi KPTCL",
+      "upstream_source": "nearest_220kv (3.2 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.94564,
+      "lon": 77.53106,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11 kV Shoba Indra prastha Station",
+      "slug": "66-11-kv-shoba-indra-prastha-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH & BMAZ SOUTH",
+      "circle": "North, West",
+      "division": "Rajajinagar Nagara Division, Vidhana Soudha",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "NRS",
+      "peak_load_mw": "1.3 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F7",
+        "F6",
+        "F5",
+        "F11",
+        "F12"
+      ],
+      "areas": [
+        "Global mall",
+        "Sobha Indraprastha Apartment"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11 kV Srigandhakaval MUSS",
+      "slug": "66-11-kv-srigandhakaval-muss",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "North",
+      "division": "NRS Division,Rajajinagar",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "NRS",
+      "peak_load_mw": "2 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Sunkadakatte",
+        "Kamakshipalya",
+        "Malathahalli",
+        "Niligiri thopu",
+        "Hegganahalli",
+        "Annapoorneshwarinagara",
+        "Pattegarpalya",
+        "Kottigepalya",
+        "Kengunte"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Nagarbhavi KPTCL",
+      "upstream_source": "nearest_220kv (1.5 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.97874,
+      "lon": 77.50352,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11 kV Telecom Layout station",
+      "slug": "66-11-kv-telecom-layout-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH & BMAZ SOUTH",
+      "circle": "West and North",
+      "division": "Rajajinagar, Vidhana Soudha",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "NRS",
+      "peak_load_mw": "20 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "24.06.2026"
+      ],
+      "areas": [
+        "Haminagar",
+        "Vijayanagar",
+        "Telecom Layout",
+        "Agrahara",
+        "dasarahali",
+        "Indranagara"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "A Station",
+      "upstream_source": "nearest_220kv (3.7 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.96687,
+      "lon": 77.54589,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11 kV Victoria Station",
+      "slug": "66-11-kv-victoria-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH & BMAZ SOUTH",
+      "circle": "West, East and South Circle",
+      "division": "Vidhana soudha Division (W5, W3, W4), RR Nagar Division (W2), Jayanagar Division (S2)",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "NRS",
+      "peak_load_mw": "4 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "City Market",
+        "Avenue road",
+        "BVK iyengar road",
+        "RT street",
+        "CT street",
+        "Chikkapet",
+        "Nagarathpet",
+        "SP road",
+        "Town hall",
+        "JC road",
+        "Minerva Circle",
+        "KG road",
+        "Gandhi nagar",
+        "Masidi",
+        "Mysore road police quarters",
+        "Gori palya",
+        "Binny pet",
+        "New tharagu pet",
+        "Chamarajpet",
+        "AM road",
+        "Kalasipalya",
+        "Victoria Hospital",
+        "KIMS",
+        "Shankarpuram",
+        "Dental college RMU"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "A Station",
+      "upstream_source": "nearest_220kv (2.1 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.96421,
+      "lon": 77.57297,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11 kV Vidhanasoudha Station",
+      "slug": "66-11-kv-vidhanasoudha-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "East and North Circle",
+      "division": "Vidhana Soudha Division (W-4)",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "NRS",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [
+        "F2- Vidhanasoudha & F3- Vikasasoudha"
+      ],
+      "areas": [
+        "Vidhanasoudha"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kv Abbigere",
+      "slug": "66-11kv-abbigere",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "North",
+      "division": "Jalahalli (C-3,C9,N-9)",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "SRS Peenya,",
+      "peak_load_mw": "10 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV SRS Peenya",
+      "upstream_source": "nearest_220kv (4.9 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.0728,
+      "lon": 77.52868,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Alur",
+      "slug": "66-11kv-alur",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Nelamangala",
+      "kptcl_circle": "Ramanagara",
+      "kptcl_division": "Nelamangala",
+      "peak_load_mw": "14 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "SIDEDAHALLY",
+        "THAMMENAHALLY",
+        "THOTADAGUDAHALLY GANGONDANAHALLY",
+        "All11kV Feeders catering from 66/11kV Alur substation"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Sarjapur Substation",
+      "upstream_source": "nearest_220kv (6.1 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.83768,
+      "lon": 77.84629,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Apparel park S/S",
+      "slug": "66-11kv-apparel-park-s-s",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "30 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Apparel park sourrounding areas",
+        "Apparel park areas"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Arehalli",
+      "slug": "66-11kv-arehalli",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ South",
+      "circle": "South",
+      "division": "Jayanagara(S15, S18 subdivision)",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "Subramanyapura",
+      "peak_load_mw": "16 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1 to F13"
+      ],
+      "areas": [
+        "Arehalli",
+        "Ittamadu",
+        "AGS Layout",
+        "Chikalsandra",
+        "TG Layout",
+        "Bhuvneshwarinagar and areas surrounding the sub-station"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220 Khodays glass factory station",
+      "upstream_source": "nearest_220kv (5.3 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.91577,
+      "lon": 77.54337,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Attur Yelahanka sub station",
+      "slug": "66-11kv-attur-yelahanka-sub-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "North",
+      "division": "Jalahalli and Hebbal Division",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "Hebbal",
+      "peak_load_mw": "25 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F12",
+        "F13",
+        "F14"
+      ],
+      "areas": [
+        "Vidyaranyapura",
+        "DurgaTemple Vidyaranyapura",
+        "KMF",
+        "Yelahanka new town",
+        "Maruthi Nagar",
+        "M.S.Palaya",
+        "GKVK",
+        "NFBC",
+        "Purvankara Block-1",
+        "RMZ",
+        "L&T Rain Tree Bouleyard"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yelahanka CCPP",
+      "upstream_source": "nearest_220kv (2.3 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.09866,
+      "lon": 77.57032,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Austin Town S/s",
+      "slug": "66-11kv-austin-town-s-s",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH & BMAZ SOUTH",
+      "circle": "South and East",
+      "division": "Koramangala, Indiranagar and Jayanagar",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "25.0 MW",
+      "capacity_mva": "3×20MVA",
+      "feeders": [
+        "All 11 kV feeders",
+        "F2"
+      ],
+      "areas": [
+        "Brenton Road",
+        "Shobha pearl",
+        "ICICI bank",
+        "Embassy heights",
+        "Abharan jewells",
+        "Herban life",
+        "RMZ",
+        "Ashok nagar",
+        "Garudamall",
+        "Air Force Hosp",
+        "Dommaluru",
+        "Austin Town",
+        "Vivek nagar",
+        "Trinity Church",
+        "Vijaj bank",
+        "Hotel Taj",
+        "Victoria layout",
+        "Museum Road",
+        "Albert street",
+        "king street",
+        "Museum cross road",
+        "Lavelle road",
+        "St. mark road",
+        "Y.G.Palya",
+        "KSRP"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV KORAMANGALA R/s",
+      "upstream_source": "nearest_220kv (2.5 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.96389,
+      "lon": 77.61495,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Averahalli",
+      "slug": "66-11kv-averahalli",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Nelamangala",
+      "kptcl_circle": "Ramanagara",
+      "kptcl_division": "Nelamangala",
+      "peak_load_mw": "18 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Shivagange",
+        "Kambalu",
+        "Machanahalli",
+        "Gottigere",
+        "Narayanapura",
+        "Shivanandagara",
+        "Koothghatta",
+        "Qavverahalli",
+        "Bargenehalli",
+        "Yennehole",
+        "Veerasagara",
+        "Honnenahalli Thandya",
+        "Thimmasandra",
+        "Honnarayanahalli",
+        "Govindpura",
+        "Halkuru",
+        "Mahimapura",
+        "Lakkasandra",
+        "Byadarahalli",
+        "Pallarahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11KV Bagmane Tech Muss",
+      "slug": "66-11kv-bagmane-tech-muss",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH & BMAZ SOUTH",
+      "circle": "South and East",
+      "division": "IndiraNagar & Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "TL and SS Div Hoody",
+      "peak_load_mw": "5 MW",
+      "capacity_mva": "31.5MVA",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "F8-GM palya",
+        "F11-vignayan nagar",
+        "F13- Ayappanagar"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Banaswadi Station",
+      "slug": "66-11kv-banaswadi-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ",
+      "circle": "EAST",
+      "division": "Shivajinagar",
+      "kptcl_circle": "BMAZ EAST",
+      "kptcl_division": "KPTCL",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [
+        "F1 To F21"
+      ],
+      "areas": [
+        "HRBR 1ST BLOCK",
+        "HRBR 2ND BLOCK",
+        "SERVICE ROAD",
+        "KAMMANAHALLI MAIN ROAD",
+        "CMR ROAD",
+        "BABUSAPALYA",
+        "BALACHANDRA L/O",
+        "FLOWER GARDEN",
+        "MM GARDEN",
+        "ARKAVATHI L/O",
+        "ANJANADRI L/O ENCLAVE",
+        "DIVYA UNNATHY L/O",
+        "VIJANDRA GARDEN",
+        "MALLAPPA L/O",
+        "PRAKRUTHI TOWN SHIP",
+        "BALAJI L/O",
+        "GNR GARDEN AND CHELEKERE100 FEET ROAD",
+        "80FEET ROAD AND SUBBAIYANAPALYA",
+        "HORAMAVU",
+        "MUNIREDDY L/O",
+        "VIJAYA BANK COLONY",
+        "NISARGA COLONY",
+        "NANDANAM COLONY AMAR AGENGY",
+        "P&T L/O PAPPAIAH L/O",
+        "COCONET GREW L/O ASHWARED COLONY"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "66/11kV HBR Layout S/s",
+      "upstream_source": "nearest_220kv (2.5 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.02039,
+      "lon": 77.64903,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Bannerghatta station",
+      "slug": "66-11kv-bannerghatta-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "BMAZ South/BRAZ",
+      "division": "HSR Layout (S-10) Chandapura (Jigani)",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "Subramanyapura",
+      "peak_load_mw": "18 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "25.06.2026"
+      ],
+      "areas": [
+        "Weavers coloney",
+        "Gottigere",
+        "Mantapa",
+        "Purvankara",
+        "AMC College",
+        "Ragihalli",
+        "Kasaraguppe",
+        "National Park",
+        "Basavanapura",
+        "Mylasandra",
+        "Bytarayandoddi",
+        "Lakshmipura",
+        "Shivanahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Bharathiyacity",
+      "slug": "66-11kv-bharathiyacity",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "North",
+      "division": "Shivajinagar Division, E9",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "Hebbal",
+      "peak_load_mw": "7 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1",
+        "F2",
+        "F6",
+        "F7",
+        "F9",
+        "F11",
+        "F12",
+        "F13",
+        "F14",
+        "F15",
+        "F17",
+        "F18"
+      ],
+      "areas": [
+        "Bharathiyacity",
+        "Nagenahalli",
+        "Bhairathayi bande",
+        "area feed by E9",
+        "E13 and bharathiyacity"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11KV BTM Layout",
+      "slug": "66-11kv-btm-layout",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "HSR Layout(S10, S19, S8 Sub division S14 Jayanagara",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "Subramanyapura",
+      "peak_load_mw": "25 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Kaveri Nagar",
+        "Hulimavu",
+        "Akshaya Nagar",
+        "Hongasandra",
+        "BTS layout",
+        "Kodichikkanahalli",
+        "Vijaya Bank layour",
+        "Vishwapriya layout surrounding Area"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kv Byadarahalli",
+      "slug": "66-11kv-byadarahalli",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "West",
+      "division": "K2, N6, N8",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "SRS PEENYA",
+      "peak_load_mw": "30 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Sunkadakatte Industrial Area",
+        "Bairaveshwara Nedikerrappa Industrial Area",
+        "D -Group Layout",
+        "Andrahalli",
+        "Tunganagar"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Byatarayanapura",
+      "slug": "66-11kv-byatarayanapura",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "North",
+      "division": "Jalahalli& Hebbal Division",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "Hebbal",
+      "peak_load_mw": "19 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1",
+        "F2",
+        "F6",
+        "F19",
+        "F7",
+        "F8",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F20"
+      ],
+      "areas": [
+        "L&T Phase-1",
+        "L&T Tech Park",
+        "Spark One Mall",
+        "Parvathamma Layout",
+        "Telecom Layout",
+        "Century",
+        "Madhvana Enterprises"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Cessna sub-stationnaformer 1 & 2",
+      "slug": "66-11kv-cessna-sub-stationnaformer-1-2",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ South",
+      "circle": "South",
+      "division": "Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "TL and SS Div Hoody",
+      "peak_load_mw": "",
+      "capacity_mva": "31.5MVA",
+      "feeders": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Devarabisanahalli S/s",
+      "slug": "66-11kv-devarabisanahalli-s-s",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "HSR Layout & Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "26 MW",
+      "capacity_mva": "31.5MVA",
+      "feeders": [
+        "All 11 kV feeders",
+        "S7 Sub Division:- F2",
+        "F5",
+        "F8",
+        "F9",
+        "F11",
+        "F14 S17 Sub division:F4",
+        "F10",
+        "F16"
+      ],
+      "areas": [
+        "Bellandur",
+        "RMZ",
+        "Devarabisanahalli",
+        "Kariyammanapalya",
+        "Akme projects",
+        "Anupama",
+        "Total Mall",
+        "Shobha IRIS"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV DLF(Annabel)",
+      "slug": "66-11kv-dlf-annabel",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "HSR Layout(S8,S10 subdivision)",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "Subramanyapura",
+      "peak_load_mw": "3 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "DLF Apartment"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Electronic City Ph-2 Sec-1 (Velankani) S/s",
+      "slug": "66-11kv-electronic-city-ph-2-sec-1-velankani-s-s",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "HSR Layout",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "45 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Electronic City Ph-1",
+        "Doddathagur",
+        "Bommanahalli",
+        "NJR Layout",
+        "Chikkthogur",
+        "Hongsandra",
+        "Konnappana Agrahara"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kv Elita Promonade muss",
+      "slug": "66-11kv-elita-promonade-muss",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "Jayanagar",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "Subramanyapura",
+      "peak_load_mw": "5 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Elita Promenade Appartments",
+        "K.R layout",
+        "Sharadanagar",
+        "chunchughatta and area surronding sub-station"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11KV Exora Business Muss",
+      "slug": "66-11kv-exora-business-muss",
+      "voltage": "220/66 kV",
+      "zone": "BMAZ South",
+      "circle": "South",
+      "division": "Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "TL and SS Div Hoody",
+      "peak_load_mw": "3 MW",
+      "capacity_mva": "31.5MVA",
+      "feeders": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F12"
+      ],
+      "areas": [
+        "F4 Kalyani Gate",
+        "F15 Kariyamana Agrahara"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.93799,
+      "lon": 77.69729,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11KV Gokula",
+      "slug": "66-11kv-gokula",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "North",
+      "division": "Jalahalli",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "Peenya",
+      "peak_load_mw": "50 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F10",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "areas": [
+        "BELEHT",
+        "HMT EHT",
+        "Gangamma circle",
+        "Ramachandrapura",
+        "BEL colony",
+        "HMT industries",
+        "Prestige appartment",
+        "Dodda bommasandra",
+        "MTRDC",
+        "Mathikere Flyover"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kv Hebbal",
+      "upstream_source": "nearest_220kv (3.4 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.04417,
+      "lon": 77.55388,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV GTP S/s",
+      "slug": "66-11kv-gtp-s-s",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "HSR Layout & Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "10 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Devarabisanahalli",
+        "Adarsha",
+        "Sai Shrustii",
+        "Sterling Ascentia",
+        "Samvi J V Hotel"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV HBR Layout S/s",
+      "slug": "66-11kv-hbr-layout-s-s",
+      "voltage": "220/66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "East Circle",
+      "division": "Shivajinagar (Additional East) Division",
+      "kptcl_circle": "BMAZ(N)",
+      "kptcl_division": "Hebbal",
+      "peak_load_mw": "4 MW",
+      "capacity_mva": "31.5MVA",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "F2: LRP Office",
+        "F13:Sobha Chrysanthemum",
+        "F4: Jayakumar RMU",
+        "F5: Divya Shanti",
+        "F6:Govindapura",
+        "F7: Brindavan Nagar",
+        "F9: Titan Garage",
+        "F17-Gandhi nagar",
+        "F11: Byravi Apartments",
+        "F12: Hegde Nagar",
+        "F3 - Chandrika Soap Factory",
+        "F21- BMTC Depot-10",
+        "F14- Kullappa circle",
+        "F15-Bangalore East circle office",
+        "F8: Rachena Halli",
+        "F18-Nagenahalli",
+        "F10- K Narayanapura",
+        "F19- BMRCL"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.03,
+      "lon": 77.6278,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV IISC",
+      "slug": "66-11kv-iisc",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "North",
+      "division": "C2,C6 malleshwaram division",
+      "kptcl_circle": "North",
+      "kptcl_division": "Pernya",
+      "peak_load_mw": "4 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F11",
+        "F13"
+      ],
+      "areas": [
+        "Malleshwaram",
+        "SSLC board",
+        "Water supply",
+        "Dobhighat",
+        "BHEL",
+        "Yashwanthapura",
+        "Brain centre",
+        "Sadashivanagara",
+        "Mathikere",
+        "RTO and Ambedkarnagara"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "CPRI",
+      "upstream_source": "nearest_220kv (2.3 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.01504,
+      "lon": 77.56359,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV ISKCON",
+      "slug": "66-11kv-iskcon",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "HSR Layout/Jayanagara",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "Subramanyapura",
+      "peak_load_mw": "7 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Manthri apartment",
+        "Thalaghattapura",
+        "Raghuvanagalli",
+        "Gublala",
+        "kuvempu nagar",
+        "VV nagar",
+        "VV layout",
+        "Balaji Layout",
+        "Royal form"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Jayadeva S/s",
+      "slug": "66-11kv-jayadeva-s-s",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "Jayanagara and Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "38 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "IAS colony",
+        "KAS colony",
+        "NS palya industrial area",
+        "Jhanvi enclave",
+        "Ananth layout Bilekahalli village",
+        "Bilekahalli main road",
+        "4th T block Jaynagar",
+        "9th block Jayngar",
+        "East end ABCD road",
+        "BHEL layout",
+        "SRK gardens",
+        "NAL layout",
+        "Tilak nagar",
+        "9th block Jayanagar",
+        "partial 4th T block",
+        "Shanthi park and apartment",
+        "Jayadeva hospital",
+        "Ranka colony road"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV NIMHANS R/s",
+      "upstream_source": "nearest_220kv (2.5 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.92008,
+      "lon": 77.59907,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV K & C Valley MUSS",
+      "slug": "66-11kv-k-c-valley-muss",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "TL and SS Div Hoody",
+      "peak_load_mw": "4 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Challaghatta",
+        "Nagasandra",
+        "Control tower",
+        "BWSSB"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Kadubisanahalli MUSS",
+      "slug": "66-11kv-kadubisanahalli-muss",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "TL and SS Div Hoody",
+      "peak_load_mw": "9 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Dental College road",
+        "Purva Reviera",
+        "CKB Layout",
+        "Vivekandanagar",
+        "Marathahalli Bridge",
+        "Chroma Road",
+        "Meghana layout",
+        "Sapthagiri layout",
+        "Vagdevi laouyt",
+        "Vasanthanagara",
+        "Panathur Dinne",
+        "Railway track road"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11KV Kadugodi/66KV I/C & O/G lines and& 2",
+      "slug": "66-11kv-kadugodi-66kv-i-c-o-g-lines-and-2",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "East",
+      "division": "Whitefield",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "TL and SS Div Hoody",
+      "peak_load_mw": "",
+      "capacity_mva": "31.5MVA",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV KORAMANGALA R/s",
+      "upstream_source": "nearest_220kv (1.7 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.93262,
+      "lon": 77.61293,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Kanaswadi S/S",
+      "slug": "66-11kv-kanaswadi-s-s",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC Kengeri",
+      "division": "Nelamangala",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "75 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F01-OUR-NATIVE-VILLAGE",
+        "F02-KANASWADI",
+        "F03-THIMMASANDRA",
+        "F04-BSNL",
+        "F05-BTS-MILL",
+        "F06-MALLOHALLI",
+        "F07-KANNAMANGALA",
+        "F08-RAMDEVANAHALLI",
+        "F09-PUTTENAHALLI",
+        "F10-MARASANDRA",
+        "F11-ISTHURU",
+        "F12-HONNAVARA"
+      ],
+      "areas": [
+        "Vijaypura and Jangamkote",
+        "Gundamgere",
+        "Saslu",
+        "Doddabelavangala",
+        "Kanaswadi and EHT AIR"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV KATIGENAHALLI GIS",
+      "slug": "66-11kv-katigenahalli-gis",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "EAST",
+      "division": "Shivajinagar division",
+      "kptcl_circle": "North",
+      "kptcl_division": "Hebbal",
+      "peak_load_mw": "14 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F2",
+        "F12",
+        "F15",
+        "F16"
+      ],
+      "areas": [
+        "Embassy hub",
+        "vinayak nagar",
+        "Dwaraka nagar",
+        "North gate",
+        "Airforce BSF",
+        "Manipal universcity"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11Kv KHB Colony s/s",
+      "slug": "66-11kv-khb-colony-s-s",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "North",
+      "division": "Hebbal",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "Hebbal",
+      "peak_load_mw": "18 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F10",
+        "F8",
+        "F9",
+        "F11",
+        "F12",
+        "F13"
+      ],
+      "areas": [
+        "Yelahanka old Town",
+        "Yelahanka New Town",
+        "Yelahanka Industrial Layout",
+        "Yelahanka 4th& 5th Phase",
+        "chikka bommasandra",
+        "Anantha pura",
+        "Puttenahalli",
+        "Ramagondanahalli",
+        "Kempanahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Kumbalagodu",
+      "slug": "66-11kv-kumbalagodu",
+      "voltage": "220/66 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "BMAZ West",
+      "division": "Kengeri(K1 subdivision)",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "Subramanyapura",
+      "peak_load_mw": "35 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Byrohalli",
+        "Ramohalli",
+        "Kengeri Town",
+        "Bidadi Rural",
+        "Devikiran",
+        "Deccan Herrald",
+        "KAIDB 1st phase",
+        "KAIDB 2nd phase",
+        "Geruplaya industrial area",
+        "ISRO",
+        "Gonipura",
+        "BGS",
+        "Kengeri",
+        "Brigade ponorama",
+        "Srirama badavane",
+        "Kanminike",
+        "Sandeep thota",
+        "Chalghatta",
+        "MLC compound"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.87042,
+      "lon": 77.4452,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV MUSS Nelagedaranahalli",
+      "slug": "66-11kv-muss-nelagedaranahalli",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "BMAZ NORTH",
+      "division": "Peenya Division N5, N4,K2, ANDARAHALLI",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "SRS Peenya,",
+      "peak_load_mw": "21 MW",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Siddarth nagar",
+        "bmtc ev charging",
+        "shobh ruby",
+        "nelagedaranahalli",
+        "abhimani nagar",
+        "BELMAR layout",
+        "andarahalli",
+        "nandagokula",
+        "tigalarapalya",
+        "karihobanahalli",
+        "reema conductors",
+        "KAP Ltd",
+        "nagasandra",
+        "tippenahalli",
+        "kempaiah garden"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV MUSS Welcast",
+      "slug": "66-11kv-muss-welcast",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "BMAZ NORTH",
+      "division": "Peenya Division N5, SHETTYHALLI, DASARAHALLI O&M",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "SRS Peenya,",
+      "peak_load_mw": "21 MW",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Grujalkshmi Appartment",
+        "Ramesh road",
+        "Dasarahalli",
+        "shettihalli",
+        "garrision",
+        "ayyapa temple",
+        "welcast factory",
+        "peenya 1st stage",
+        "wipro",
+        "ksrtc"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Nandini L/o MUSS",
+      "slug": "66-11kv-nandini-l-o-muss",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "North",
+      "division": "Malleshwaram, Rajajinagar & Peenya (C-1, N-1 & N-7 Sub-division)",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "Peenya",
+      "peak_load_mw": "13 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F01-NANDINI-LAYOUT",
+        "F02-RMC",
+        "F03-SOAP-FACTORY",
+        "F05-MAHALAXMI-LAYOUT",
+        "F07-F-NANDINI-LAYOUT",
+        "F08-MEI &-INDUSTRIAL-AREA",
+        "F10-JAIMARUTHINAGARA",
+        "F11-KURUBARAHALLI",
+        "F12-GANESHA-TEMPLE",
+        "F13-1_2_3RD_BLOCK_NANDINI_LAYOUTF",
+        "14- GELEYARA BALAGA",
+        "F15- DHARSHITHA"
+      ],
+      "areas": [
+        "F-1 areas : Krishna nadanagara",
+        "MEI Road sournding area",
+        "Prasad lab",
+        "Srinivasa nagara",
+        "Sakamma badavane",
+        "APMC Quarters",
+        "RBI Quarters",
+        "Syndicate bank Quarters",
+        "MF Quarters",
+        "EWS Quarters",
+        "BPMC Quarters"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV National College GIS",
+      "slug": "66-11kv-national-college-gis",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "Jayanagara and R.R.Nagar",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "18 MW",
+      "capacity_mva": "2×31.5MVA",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "K.R.Road",
+        "Vijaya enclave",
+        "KSP RMU",
+        "Serviour street",
+        "national college local",
+        "IBM",
+        "Uttharadhi mutta",
+        "Gandhibazar",
+        "Shankarapura Police station area",
+        "Shankar cancer Hospital"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV NIMHANS R/s",
+      "upstream_source": "nearest_220kv (2.3 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.95293,
+      "lon": 77.57345,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Nelamangala",
+      "slug": "66-11kv-nelamangala",
+      "voltage": "400/220/66 kV",
+      "zone": "BRAZ",
+      "circle": "South Circle",
+      "division": "Nelamangala",
+      "kptcl_circle": "Ramanagara",
+      "kptcl_division": "Nelamangala",
+      "peak_load_mw": "30 MW",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.08677,
+      "lon": 77.39678,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Platinumcity",
+      "slug": "66-11kv-platinumcity",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "North",
+      "division": "Peenya",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "Peenya",
+      "peak_load_mw": "6 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F01-SOUTHREN RAILWAY",
+        "F02-RAGHAVENDRA-LAYOUT",
+        "F03-PROFFETIONAL CLOTHING",
+        "F04-VAISHNAVI NAKSHATRA",
+        "F05-ISRO LAYOUT",
+        "F06-HANUMAN-RMU",
+        "F07- BFW-RMUF09-F10"
+      ],
+      "areas": [
+        "Reliance",
+        "Raghavendra layout",
+        "Professional clothing",
+        "BFW",
+        "BrigadeTwin tower",
+        "Brigade Deccan heights",
+        "Platinumcity appartment"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Pottery Road MUSS",
+      "slug": "66-11kv-pottery-road-muss",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "EAST",
+      "division": "Shivajinagar division",
+      "kptcl_circle": "North",
+      "kptcl_division": "Hebbal",
+      "peak_load_mw": "10 MW",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Maruthi Sevanagar",
+        "Jai Bharath nagar",
+        "Frazer Town",
+        "Cox Town",
+        "Benson town",
+        "Richards town",
+        "Davis Road",
+        "Mosque Road",
+        "Biyappana Halli",
+        "Nagena Palya",
+        "Lingaraj Puram",
+        "Halsoor",
+        "Jeevana halli",
+        "R K Road",
+        "Coles Road Tanery Road",
+        "and ITC",
+        "Details are enclosed along with LC Proposal"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "66/11kV HBR Layout S/s",
+      "upstream_source": "nearest_220kv (3.3 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.00188,
+      "lon": 77.61908,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Prestige Falcon City Substation",
+      "slug": "66-11kv-prestige-falcon-city-substation",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "Jayanagara : S6",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "Subramanyapura",
+      "peak_load_mw": "5 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Prestige falcon city apartment"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Prestige jindal City",
+      "slug": "66-11kv-prestige-jindal-city",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRAZ",
+      "division": "Nelamangala",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "SRS Peenya",
+      "peak_load_mw": "5 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Tumkur Road",
+        "Prestige Jindal City",
+        "Prakruthi Layout",
+        "Mayana Layout",
+        "Thotadagudahalli",
+        "Anchepalya"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV GIS Brindavanaand",
+      "upstream_source": "nearest_220kv (4.8 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.0559,
+      "lon": 77.48656,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Provident",
+      "slug": "66-11kv-provident",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "BMAZ West",
+      "division": "Kengeri(K1 subdivision)",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "Subramanyapura",
+      "peak_load_mw": "2 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Provident Sunworth apartment"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "66/11kV Kumbalagodu",
+      "upstream_source": "nearest_220kv (3.2 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.88462,
+      "lon": 77.47127,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV PURVANKARA MUSS",
+      "slug": "66-11kv-purvankara-muss",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ NORTH",
+      "circle": "EAST",
+      "division": "Shivajinagar division",
+      "kptcl_circle": "North",
+      "kptcl_division": "Hebbal",
+      "peak_load_mw": "1.5 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F02-PURUVANKARA",
+        "F3",
+        "F4",
+        "F5",
+        "F7",
+        "F8",
+        "F09-PURUVANKARA F13"
+      ],
+      "areas": [
+        "Purvankara apartment",
+        "gavigudi",
+        "kalkere road",
+        "poorna pragnya",
+        "maragondanahalli",
+        "halehalli",
+        "byrathi village",
+        "byrathi bande",
+        "kanakashree layout",
+        "kyalasanahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220 Khodays glass factory station",
+      "upstream_source": "nearest_220kv (3.1 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.8606,
+      "lon": 77.54098,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV Rajankunte",
+      "slug": "66-11kv-rajankunte",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "North",
+      "division": "Additional Central Yelahanka C7",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "BIAL Division",
+      "peak_load_mw": "15 MW",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Rajankunte",
+        "Marasandra Vilage",
+        "Bytha vilage",
+        "Adivishwanthapura village",
+        "Gatinaganahalli village",
+        "KMF industry"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV RMV",
+      "slug": "66-11kv-rmv",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "North",
+      "division": "C2,C4,C6,C9. Malleshwaram, Jalahalli,Hebbal",
+      "kptcl_circle": "North",
+      "kptcl_division": "Pernya",
+      "peak_load_mw": "10 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1",
+        "F2",
+        "F3",
+        "F4",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F12",
+        "F13"
+      ],
+      "areas": [
+        "malleshwaram",
+        "Dollars colony",
+        "New BEL road",
+        "Devi nagara",
+        "IISC layout",
+        "Sanjaynagar",
+        "Sadashivanagara IISC EHT line",
+        "Lottegollahalli",
+        "VSNL",
+        "Aadhar building",
+        "Kotelpatil appartment",
+        "ISRO layout"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kv Hebbal",
+      "upstream_source": "nearest_220kv (1.9 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.0368,
+      "lon": 77.5664,
+      "sources": [
+        "BESCOM Official Line Clear",
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "66/11kV S/s Brigade Orchade",
+      "slug": "66-11kv-s-s-brigade-orchade",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC Kengeri",
+      "division": "Hoskote",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "75 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F1 -Signature club",
+        "F2-Aspen",
+        "F 3 -Junipar F4-Park Side",
+        "F8-Arcade F10-Keno",
+        "F11-Deodar"
+      ],
+      "areas": [
+        "Devanahalli",
+        "Kundana",
+        "Brigade Orchade",
+        "D Cross",
+        "Doddaballapura Local areas"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV S/s D.Cross",
+      "slug": "66-11kv-s-s-d-cross",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "75 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Devanahalli",
+        "Kundana",
+        "Brigade Orchade",
+        "D Cross",
+        "Doddaballapura Local areas"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV S/s Devnahalli",
+      "slug": "66-11kv-s-s-devnahalli",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC Kengeri",
+      "division": "Hoskote",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "75 MW",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Devanahalli",
+        "Kundana",
+        "Brigade Orchade",
+        "D Cross",
+        "Doddaballapura Local areas"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV S/s Doddabelavangala",
+      "slug": "66-11kv-s-s-doddabelavangala",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "75 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders",
+        "F01-HADRIPURA",
+        "F02-DODDABELVANGALA",
+        "F03-NICHOLUS",
+        "F04-HULIKUNTE",
+        "F05-HUSKUR",
+        "F06-SASALU",
+        "F07-SAKKAREGOLLAHALLI",
+        "F08-KOLIGERE",
+        "F09-NARANAHALLI",
+        "F10-KHANIMATA",
+        "F11-SONNENAHALLI",
+        "F12-RAMPURA"
+      ],
+      "areas": [
+        "Vijaypura and Jangamkote",
+        "Gundamgere",
+        "Saslu",
+        "Doddabelavangala",
+        "Kanaswadi and EHT AIR"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV S/s Gundamgere",
+      "slug": "66-11kv-s-s-gundamgere",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV S/s Gundamgerre",
+      "slug": "66-11kv-s-s-gundamgerre",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC Kengeri",
+      "division": "Nelamangala",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "75 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F01-GUNDAMGERE",
+        "F02-KAMENAHALLI",
+        "F03-NELLUKUNTE",
+        "F04-SULAKUNTE",
+        "F05-UJJANI",
+        "F06-HOSAHALLI",
+        "F07-AROOD I",
+        "F08-BANAVATHI",
+        "F09-MAKALI",
+        "F10-HANUMANTHAPURA"
+      ],
+      "areas": [
+        "Vijaypura and Jangamkote",
+        "Gundamgere",
+        "Saslu",
+        "Doddabelavangala",
+        "Kanaswadi and EHT AIR"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV S/s Kundanna",
+      "slug": "66-11kv-s-s-kundanna",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC Kengeri",
+      "division": "Hoskote",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "75 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "F2-BEERASANDRA",
+        "F3-KUNDANA",
+        "F4-DODDACHIMANAHALLI",
+        "F5-RAMANATHPURA",
+        "F6-CHAPPARAKALLU",
+        "F7-IVC ROAD",
+        "F8-SINGARAHALLI F9-TINDLU",
+        "F10-UGANAVADI",
+        "F11-D C OFFICE",
+        "F12-PANDITHPURA"
+      ],
+      "areas": [
+        "Devanahalli",
+        "Kundana",
+        "Brigade Orchade",
+        "D Cross",
+        "Doddaballapura Local areas"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV S/s Saslu",
+      "slug": "66-11kv-s-s-saslu",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "75 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders",
+        "SF01-MACHHENAHALLI",
+        "SF03-KANAKENAHALLI",
+        "SF04-SRIRAMANAHALLI"
+      ],
+      "areas": [
+        "Vijaypura and Jangamkote",
+        "Gundamgere",
+        "Saslu",
+        "Doddabelavangala",
+        "Kanaswadi and EHT AIR"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV S/s Tubagere",
+      "slug": "66-11kv-s-s-tubagere",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC Kengeri",
+      "division": "Nelamangala",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "60 MW",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Chikkaballapura Town",
+        "Chikkabalapura Industrial Area",
+        "Nallimaradhaalli",
+        "Tubagere and AFTL Solar IPP"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV S/s Vijaypura & Jangamkotte",
+      "slug": "66-11kv-s-s-vijaypura-jangamkotte",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC Kengeri",
+      "division": "Hoskote",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "75 MW",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Vijaypura and Jangamkote",
+        "Gundamgere",
+        "Saslu",
+        "Doddabelavangala",
+        "Kanaswadi and EHT AIR"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Sarakki Sub-Station",
+      "slug": "66-11kv-sarakki-sub-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ SOUTH",
+      "circle": "South",
+      "division": "Jayanagar / Koramangala",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "HSR Layout",
+      "peak_load_mw": "40.0 MW",
+      "capacity_mva": "31.5MVA",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Shakambari Nagara",
+        "Pipe line road",
+        "Ragavendra swamy matta",
+        "JP Nagar 1st phase",
+        "Salarpuria Appt",
+        "nagarjuna Appt",
+        "Puttenahalli area",
+        "Jayangara 8th Block",
+        "Jayanagara 5Th Block",
+        "Jayangara 7th Block",
+        "ITI layout",
+        "SBI colony",
+        "Near RV dental",
+        "college surroundings",
+        "Behined LIC office",
+        "LIC colony",
+        "K R Layout",
+        "Venkatadri Layout",
+        "JP Nagar 5th Phase",
+        "Sai narsary Road",
+        "JP Nagar 6th phase"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV T.Begur",
+      "slug": "66-11kv-t-begur",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Nelamangala",
+      "kptcl_circle": "Ramanagara",
+      "kptcl_division": "Nelamangala",
+      "peak_load_mw": "25 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "MANDIGERE HASARUVALLI"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV Thyamagondlu",
+      "slug": "66-11kv-thyamagondlu",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Nelamangala",
+      "kptcl_circle": "Ramanagara",
+      "kptcl_division": "Nelamangala",
+      "peak_load_mw": "22 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66/11kV WIDIA Sub Station",
+      "slug": "66-11kv-widia-sub-station",
+      "voltage": "66/11 kV",
+      "zone": "BMAZ North",
+      "circle": "BMAZ North",
+      "division": "N9-Bagalgunte O&M, N5-Chokkasandra O&M.K2-Doddabidhrkal O&M and Nelamangala S/D-Madhnayakanahalli O&M",
+      "kptcl_circle": "BMAZ North",
+      "kptcl_division": "SRS Peenya",
+      "peak_load_mw": "7.8 MW",
+      "capacity_mva": "",
+      "feeders": [
+        "Fdr 11:Jindal",
+        "Fdr 1:Dasarahalli",
+        "Fdr2:Chokkasandra",
+        "Fdr 4:Vijayalakshmi Layout",
+        "Fdr 5:M.S.Ramaiah",
+        "F3 BIEC",
+        "Fdr 6:Manjunathanagar Fdr 7: Sidedahalli",
+        "Fdr 8:Anchepalya and Fdr 9:Parle"
+      ],
+      "areas": [
+        "Fo1-Dasarahalli",
+        "F06-Manjunath Nagar",
+        "F11-Jindal"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "66kV Adu-Line 1 & Adu-Line 2, 2xansformers at 66/11kV Leelaventure station",
+      "slug": "66kv-adu-line-1-adu-line-2-2xansformers-at-66-11kv-leelaventure-station",
+      "voltage": "66 kV",
+      "zone": "BMAZ NORTH & BMAZ SOUTH",
+      "circle": "East",
+      "division": "Indirangara",
+      "kptcl_circle": "Tr(Op) South Circle",
+      "kptcl_division": "TL and SS Div Hoody",
+      "peak_load_mw": "",
+      "capacity_mva": "2×20MVA",
+      "feeders": [
+        "All 11 kV feeders",
+        "F1",
+        "F3",
+        "F2",
+        "F5",
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F10",
+        "F12",
+        "F14"
+      ],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "A Station",
+      "slug": "a-station",
+      "voltage": "220 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.9829,
+      "lon": 77.5754,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "AIR SPT Substation",
+      "slug": "air-spt-substation",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Air Spt"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yelahanka Powergrid Substation",
+      "upstream_source": "nearest_220kv (12.9 km)",
+      "operator": "KPTCL",
+      "lat": 13.24865,
+      "lon": 77.48914,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Anjanapura Substation",
+      "slug": "anjanapura-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Anjanapura"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220 Khodays glass factory station",
+      "upstream_source": "nearest_220kv (1.8 km)",
+      "operator": "KPTCL",
+      "lat": 12.86031,
+      "lon": 77.5557,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Attibele",
+      "slug": "attibele",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Attibele"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yerandanahalli Substation",
+      "upstream_source": "nearest_220kv (7.3 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.7793,
+      "lon": 77.74357,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "B Station",
+      "slug": "b-station",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV KORAMANGALA R/s",
+      "upstream_source": "nearest_220kv (3.6 km)",
+      "operator": "KPTCL",
+      "lat": 12.97403,
+      "lon": 77.61376,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Bagmane WTC",
+      "slug": "bagmane-wtc",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Bagmane Wtc"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220k BIAL-Hoodi Line and 220kV Devanahalli-Haralur Muddenahalli Line 1 and 2",
+      "upstream_source": "nearest_220kv (2.3 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.98464,
+      "lon": 77.69385,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Banashankari",
+      "slug": "banashankari",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Banashankari"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Nagarbhavi KPTCL",
+      "upstream_source": "nearest_220kv (4.7 km)",
+      "operator": "KPTCL",
+      "lat": 12.93465,
+      "lon": 77.53875,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "BEL",
+      "slug": "bel",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "Sahakar Nagara",
+      "upstream_source": "nearest_220kv (2.6 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.0543,
+      "lon": 77.56122,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "BG Road",
+      "slug": "bg-road",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Bg Road"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Mylasandra Substation",
+      "upstream_source": "nearest_220kv (4.9 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.82191,
+      "lon": 77.58469,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Bidadi Substation",
+      "slug": "bidadi-substation",
+      "voltage": "400/220 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Bidadi"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "PGCIL",
+      "lat": 12.79859,
+      "lon": 77.40501,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Biocon",
+      "slug": "biocon",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Biocon"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yerandanahalli Substation",
+      "upstream_source": "nearest_220kv (2.4 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.80784,
+      "lon": 77.66094,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "BMRCL RSS",
+      "slug": "bmrcl-rss",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Bmrcl Rss"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "ITPL",
+      "upstream_source": "nearest_220kv (1.4 km)",
+      "operator": "BMRCL",
+      "lat": 12.98837,
+      "lon": 77.74919,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "BMTC Substation",
+      "slug": "bmtc-substation",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Bmtc"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV NIMHANS R/s",
+      "upstream_source": "nearest_220kv (1.5 km)",
+      "operator": "KPTCL",
+      "lat": 12.9543,
+      "lon": 77.59405,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Brigade Gateway Substation",
+      "slug": "brigade-gateway-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Brigade Gateway"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "CPRI",
+      "upstream_source": "nearest_220kv (3.0 km)",
+      "operator": "KPTCL",
+      "lat": 13.01475,
+      "lon": 77.55551,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Brigade Tech Gardens Brookefield",
+      "slug": "brigade-tech-gardens-brookefield",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Brigade Tech Gardens Brookefield"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "EPIP Whitefield Substation",
+      "upstream_source": "nearest_220kv (1.5 km)",
+      "operator": "Karnataka Power Transmission Corporation Limited",
+      "lat": 12.96381,
+      "lon": 77.72243,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Budigere",
+      "slug": "budigere",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Budigere"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220kV BIAL and downstream stations",
+      "upstream_source": "official",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.14224,
+      "lon": 77.73522,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Bylakere 66kV Substation",
+      "slug": "bylakere-66kv-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Bylakere"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yelahanka Powergrid Substation",
+      "upstream_source": "nearest_220kv (6.5 km)",
+      "operator": "KPTCL",
+      "lat": 13.10709,
+      "lon": 77.5202,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "C Station",
+      "slug": "c-station",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "A Station",
+      "upstream_source": "nearest_220kv (2.8 km)",
+      "operator": "KPTCL",
+      "lat": 12.99236,
+      "lon": 77.59941,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Chandapura",
+      "slug": "chandapura",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Chandapura"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yerandanahalli Substation",
+      "upstream_source": "nearest_220kv (2.9 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.79862,
+      "lon": 77.70773,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Chandra Layout",
+      "slug": "chandra-layout",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Chandra Layout"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Nagarbhavi KPTCL",
+      "upstream_source": "nearest_220kv (2.1 km)",
+      "operator": "KPTCL",
+      "lat": 12.95869,
+      "lon": 77.52871,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Chokkasandra",
+      "slug": "chokkasandra",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Chokkasandra"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Sobha Dream Acres Substation",
+      "upstream_source": "nearest_220kv (6.4 km)",
+      "operator": "KPTCL",
+      "lat": 12.87363,
+      "lon": 77.72947,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "CPRI",
+      "slug": "cpri",
+      "voltage": "220 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Cpri"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.02575,
+      "lon": 77.5813,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Doddabettahalli 66kV Substation",
+      "slug": "doddabettahalli-66kv-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Doddabettahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yelahanka CCPP",
+      "upstream_source": "nearest_220kv (3.9 km)",
+      "operator": "KPTCL",
+      "lat": 13.10029,
+      "lon": 77.55041,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Domasandra Substation",
+      "slug": "domasandra-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Domasandra"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Sobha Dream Acres Substation",
+      "upstream_source": "nearest_220kv (4.9 km)",
+      "operator": "KPTCL",
+      "lat": 12.889,
+      "lon": 77.73559,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "East Division Compound",
+      "slug": "east-division-compound",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "East Division Compound"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "A Station",
+      "upstream_source": "nearest_220kv (3.5 km)",
+      "operator": "KPTCL",
+      "lat": 12.97132,
+      "lon": 77.60494,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Ekarajapura",
+      "slug": "ekarajapura",
+      "voltage": "220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Ekarajapura"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 13.13743,
+      "lon": 77.82214,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Electric Sub-Station",
+      "slug": "electric-sub-station",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Electric"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Vikas Tech Park Substation",
+      "upstream_source": "nearest_220kv (3.1 km)",
+      "operator": "BESCOM",
+      "lat": 12.92748,
+      "lon": 77.66803,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Electronic City Phase 2",
+      "slug": "electronic-city-phase-2",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Electronic City Phase 2"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11KV RS Naganathapura",
+      "upstream_source": "nearest_220kv (3.8 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.84456,
+      "lon": 77.67589,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "EPIP Whitefield Substation",
+      "slug": "epip-whitefield-substation",
+      "voltage": "220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Epip Whitefield"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.97683,
+      "lon": 77.71768,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "ETV Substation",
+      "slug": "etv-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "Vikas Tech Park Substation",
+      "upstream_source": "nearest_220kv (0.8 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.92695,
+      "lon": 77.6907,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Federal Moghul",
+      "slug": "federal-moghul",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Federal Moghul"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yelahanka CCPP",
+      "upstream_source": "nearest_220kv (1.4 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.10361,
+      "lon": 77.58565,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Golf Links Substation",
+      "slug": "golf-links-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Golf Links"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV KORAMANGALA R/s",
+      "upstream_source": "nearest_220kv (2.2 km)",
+      "operator": "KPTCL",
+      "lat": 12.95371,
+      "lon": 77.64136,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Hagadur",
+      "slug": "hagadur",
+      "voltage": "220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Hagadur"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.97171,
+      "lon": 77.76112,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Hinduja Ecopolis Substation",
+      "slug": "hinduja-ecopolis-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Hinduja Ecopolis"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yelahanka CCPP",
+      "upstream_source": "nearest_220kv (3.8 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.12513,
+      "lon": 77.61561,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "HMT",
+      "slug": "hmt",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV SRS Peenya",
+      "upstream_source": "nearest_220kv (3.3 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.0503,
+      "lon": 77.54715,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Hoskote",
+      "slug": "hoskote",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Hoskote"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Ekarajapura",
+      "upstream_source": "nearest_220kv (8.1 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.07221,
+      "lon": 77.78877,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "ISRO Layout Substation",
+      "slug": "isro-layout-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Isro Layout"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220 Khodays glass factory station",
+      "upstream_source": "nearest_220kv (2.9 km)",
+      "operator": "KPTCL",
+      "lat": 12.89848,
+      "lon": 77.55698,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "ITC Substation",
+      "slug": "itc-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "66/11kV HBR Layout S/s",
+      "upstream_source": "nearest_220kv (3.6 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.99788,
+      "lon": 77.6236,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "ITPL",
+      "slug": "itpl",
+      "voltage": "220 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Itpl"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.98466,
+      "lon": 77.73653,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Jadigenahalli",
+      "slug": "jadigenahalli",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Jadigenahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Ekarajapura",
+      "upstream_source": "nearest_220kv (9.3 km)",
+      "operator": "KPTCL",
+      "lat": 13.05699,
+      "lon": 77.84561,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Jayanagar Substation",
+      "slug": "jayanagar-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Jayanagar"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV NIMHANS R/s",
+      "upstream_source": "nearest_220kv (1.3 km)",
+      "operator": "KPTCL",
+      "lat": 12.93232,
+      "lon": 77.58336,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Jigani Substation",
+      "slug": "jigani-substation",
+      "voltage": "220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Jigani"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.7756,
+      "lon": 77.64488,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Kachamaranahalli Substation",
+      "slug": "kachamaranahalli-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Kachamaranahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Sobha Dream Acres Substation",
+      "upstream_source": "nearest_220kv (2.4 km)",
+      "operator": "KPTCL",
+      "lat": 12.91071,
+      "lon": 77.73028,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Kambipura Substation",
+      "slug": "kambipura-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Kambipura"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "66/11kV Kumbalagodu",
+      "upstream_source": "nearest_220kv (1.0 km)",
+      "operator": "KPTCL",
+      "lat": 12.87633,
+      "lon": 77.45235,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Kanteerava Stadium",
+      "slug": "kanteerava-stadium",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Kanteerava Stadium"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "A Station",
+      "upstream_source": "nearest_220kv (2.3 km)",
+      "operator": "KPTCL",
+      "lat": 12.96989,
+      "lon": 77.59168,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Kengeri S Town",
+      "slug": "kengeri-s-town",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Kengeri S Town"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "66/11kV Kumbalagodu",
+      "upstream_source": "nearest_220kv (6.3 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.91896,
+      "lon": 77.47466,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Keonic City",
+      "slug": "keonic-city",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Keonic City"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yerandanahalli Substation",
+      "upstream_source": "nearest_220kv (3.8 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.83611,
+      "lon": 77.6634,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "KHB Yelahanka",
+      "slug": "khb-yelahanka",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Khb Yelahanka"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yelahanka CCPP",
+      "upstream_source": "nearest_220kv (0.9 km)",
+      "operator": "KPTCL",
+      "lat": 13.10928,
+      "lon": 77.57736,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Kodigehalli Substation",
+      "slug": "kodigehalli-substation",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Kodigehalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Nagarbhavi KPTCL",
+      "upstream_source": "nearest_220kv (6.6 km)",
+      "operator": "KPTCL",
+      "lat": 12.98227,
+      "lon": 77.4525,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Kondaspura",
+      "slug": "kondaspura",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Kondaspura"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "ITPL",
+      "upstream_source": "nearest_220kv (6.2 km)",
+      "operator": "KPTCL",
+      "lat": 13.03779,
+      "lon": 77.75474,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "KPTCL HMT Layout",
+      "slug": "kptcl-hmt-layout",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Kptcl Hmt Layout"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV GIS Brindavanaand",
+      "upstream_source": "nearest_220kv (2.0 km)",
+      "operator": "KPTCL",
+      "lat": 13.03447,
+      "lon": 77.50023,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "KPTCL Power substation",
+      "slug": "kptcl-power-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Kptcl Power"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Vikas Tech Park Substation",
+      "upstream_source": "nearest_220kv (1.9 km)",
+      "operator": "KPTCL",
+      "lat": 12.92698,
+      "lon": 77.67964,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "KPTCL Ramanagara Circle",
+      "slug": "kptcl-ramanagara-circle",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Kptcl Ramanagara Circle"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Nagarbhavi KPTCL",
+      "upstream_source": "nearest_220kv (3.7 km)",
+      "operator": "KPTCL",
+      "lat": 12.9359,
+      "lon": 77.52074,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "L&T Substation",
+      "slug": "l-t-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [],
+      "downstream_stations": [],
+      "upstream_station": "Sahakar Nagara",
+      "upstream_source": "nearest_220kv (0.8 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.06855,
+      "lon": 77.58839,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "LR Bande Substation",
+      "slug": "lr-bande-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Lr Bande"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "66/11kV HBR Layout S/s",
+      "upstream_source": "nearest_220kv (1.9 km)",
+      "operator": "KPTCL",
+      "lat": 13.02873,
+      "lon": 77.61033,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Mahalakshmi Layout",
+      "slug": "mahalakshmi-layout",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Mahalakshmi Layout"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "A Station",
+      "upstream_source": "nearest_220kv (3.6 km)",
+      "operator": "KPTCL",
+      "lat": 13.00114,
+      "lon": 77.54829,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Manduru",
+      "slug": "manduru",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Manduru"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220kV BIAL and downstream stations",
+      "upstream_source": "official",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.0808,
+      "lon": 77.73394,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Manyata",
+      "slug": "manyata",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Manyata"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "66/11kV HBR Layout S/s",
+      "upstream_source": "nearest_220kv (2.2 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.04814,
+      "lon": 77.61921,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Mattikere",
+      "slug": "mattikere",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Mattikere"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kv Hebbal",
+      "upstream_source": "nearest_220kv (2.7 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.03821,
+      "lon": 77.55865,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "MEI Layout",
+      "slug": "mei-layout",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Mei Layout"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV SRS Peenya",
+      "upstream_source": "nearest_220kv (4.2 km)",
+      "operator": "KPTCL",
+      "lat": 13.06154,
+      "lon": 77.50618,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "MUSS NGEF",
+      "slug": "muss-ngef",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Ngef"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11KV HAL R/S",
+      "upstream_source": "nearest_220kv (2.6 km)",
+      "operator": "KPTCL",
+      "lat": 12.99205,
+      "lon": 77.65783,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Mylasandra Substation",
+      "slug": "mylasandra-substation",
+      "voltage": "400/220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Mylasandra"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.84284,
+      "lon": 77.62423,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Nagarbhavi KPTCL",
+      "slug": "nagarbhavi-kptcl",
+      "voltage": "220 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Nagarbhavi Kptcl"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.96784,
+      "lon": 77.51178,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Nandhini Layout Substation",
+      "slug": "nandhini-layout-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Nandhini Layout"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV SRS Peenya",
+      "upstream_source": "nearest_220kv (2.4 km)",
+      "operator": "KPTCL",
+      "lat": 13.011,
+      "lon": 77.5382,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "NRS DBPura",
+      "slug": "nrs-dbpura",
+      "voltage": "66/11 kV",
+      "zone": "BRAZ",
+      "circle": "BRC",
+      "division": "Devanahalli",
+      "kptcl_circle": "BRAZ",
+      "kptcl_division": "DBPura",
+      "peak_load_mw": "15 MW",
+      "capacity_mva": "100MVA",
+      "feeders": [
+        "All 11 kV feeders"
+      ],
+      "areas": [
+        "Gundamgere",
+        "Sasalu",
+        "and Local areas",
+        "D Cross Doddabelavangala and EHT AIR EHT",
+        "Devanahalli",
+        "Brigade Orchids",
+        "Kundana and Tubgere sorrounding areas",
+        "AFTL IPP",
+        "Kundana",
+        "Brigade Orchade",
+        "D Cross",
+        "Doddaballapura Local areas",
+        "Vijaypura and Jangamkote",
+        "Saslu",
+        "Doddabelavangala",
+        "Kanaswadi and EHT AIR",
+        "Chikkaballapura Town",
+        "Chikkabalapura Industrial Area",
+        "Nallimaradhaalli",
+        "Tubagere and AFTL Solar IPP"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": null,
+      "lon": null,
+      "sources": [
+        "BESCOM Official Line Clear"
+      ]
+    },
+    {
+      "name": "Padmanabha Nagar Substation",
+      "slug": "padmanabha-nagar-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Padmanabha Nagar"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV NIMHANS R/s",
+      "upstream_source": "nearest_220kv (4.0 km)",
+      "operator": "KPTCL",
+      "lat": 12.92205,
+      "lon": 77.56075,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Platinum City Power Station",
+      "slug": "platinum-city-power-station",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Platinum City Power"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV SRS Peenya",
+      "upstream_source": "nearest_220kv (1.0 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.0355,
+      "lon": 77.53148,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Prestige Shantiniketan Substation",
+      "slug": "prestige-shantiniketan-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Prestige Shantiniketan"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "ITPL",
+      "upstream_source": "nearest_220kv (1.2 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.9897,
+      "lon": 77.7264,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Prestige Tech Forest Substation",
+      "slug": "prestige-tech-forest-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Prestige Tech Forest"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Hagadur",
+      "upstream_source": "nearest_220kv (2.7 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.95174,
+      "lon": 77.74761,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Puttenahalli Substation",
+      "slug": "puttenahalli-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Puttenahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yelahanka CCPP",
+      "upstream_source": "nearest_220kv (0.2 km)",
+      "operator": "KPTCL",
+      "lat": 13.1149,
+      "lon": 77.58391,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Raheja Mansion Substation",
+      "slug": "raheja-mansion-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Raheja Mansion"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "66/11kV HBR Layout S/s",
+      "upstream_source": "nearest_220kv (3.3 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.00078,
+      "lon": 77.62666,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Rajajeshwari Nagar",
+      "slug": "rajajeshwari-nagar",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Rajajeshwari Nagar"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220 Khodays glass factory station",
+      "upstream_source": "nearest_220kv (6.1 km)",
+      "operator": "KPTCL",
+      "lat": 12.91417,
+      "lon": 77.52854,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "RMV Layout",
+      "slug": "rmv-layout",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Rmv Layout"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kv Hebbal",
+      "upstream_source": "nearest_220kv (1.9 km)",
+      "operator": "KPTCL",
+      "lat": 13.0368,
+      "lon": 77.56641,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Sahakar Nagara",
+      "slug": "sahakar-nagara",
+      "voltage": "220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Sahakar Nagara"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 13.06554,
+      "lon": 77.58205,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Sarjapur Substation",
+      "slug": "sarjapur-substation",
+      "voltage": "220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Sarjapur"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.85866,
+      "lon": 77.7947,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Sobha Dream Acres Substation",
+      "slug": "sobha-dream-acres-substation",
+      "voltage": "220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Sobha Dream Acres"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.93094,
+      "lon": 77.7231,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Soladevanahalli",
+      "slug": "soladevanahalli",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Soladevanahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV SRS Peenya",
+      "upstream_source": "nearest_220kv (7.8 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.09102,
+      "lon": 77.49148,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Somanahalli Substation",
+      "slug": "somanahalli-substation",
+      "voltage": "400/220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Somanahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.78452,
+      "lon": 77.50737,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Somashettihalli 66kV Substation",
+      "slug": "somashettihalli-66kv-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Somashettihalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV SRS Peenya",
+      "upstream_source": "nearest_220kv (5.7 km)",
+      "operator": "KPTCL",
+      "lat": 13.08,
+      "lon": 77.51801,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "St Johns Wood Substation",
+      "slug": "st-johns-wood-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "St Johns Wood"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV KORAMANGALA R/s",
+      "upstream_source": "nearest_220kv (2.2 km)",
+      "operator": "KPTCL",
+      "lat": 12.92916,
+      "lon": 77.60965,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Subramanyapura Substation",
+      "slug": "subramanyapura-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Subramanyapura"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220 Khodays glass factory station",
+      "upstream_source": "nearest_220kv (3.3 km)",
+      "operator": "KPTCL",
+      "lat": 12.89684,
+      "lon": 77.54691,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Surya City",
+      "slug": "surya-city",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Surya City"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yerandanahalli Substation",
+      "upstream_source": "nearest_220kv (2.6 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.79222,
+      "lon": 77.70117,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Tata P.P. Solar",
+      "slug": "tata-p-p-solar",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Tata P P Solar"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11KV RS Naganathapura",
+      "upstream_source": "nearest_220kv (3.5 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.84821,
+      "lon": 77.6758,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Tataguni",
+      "slug": "tataguni",
+      "voltage": "220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Tataguni"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.84669,
+      "lon": 77.51542,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Toyota",
+      "slug": "toyota",
+      "voltage": "220 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Toyota"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL / BESCOM",
+      "lat": 12.78363,
+      "lon": 77.42398,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "VIdyanagara Substation",
+      "slug": "vidyanagara-substation",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Vidyanagara"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yelahanka CCPP",
+      "upstream_source": "nearest_220kv (6.7 km)",
+      "operator": "KPTCL",
+      "lat": 13.15291,
+      "lon": 77.63149,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Vijaya Nagar",
+      "slug": "vijaya-nagar",
+      "voltage": "66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Vijaya Nagar"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Nagarbhavi KPTCL",
+      "upstream_source": "nearest_220kv (3.0 km)",
+      "operator": "KPTCL",
+      "lat": 12.98022,
+      "lon": 77.53631,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Vikas Tech Park Substation",
+      "slug": "vikas-tech-park-substation",
+      "voltage": "220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Vikas Tech Park"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KTPCL",
+      "lat": 12.93071,
+      "lon": 77.69673,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Vrishabavathi Valley",
+      "slug": "vrishabavathi-valley",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Vrishabavathi Valley"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Nagarbhavi KPTCL",
+      "upstream_source": "nearest_220kv (3.6 km)",
+      "operator": "KPTCL",
+      "lat": 12.93648,
+      "lon": 77.52067,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Wellcast Steel",
+      "slug": "wellcast-steel",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Wellcast Steel"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "220/66/11kV SRS Peenya",
+      "upstream_source": "nearest_220kv (1.6 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.04347,
+      "lon": 77.52607,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Wheel & Axle",
+      "slug": "wheel-axle",
+      "voltage": "66/11 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Wheel Axle"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Yelahanka CCPP",
+      "upstream_source": "nearest_220kv (1.0 km)",
+      "operator": "KPTCL / BESCOM",
+      "lat": 13.1072,
+      "lon": 77.58496,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Yelahanka CCPP",
+      "slug": "yelahanka-ccpp",
+      "voltage": "220 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Yelahanka Ccpp"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPCL",
+      "lat": 13.11599,
+      "lon": 77.58211,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Yelahanka Powergrid Substation",
+      "slug": "yelahanka-powergrid-substation",
+      "voltage": "400/220 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Yelahanka Powergrid"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "Power Grid Corporation of India Limited",
+      "lat": 13.15287,
+      "lon": 77.55716,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Yerandanahalli Substation",
+      "slug": "yerandanahalli-substation",
+      "voltage": "220/66 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Yerandanahalli"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "",
+      "upstream_source": "",
+      "operator": "KPTCL",
+      "lat": 12.80848,
+      "lon": 77.68332,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    },
+    {
+      "name": "Zuzuvadi Substation",
+      "slug": "zuzuvadi-substation",
+      "voltage": "110 kV",
+      "zone": "Bengaluru",
+      "circle": "",
+      "division": "",
+      "kptcl_circle": "",
+      "kptcl_division": "",
+      "peak_load_mw": "",
+      "capacity_mva": "",
+      "feeders": [],
+      "areas": [
+        "Zuzuvadi"
+      ],
+      "downstream_stations": [],
+      "upstream_station": "Sarjapur Substation",
+      "upstream_source": "nearest_220kv (11.1 km)",
+      "operator": "TANTRANSCO",
+      "lat": 12.75893,
+      "lon": 77.80028,
+      "sources": [
+        "OpenStreetMap"
+      ]
+    }
+  ]
+}

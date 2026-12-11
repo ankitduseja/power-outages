@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BESCOM Outages Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BESCOM Power Outages - Shivajinagar
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-11-27_pottery-road_0900@bescom-outages
+DTSTAMP:20261211T100334Z
+DTSTART;TZID=Asia/Kolkata:20261127T090000
+DTEND;TZID=Asia/Kolkata:20261129T193000
+SUMMARY:Power Cut: 66/11kV Pottery Road MUSS [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11kV Pottery Road MUSS\nDivision:
+  BMAZ North / East circle / Shivajinagar\nSubstations: 66/11kV Pottery Roa
+ d MUSS\nReason: Switchgears replacement of Bank-2 and its connected feeder
+ \nAlternate Supply: Yes\, loads will be changed over by BESCOM on other Ba
+ nks and neighbouring sub-stations
+LOCATION:Shivajinagar
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+END:VCALENDAR

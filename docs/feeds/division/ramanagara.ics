@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BESCOM Outages Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BESCOM Power Outages - Ramanagara
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-11-29_kanakapura_1000@bescom-outages
+DTSTAMP:20261211T100334Z
+DTSTART;TZID=Asia/Kolkata:20261129T100000
+DTEND;TZID=Asia/Kolkata:20261129T163000
+SUMMARY:Power Cut: Kanakapura [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: Kanakapura\nDivision: Ramanagara / B
+ RAZ / Ramanagara\nSubstations: Kanakapura\, Ranganadoddi 66/11kV\, 66/11kV
+  Sanjeevayyanadoddi\, 66/11kV Chikkenahalli\, 66/11kV Allimaranahalli\nFee
+ ders: 66kV KIADB Harohalli - Sanjeevayyanadoddi\, 66kV Somanahalli - Sanje
+ evayyanadoddi\, 66kV Somanahalli- Orchid-2 - KIADB Harohalli Line\, 66kV K
+ anakapura - Chikkenahalli Line\nAffected Areas: Ranganadoddi Limits\, KIAD
+  Industrial Area\, Harohalli Town\, KIADB-Harohalli Industrial Area Phase-
+ 1 & 2\, Sanjeevayyanadoddi Limits\, Chikkenahalli & Allimaranahalli Limits
+ \nReason: 3rd Quarter Maintenance\nAlternate Supply: NO
+LOCATION:Ranganadoddi Limits\, KIAD Industrial Area\, Harohalli Town\, KIAD
+ B-Harohalli Industrial Area Phase-1 & 2\, Sanjeevayyanadoddi Limits\, Chik
+ kenahalli & Allimaranahalli Limits
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+END:VCALENDAR

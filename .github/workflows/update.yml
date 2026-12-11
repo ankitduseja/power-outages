@@ -1,0 +1,107 @@
+name: Update BESCOM Outage Schedules
+
+on:
+  schedule:
+    # Primary daily run at 19:00 IST (13:30 UTC) + morning catch-up at 08:00 IST (02:30 UTC)
+    # (0 Gemini calls when already up to date; automatically resumes partial/failed runs)
+    - cron: "30 13 * * *"
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+    inputs:
+      skip_web_search:
+        description: "Skip daily web search (portal files only)"
+        required: false
+        default: false
+        type: boolean
+      dry_run:
+        description: "Dry run (do not commit changes)"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install system PDF tools and Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          pip install -r requirements.txt
+
+      - name: Run BESCOM outage fetcher & AI parser (with automatic retry on transient failure)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-lite-latest' }}
+          PYTHONPATH: src
+        run: |
+          ARGS="run --docs-dir docs --no-fail-on-error"
+          if [ "${{ inputs.skip_web_search }}" = "true" ]; then
+            ARGS="$ARGS --skip-web-search"
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          python -m bescom_outages.cli $ARGS
+
+          # If a transient Gemini 503/429 left parse errors or pending chunks, wait 60s and retry once
+          if [ "${{ inputs.dry_run }}" != "true" ] && [ -f docs/data/status.json ]; then
+            NEEDS_RETRY=$(python -c "import json; s=json.load(open('docs/data/status.json')); print('yes' if (s.get('parse_errors') or s.get('status')!='ok') else 'no')")
+            if [ "$NEEDS_RETRY" = "yes" ]; then
+              echo "Transient error detected — waiting 60s before automatic resume retry..."
+              sleep 60
+              python -m bescom_outages.cli $ARGS
+            fi
+          fi
+
+      - name: Commit updated feeds and status.json
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data docs/feeds
+          if ! git diff --cached --quiet; then
+            git commit -m "Update BESCOM scheduled outage feeds ($(date -u +'%Y-%m-%d'))"
+            git push
+          else
+            echo "No changes to commit."
+          fi
+
+      - name: Enforce scraper health check (alert on >=2 consecutive failures or parse errors)
+        run: |
+          python - <<'PY'
+          import json, sys
+          from pathlib import Path
+
+          p = Path("docs/data/status.json")
+          if not p.exists():
+              print("ERROR: status.json missing", file=sys.stderr)
+              sys.exit(1)
+
+          st = json.loads(p.read_text(encoding="utf-8"))
+          consec = int(st.get("consecutive_failures") or 0)
+          parse_errors = st.get("parse_errors") or []
+          print(f"Health summary: status={st.get('status')} consecutive_failures={consec} parse_errors={len(parse_errors)}")
+
+          if parse_errors:
+              print("FAIL: Parse errors detected on BESCOM schedule file(s):", file=sys.stderr)
+              for err in parse_errors:
+                  print(f"  - {err}", file=sys.stderr)
+              sys.exit(1)
+
+          if consec >= 2:
+              print(f"FAIL: Scraper has failed {consec} consecutive runs.", file=sys.stderr)
+              sys.exit(1)
+          PY

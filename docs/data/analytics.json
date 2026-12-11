@@ -1,0 +1,721 @@
+{
+  "generated_at_utc": "2026-12-11T10:03:08Z",
+  "totals": {
+    "total_events": 279,
+    "total_hours": 2455.5,
+    "avg_duration_hours": 8.8,
+    "months_tracked": 2,
+    "earliest_date": "2026-11-02",
+    "latest_date": "2026-12-11"
+  },
+  "monthly_totals": [
+    {
+      "month": "2026-11",
+      "event_count": 273,
+      "total_hours": 2389.5,
+      "portal_count": 273,
+      "news_count": 0,
+      "avg_hours": 8.75
+    },
+    {
+      "month": "2026-12",
+      "event_count": 6,
+      "total_hours": 66.0,
+      "portal_count": 0,
+      "news_count": 6,
+      "avg_hours": 11.0
+    }
+  ],
+  "by_day_of_week": [
+    {
+      "day": "Mon",
+      "event_count": 25
+    },
+    {
+      "day": "Tue",
+      "event_count": 28
+    },
+    {
+      "day": "Wed",
+      "event_count": 53
+    },
+    {
+      "day": "Thu",
+      "event_count": 37
+    },
+    {
+      "day": "Fri",
+      "event_count": 18
+    },
+    {
+      "day": "Sat",
+      "event_count": 45
+    },
+    {
+      "day": "Sun",
+      "event_count": 73
+    }
+  ],
+  "by_hour_of_day": [
+    {
+      "hour": 0,
+      "active_count": 0
+    },
+    {
+      "hour": 1,
+      "active_count": 0
+    },
+    {
+      "hour": 2,
+      "active_count": 0
+    },
+    {
+      "hour": 3,
+      "active_count": 0
+    },
+    {
+      "hour": 4,
+      "active_count": 0
+    },
+    {
+      "hour": 5,
+      "active_count": 0
+    },
+    {
+      "hour": 6,
+      "active_count": 1
+    },
+    {
+      "hour": 7,
+      "active_count": 15
+    },
+    {
+      "hour": 8,
+      "active_count": 15
+    },
+    {
+      "hour": 9,
+      "active_count": 27
+    },
+    {
+      "hour": 10,
+      "active_count": 267
+    },
+    {
+      "hour": 11,
+      "active_count": 276
+    },
+    {
+      "hour": 12,
+      "active_count": 276
+    },
+    {
+      "hour": 13,
+      "active_count": 271
+    },
+    {
+      "hour": 14,
+      "active_count": 268
+    },
+    {
+      "hour": 15,
+      "active_count": 248
+    },
+    {
+      "hour": 16,
+      "active_count": 209
+    },
+    {
+      "hour": 17,
+      "active_count": 47
+    },
+    {
+      "hour": 18,
+      "active_count": 1
+    },
+    {
+      "hour": 19,
+      "active_count": 1
+    },
+    {
+      "hour": 20,
+      "active_count": 0
+    },
+    {
+      "hour": 21,
+      "active_count": 0
+    },
+    {
+      "hour": 22,
+      "active_count": 0
+    },
+    {
+      "hour": 23,
+      "active_count": 0
+    }
+  ],
+  "top_divisions": [
+    {
+      "division": "Tumkur",
+      "event_count": 27,
+      "total_hours": 192.0
+    },
+    {
+      "division": "Davangere",
+      "event_count": 23,
+      "total_hours": 149.0
+    },
+    {
+      "division": "Chitradurga",
+      "event_count": 17,
+      "total_hours": 119.0
+    },
+    {
+      "division": "Ramanagara",
+      "event_count": 17,
+      "total_hours": 108.5
+    },
+    {
+      "division": "Madhugiri",
+      "event_count": 15,
+      "total_hours": 105.0
+    },
+    {
+      "division": "Tiptur",
+      "event_count": 14,
+      "total_hours": 98.0
+    },
+    {
+      "division": "Davanagere",
+      "event_count": 13,
+      "total_hours": 92.0
+    },
+    {
+      "division": "Devanahalli",
+      "event_count": 11,
+      "total_hours": 296.0
+    },
+    {
+      "division": "Hiriyur",
+      "event_count": 8,
+      "total_hours": 56.0
+    },
+    {
+      "division": "BRC",
+      "event_count": 7,
+      "total_hours": 55.0
+    },
+    {
+      "division": "Koramangala",
+      "event_count": 6,
+      "total_hours": 39.0
+    },
+    {
+      "division": "Kengeri",
+      "event_count": 6,
+      "total_hours": 30.0
+    },
+    {
+      "division": "Itagi",
+      "event_count": 5,
+      "total_hours": 40.0
+    },
+    {
+      "division": "K.B Cross",
+      "event_count": 5,
+      "total_hours": 38.0
+    },
+    {
+      "division": "Chandapura",
+      "event_count": 4,
+      "total_hours": 32.0
+    },
+    {
+      "division": "HSR Layout",
+      "event_count": 4,
+      "total_hours": 27.0
+    },
+    {
+      "division": "Kanakapura",
+      "event_count": 4,
+      "total_hours": 26.0
+    },
+    {
+      "division": "BMAZ South",
+      "event_count": 4,
+      "total_hours": 25.0
+    },
+    {
+      "division": "North",
+      "event_count": 4,
+      "total_hours": 24.0
+    },
+    {
+      "division": "Hebbal",
+      "event_count": 4,
+      "total_hours": 22.0
+    },
+    {
+      "division": "Hebbal division",
+      "event_count": 3,
+      "total_hours": 52.0
+    },
+    {
+      "division": "Chikkaballapura",
+      "event_count": 3,
+      "total_hours": 23.0
+    },
+    {
+      "division": "Rajajinagar",
+      "event_count": 3,
+      "total_hours": 20.0
+    },
+    {
+      "division": "Peenya",
+      "event_count": 3,
+      "total_hours": 19.0
+    },
+    {
+      "division": "O&M Division, BESCOM, Kengeri",
+      "event_count": 3,
+      "total_hours": 15.0
+    },
+    {
+      "division": "East",
+      "event_count": 3,
+      "total_hours": 12.0
+    },
+    {
+      "division": "Shivajinagar",
+      "event_count": 2,
+      "total_hours": 47.5
+    },
+    {
+      "division": "Tavarekere BESCOM subdivision",
+      "event_count": 2,
+      "total_hours": 22.0
+    },
+    {
+      "division": "Kunigal",
+      "event_count": 2,
+      "total_hours": 20.0
+    },
+    {
+      "division": "Channagiri",
+      "event_count": 2,
+      "total_hours": 16.0
+    },
+    {
+      "division": "Tumakuru",
+      "event_count": 2,
+      "total_hours": 14.0
+    },
+    {
+      "division": "Jayanagar",
+      "event_count": 2,
+      "total_hours": 13.0
+    },
+    {
+      "division": "North-Circle",
+      "event_count": 2,
+      "total_hours": 13.0
+    },
+    {
+      "division": "BIAL Division",
+      "event_count": 2,
+      "total_hours": 12.0
+    },
+    {
+      "division": "Subramanyapura",
+      "event_count": 2,
+      "total_hours": 12.0
+    },
+    {
+      "division": "Subramanyapura SOUTH",
+      "event_count": 2,
+      "total_hours": 11.0
+    },
+    {
+      "division": "South Circle",
+      "event_count": 2,
+      "total_hours": 10.0
+    },
+    {
+      "division": "Jagalur",
+      "event_count": 1,
+      "total_hours": 8.0
+    },
+    {
+      "division": "KGF",
+      "event_count": 1,
+      "total_hours": 8.0
+    },
+    {
+      "division": "Benkikere",
+      "event_count": 1,
+      "total_hours": 8.0
+    }
+  ],
+  "top_substations": [
+    {
+      "substation": "220kV SRS Davangere",
+      "event_count": 7,
+      "total_hours": 37.0,
+      "last_date": "2026-11-28"
+    },
+    {
+      "substation": "220/66/11kV R/S Somanahalli",
+      "event_count": 5,
+      "total_hours": 25.0,
+      "last_date": "2026-11-25"
+    },
+    {
+      "substation": "Benkikere",
+      "event_count": 4,
+      "total_hours": 30.0,
+      "last_date": "2026-11-30"
+    },
+    {
+      "substation": "220/66/11kV R/S, Somanahalli",
+      "event_count": 4,
+      "total_hours": 21.0,
+      "last_date": "2026-11-30"
+    },
+    {
+      "substation": "Hiremalanahole",
+      "event_count": 3,
+      "total_hours": 24.0,
+      "last_date": "2026-11-26"
+    },
+    {
+      "substation": "220/66/11kV EPIP station",
+      "event_count": 3,
+      "total_hours": 12.0,
+      "last_date": "2026-11-22"
+    },
+    {
+      "substation": "66/11kV Pottery Road MUSS",
+      "event_count": 2,
+      "total_hours": 47.5,
+      "last_date": "2026-11-27"
+    },
+    {
+      "substation": "220/66/11KV R/s Yarandanahalli",
+      "event_count": 2,
+      "total_hours": 22.0,
+      "last_date": "2026-11-29"
+    },
+    {
+      "substation": "66/11 kV Kodigehalli",
+      "event_count": 2,
+      "total_hours": 22.0,
+      "last_date": "2026-12-10"
+    },
+    {
+      "substation": "66/11 kV Kodigehalli power distribution centre",
+      "event_count": 2,
+      "total_hours": 22.0,
+      "last_date": "2026-12-10"
+    },
+    {
+      "substation": "Kodigehalli 66/11kV power distribution centre",
+      "event_count": 2,
+      "total_hours": 22.0,
+      "last_date": "2026-12-10"
+    },
+    {
+      "substation": "Tavarekere subdivision",
+      "event_count": 2,
+      "total_hours": 22.0,
+      "last_date": "2026-12-11"
+    },
+    {
+      "substation": "Devanahalli",
+      "event_count": 2,
+      "total_hours": 14.0,
+      "last_date": "2026-11-29"
+    },
+    {
+      "substation": "66/11kV South City Station",
+      "event_count": 2,
+      "total_hours": 13.0,
+      "last_date": "2026-11-26"
+    },
+    {
+      "substation": "Indiranagar",
+      "event_count": 2,
+      "total_hours": 9.5,
+      "last_date": "2026-11-28"
+    },
+    {
+      "substation": "Existing 66kV NRS DB Pura - Vijayapura SC line",
+      "event_count": 1,
+      "total_hours": 224.0,
+      "last_date": "2026-11-03"
+    },
+    {
+      "substation": "220kV KIADB Harohalli to Somanahalli",
+      "event_count": 1,
+      "total_hours": 180.0,
+      "last_date": "2026-11-02"
+    },
+    {
+      "substation": "BWSSB 220kV Harohalli",
+      "event_count": 1,
+      "total_hours": 180.0,
+      "last_date": "2026-11-02"
+    },
+    {
+      "substation": "220kv Somanahalli",
+      "event_count": 1,
+      "total_hours": 180.0,
+      "last_date": "2026-11-02"
+    },
+    {
+      "substation": "220kV Kanakapura to KIADB Harohalli Station",
+      "event_count": 1,
+      "total_hours": 180.0,
+      "last_date": "2026-11-02"
+    },
+    {
+      "substation": "KIADB Harohalli Station",
+      "event_count": 1,
+      "total_hours": 180.0,
+      "last_date": "2026-11-02"
+    },
+    {
+      "substation": "66/11 kV Pillagumpa Station",
+      "event_count": 1,
+      "total_hours": 55.0,
+      "last_date": "2026-11-07"
+    },
+    {
+      "substation": "66kv Kodigehalli Station",
+      "event_count": 1,
+      "total_hours": 55.0,
+      "last_date": "2026-11-07"
+    },
+    {
+      "substation": "220/66/11 R/s KV Hebbal",
+      "event_count": 1,
+      "total_hours": 42.0,
+      "last_date": "2026-11-16"
+    },
+    {
+      "substation": "66/11 kV Kodigehalli power distribution centre (Tavarekere BESCOM subdivision)",
+      "event_count": 1,
+      "total_hours": 11.0,
+      "last_date": "2026-12-09"
+    },
+    {
+      "substation": "Seegehalli unit",
+      "event_count": 1,
+      "total_hours": 11.0,
+      "last_date": "2026-12-10"
+    },
+    {
+      "substation": "Tavarekere BESCOM subdivision",
+      "event_count": 1,
+      "total_hours": 11.0,
+      "last_date": "2026-12-10"
+    },
+    {
+      "substation": "66/11kV Thimmasandra",
+      "event_count": 1,
+      "total_hours": 10.0,
+      "last_date": "2026-11-15"
+    },
+    {
+      "substation": "66/11kV Yadavani",
+      "event_count": 1,
+      "total_hours": 10.0,
+      "last_date": "2026-11-22"
+    },
+    {
+      "substation": "66/11kV Bhaktharahalli",
+      "event_count": 1,
+      "total_hours": 10.0,
+      "last_date": "2026-11-29"
+    },
+    {
+      "substation": "66/11kV Thippuru",
+      "event_count": 1,
+      "total_hours": 10.0,
+      "last_date": "2026-11-29"
+    },
+    {
+      "substation": "100MVA Power Transformer-1",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-15"
+    },
+    {
+      "substation": "66/11kV S/s CBPura IA",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-15"
+    },
+    {
+      "substation": "66/11kV S/s CB Pura U",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-15"
+    },
+    {
+      "substation": "100MVA Power Transformer-2",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-15"
+    },
+    {
+      "substation": "66/11kV S/s Nallimaradahalli",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-15"
+    },
+    {
+      "substation": "66/11kV S/s Ramadevaragudi",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-15"
+    },
+    {
+      "substation": "66/11kV S/s Nandi",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-15"
+    },
+    {
+      "substation": "100MVA Power Transformer-2 NRS DBPura",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-17"
+    },
+    {
+      "substation": "66/11kV S/s Brigade Orchade",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-17"
+    },
+    {
+      "substation": "66/11kV S/s Devnahalli",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-17"
+    },
+    {
+      "substation": "66/11kV S/s Kundanna",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-17"
+    },
+    {
+      "substation": "66/11kV S/s Tubagere",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-17"
+    },
+    {
+      "substation": "220/66/11kV T Gollahalli R/s",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "T-gollahalli",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "Andersonpet",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "Nangli",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "H-Gollahalli",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "Tayaluru",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "Avani",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "NG Hulkur",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "KGF 1 & 2",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "Doddakari",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "Kyasamballi",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "BEML EHT",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "Kamasamudra",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "Kembodi",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-18"
+    },
+    {
+      "substation": "66/11kV S/s Gundamgere",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-19"
+    },
+    {
+      "substation": "66/11kV S/s Saslu",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-19"
+    },
+    {
+      "substation": "66/11kV S/s Vijaypura",
+      "event_count": 1,
+      "total_hours": 8.0,
+      "last_date": "2026-11-19"
+    }
+  ]
+}

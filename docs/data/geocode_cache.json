@@ -1,0 +1,100 @@
+{
+  "100mva power transformer-1": null,
+  "100mva power transformer-2": null,
+  "baddihalli": null,
+  "banashankari 3rd stage arehalli": null,
+  "beladhara": null,
+  "bellavi": null,
+  "benkikere": null,
+  "byandana halli": null,
+  "bylakonena halli": null,
+  "c t kere": null,
+  "chikkagollarahatti": null,
+  "existing nrs db pura - vijayapura sc line": null,
+  "forest gate industrial area": null,
+  "g hosahalli": {
+    "lat": 12.99524,
+    "lon": 77.47828
+  },
+  "gowribidanur": null,
+  "hagalawadi": null,
+  "harohalli line-1 bay at somanahalli": null,
+  "hulimangala": {
+    "lat": 12.8227,
+    "lon": 77.64954
+  },
+  "kachohalli": {
+    "lat": 13.00975,
+    "lon": 77.47947
+  },
+  "kachohalli industrial area": null,
+  "kadabagere": {
+    "lat": 12.98577,
+    "lon": 77.47895
+  },
+  "kalluru": {
+    "lat": 12.94498,
+    "lon": 77.31711
+  },
+  "kalpa industrial area": null,
+  "kanakapura-tk halli line-2": null,
+  "kiadb harohalli to somanahalli": null,
+  "kodigehalli": {
+    "lat": 13.00317,
+    "lon": 77.72728
+  },
+  "kolala": null,
+  "machohalli": {
+    "lat": 13.00656,
+    "lon": 77.45206
+  },
+  "machohalli industrial area": {
+    "lat": 12.98456,
+    "lon": 77.45405
+  },
+  "masabul masabalu": null,
+  "pillagumpa": null,
+  "pipeline industrial area": {
+    "lat": 13.04443,
+    "lon": 77.52425
+  },
+  "rashi residency": {
+    "lat": 12.98817,
+    "lon": 77.44312
+  },
+  "rs anthrasanahalli": null,
+  "sampige": {
+    "lat": 13.07158,
+    "lon": 77.65653
+  },
+  "sankenahalli": null,
+  "sarjapura": {
+    "lat": 12.86009,
+    "lon": 77.78614
+  },
+  "seegehalli": {
+    "lat": 13.01648,
+    "lon": 77.71748
+  },
+  "somalapura": {
+    "lat": 12.9686,
+    "lon": 77.86124
+  },
+  "somanahalli-bidadi line-1 bay at somanahalli": null,
+  "somanahalli-tatguni line bay at somanahalli": null,
+  "srs davanagere": null,
+  "tavarekere": {
+    "lat": 12.922,
+    "lon": 77.60963
+  },
+  "thimmasandra": {
+    "lat": 12.72431,
+    "lon": 77.64801
+  },
+  "turuvekere": null,
+  "ungra": null,
+  "vaddarahalli": {
+    "lat": 12.75222,
+    "lon": 77.52708
+  }
+}

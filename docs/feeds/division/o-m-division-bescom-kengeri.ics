@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BESCOM Outages Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BESCOM Power Outages - O&M Division\, BESCOM\, Kengeri
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-11-30_somanahalli_1000@bescom-outages
+DTSTAMP:20261211T100334Z
+DTSTART;TZID=Asia/Kolkata:20261130T100000
+DTEND;TZID=Asia/Kolkata:20261130T150000
+SUMMARY:Power Cut: 220/66/11kV R/S\, Somanahalli [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 220/66/11kV R/S\, Somanahalli\nDivis
+ ion: BMAZ South Tr(Op) / Somanahalli / O&M Division\, BESCOM\, Kengeri\nSu
+ bstations: 220/66/11kV R/S\, Somanahalli\nReason: For carrying out periodi
+ cal maintenance works as per maintenance schedule for 3rd quarter of FY 20
+ 26-27. No load will be affected as 220kV Somanahalli-Keonics line is in ti
+ e with 220kV Somanahalli-Keonics line bay at 220/66/11kV R/S\, Somanahalli
+ \, Bengaluru.\nAlternate Supply: No load will be affected as 220kV Somanah
+ alli-Keonics line is in tie with 220kV Sobha Dream Acres station through 2
+ 20kV Hoody Station.
+LOCATION:O&M Division\, BESCOM\, Kengeri
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+END:VCALENDAR

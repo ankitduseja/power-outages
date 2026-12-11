@@ -1,0 +1,80 @@
+{
+  "c410ce1e66eb1f5943f84802492cbf81a2a4e4168261f76d5600208d07213eed": {
+    "url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1784629302.xlsx",
+    "title": "Approved Line Clear details for the month of July-2026 (KPTCL)",
+    "page_id": "page_319",
+    "extension": ".xlsx",
+    "sha256": "c410ce1e66eb1f5943f84802492cbf81a2a4e4168261f76d5600208d07213eed",
+    "size_bytes": 49655,
+    "event_count": 0,
+    "parsed_at_utc": "2026-12-10T11:22:50Z",
+    "skipped_reason": "archived_older_than_90d"
+  },
+  "09fccffcce3124167548332ab11ca271b8f6fb6953569de47cf18b5283ca2b82": {
+    "url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1787398769.xlsx",
+    "title": "Approved Line Clear details for the month of August-2026 (KPTCL)",
+    "page_id": "page_320",
+    "extension": ".xlsx",
+    "sha256": "09fccffcce3124167548332ab11ca271b8f6fb6953569de47cf18b5283ca2b82",
+    "size_bytes": 63066,
+    "event_count": 0,
+    "parsed_at_utc": "2026-12-10T11:24:01Z",
+    "skipped_reason": "archived_older_than_90d"
+  },
+  "255686bd61e0c7e86538800f1a447e2c99ef8dcea7a5e2521a38ea512112d3af": {
+    "url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1784383863.xlsx",
+    "title": "https://bescom.karnataka.gov.in/uploads/media_to_upload1783168033.xlsxPlanned Outages",
+    "page_id": "page_320",
+    "extension": ".xlsx",
+    "sha256": "255686bd61e0c7e86538800f1a447e2c99ef8dcea7a5e2521a38ea512112d3af",
+    "size_bytes": 51075,
+    "event_count": 0,
+    "parsed_at_utc": "2026-12-10T11:24:01Z",
+    "skipped_reason": "archived_older_than_90d"
+  },
+  "f0124745afca4601af6bfb0ee0d8a538032874ffa88d2c9e3ac4f69d6cf535ab": {
+    "url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1783168033.xlsx",
+    "title": "media_to_upload1783168033.xlsx",
+    "page_id": "page_320",
+    "extension": ".xlsx",
+    "sha256": "f0124745afca4601af6bfb0ee0d8a538032874ffa88d2c9e3ac4f69d6cf535ab",
+    "size_bytes": 91288,
+    "event_count": 0,
+    "parsed_at_utc": "2026-12-10T11:24:01Z",
+    "skipped_reason": "archived_older_than_90d"
+  },
+  "news_4dc2daba670f7d21": {
+    "type": "web_news",
+    "url": "https://www.oneindia.com/power-cut-bengaluru-292.html",
+    "title": "Bangalore Power Cut Today - Bescom Power Cut In Bengaluru",
+    "publisher": "Oneindia",
+    "event_count": 4,
+    "parsed_at_utc": "2026-12-10T11:24:06Z"
+  },
+  "news_b8f2708a798e6ebc": {
+    "type": "web_news",
+    "url": "https://www.newsx.com/india/bengaluru-power-cut-on-december-9-10-11-hour-electricity-shutdown-to-hit-multiple-areas-check-full-list-297817/",
+    "title": "Bengaluru Power Cut On December 9-10: 11-Hour Electricity Shutdown To Hit Multiple Areas, Check Full List",
+    "publisher": "NewsX",
+    "event_count": 2,
+    "parsed_at_utc": "2026-12-10T11:24:12Z"
+  },
+  "news_1ca81553c45a918c": {
+    "type": "web_news",
+    "url": "https://www.thedailyjagran.com/india/news/bengaluru-power-cut-on-dec-9-and-dec-10-bescom-announces-11hour-electricity-shutdown-in-several-areas-check-timing-10339142",
+    "title": "Bengaluru Power Cut On Dec 9-10: BESCOM Announces 11-Hour Electricity Shutdown In Several Areas; Check Timing",
+    "publisher": "thedailyjagran.com",
+    "event_count": 5,
+    "parsed_at_utc": "2026-12-10T11:24:16Z"
+  },
+  "e5ad9d3c8b560aef15dcaf48fb66bf25b5ec28f73cc7fba9b13695a4811b2c36": {
+    "url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
+    "title": "Approved Line Clear details for the month of November-2026 (KPTCL)",
+    "page_id": "page_319",
+    "extension": ".pdf",
+    "sha256": "e5ad9d3c8b560aef15dcaf48fb66bf25b5ec28f73cc7fba9b13695a4811b2c36",
+    "size_bytes": 2019377,
+    "event_count": 345,
+    "parsed_at_utc": "2026-12-10T19:00:00Z"
+  }
+}

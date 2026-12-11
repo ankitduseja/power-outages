@@ -1,0 +1,3044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BESCOM Outages — Bengaluru Live Schedule &amp; Calendar</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%230d9488'/%3E%3Cstop offset='100%25' stop-color='%230284c7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpolygon points='18,5 7,18 15.5,18 14,27 25,14 16.5,14' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --bg-accent-1: rgba(13, 148, 136, 0.08);
+      --bg-accent-2: rgba(245, 158, 11, 0.06);
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --surface-hover: #f8fafc;
+      --border: rgba(15, 23, 42, 0.09);
+      --border-strong: rgba(15, 23, 42, 0.16);
+      --text: #0f172a;
+      --text-2: #334155;
+      --muted: #64748b;
+
+      --brand: #0d9488;
+      --brand-2: #0284c7;
+      --brand-soft: rgba(13, 148, 136, 0.10);
+      --grad-brand: linear-gradient(135deg, #0d9488 0%, #0284c7 100%);
+      --grad-portal: linear-gradient(90deg, #0d9488 0%, #0284c7 100%);
+      --grad-news: linear-gradient(90deg, #d97706 0%, #f59e0b 100%);
+      --grad-live: linear-gradient(90deg, #e11d48 0%, #f97316 100%);
+
+      --live: #e11d48;
+      --live-soft: rgba(225, 29, 72, 0.10);
+      --ok: #10b981;
+      --ok-soft: rgba(16, 185, 129, 0.11);
+      --warn: #d97706;
+      --warn-soft: rgba(217, 119, 6, 0.11);
+      --err: #dc2626;
+      --err-soft: rgba(220, 38, 38, 0.10);
+
+      --track: rgba(15, 23, 42, 0.08);
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05), 0 4px 12px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.12);
+    }
+
+    [data-theme="dark"] {
+      --bg: #090d16;
+      --bg-accent-1: rgba(20, 184, 166, 0.12);
+      --bg-accent-2: rgba(245, 158, 11, 0.07);
+      --surface: #111827;
+      --surface-2: #1a2335;
+      --surface-hover: #1f2a40;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #f8fafc;
+      --text-2: #cbd5e1;
+      --muted: #94a3b8;
+
+      --brand: #14b8a6;
+      --brand-2: #38bdf8;
+      --brand-soft: rgba(20, 184, 166, 0.14);
+      --grad-brand: linear-gradient(135deg, #14b8a6 0%, #0ea5e9 100%);
+      --grad-portal: linear-gradient(90deg, #14b8a6 0%, #38bdf8 100%);
+      --grad-news: linear-gradient(90deg, #f59e0b 0%, #fb923c 100%);
+      --grad-live: linear-gradient(90deg, #f43f5e 0%, #fb923c 100%);
+
+      --live: #fb7185;
+      --live-soft: rgba(244, 63, 94, 0.15);
+      --ok: #34d399;
+      --ok-soft: rgba(52, 211, 153, 0.14);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.14);
+      --err: #f87171;
+      --err-soft: rgba(248, 113, 113, 0.14);
+
+      --track: rgba(255, 255, 255, 0.09);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35), 0 8px 24px rgba(0, 0, 0, 0.25);
+      --shadow-md: 0 18px 44px rgba(0, 0, 0, 0.55);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(640px 320px at 10% -5%, var(--bg-accent-1), transparent 65%),
+        radial-gradient(540px 300px at 95% 0%, var(--bg-accent-2), transparent 65%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap { max-width: 880px; margin: 0 auto; padding: 14px 14px 64px; }
+    @media (min-width: 640px) { .wrap { padding: 24px 20px 72px; } }
+
+    .icon { width: 17px; height: 17px; flex-shrink: 0; display: inline-block; vertical-align: middle; }
+    .icon-sm { width: 14px; height: 14px; flex-shrink: 0; }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.45); opacity: 0.55; }
+    }
+    .spinner {
+      width: 15px;
+      height: 15px;
+      border: 2px solid var(--brand-soft);
+      border-top-color: var(--brand);
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    /* ---------------- TOP BAR ---------------- */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 9px; min-width: 0; }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--grad-brand);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(13, 148, 136, 0.28);
+    }
+    .brand-copy { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+    .brand-row { display: flex; align-items: center; gap: 7px; min-width: 0; }
+    .brand-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin: 0;
+      white-space: nowrap;
+    }
+    .city-tag {
+      font-size: 0.66rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+    .brand-updated {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--muted);
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+    .brand-updated svg { width: 12px; height: 12px; flex-shrink: 0; }
+    .map-btn-label { display: none; }
+    @media (min-width: 480px) {
+      .map-btn-label { display: inline; }
+      .brand-title { font-size: 1.08rem; }
+      .city-tag { font-size: 0.69rem; padding: 2px 8px; }
+    }
+    .footer-diag-btn {
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      color: var(--muted);
+      cursor: pointer;
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 3px;
+    }
+    .footer-diag-btn:hover { color: var(--text-2); }
+    .top-actions { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      height: 34px;
+      padding: 0 9px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-2);
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      box-shadow: var(--shadow-sm);
+    }
+    .icon-btn:hover { border-color: var(--border-strong); color: var(--text); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); flex-shrink: 0; }
+    .dot.ok { background: var(--ok); }
+    .dot.degraded { background: var(--warn); }
+    .dot.error { background: var(--err); }
+
+    /* ---------------- SPOTLIGHT SEARCH ---------------- */
+    .search-section { position: relative; z-index: 40; margin-bottom: 14px; }
+    .search-shell {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      padding: 6px 6px 6px 14px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .search-shell:focus-within {
+      border-color: var(--brand);
+      box-shadow: 0 0 0 3px var(--brand-soft), var(--shadow-sm);
+    }
+    .search-shell > .icon { color: var(--muted); }
+    .search-input {
+      flex: 1;
+      min-width: 0;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-size: 0.96rem;
+      font-weight: 500;
+      padding: 8px 4px;
+      outline: none;
+    }
+    .search-input::placeholder { color: var(--muted); }
+    .input-spinner { display: none; }
+    .input-spinner.visible { display: inline-block; }
+    .clear-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 1.2rem;
+      line-height: 1;
+      padding: 4px 6px;
+      cursor: pointer;
+      display: none;
+    }
+    .clear-btn.visible { display: inline-block; }
+    .locate-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 11px;
+      border: none;
+      background: var(--grad-brand);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .locate-pill:hover { opacity: 0.94; }
+    .locate-pill:disabled { opacity: 0.65; cursor: wait; }
+    .locate-label { display: none; }
+    @media (min-width: 480px) { .locate-label { display: inline; } }
+
+    .ac-dropdown {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: 0;
+      right: 0;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      box-shadow: var(--shadow-md);
+      max-height: 360px;
+      overflow-y: auto;
+      z-index: 100;
+      display: none;
+      padding: 6px;
+    }
+    .ac-dropdown.open { display: block; }
+    .ac-loader {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--brand);
+      background: var(--brand-soft);
+      border-radius: 10px;
+      margin-bottom: 4px;
+    }
+    .ac-section {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      padding: 6px 10px 3px;
+    }
+    .ac-item {
+      width: 100%;
+      text-align: left;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      padding: 9px 10px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      cursor: pointer;
+      font-size: 0.88rem;
+    }
+    .ac-item:hover, .ac-item.active { background: var(--surface-2); }
+    .ac-left { display: flex; align-items: center; gap: 9px; min-width: 0; }
+    .ac-label { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ac-sub { display: block; font-size: 0.75rem; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .ac-badge {
+      font-size: 0.70rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--surface-2);
+      color: var(--brand);
+      flex-shrink: 0;
+    }
+    .ac-empty { padding: 10px 12px; font-size: 0.84rem; color: var(--muted); }
+
+    .geo-banner {
+      display: none;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--text-2);
+    }
+    .geo-banner.visible { display: flex; }
+
+    /* ---------------- LIVE SUMMARY BANNER ---------------- */
+    .live-summary {
+      display: none;
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      box-shadow: var(--shadow-sm);
+    }
+    .live-summary.visible { display: block; }
+    .live-summary.is-live {
+      background: linear-gradient(135deg, var(--live-soft), var(--surface));
+      border-color: rgba(225, 29, 72, 0.35);
+    }
+    .live-summary.is-ok {
+      background: linear-gradient(135deg, var(--ok-soft), var(--surface));
+      border-color: rgba(16, 185, 129, 0.30);
+    }
+    .live-summary.is-upcoming {
+      background: linear-gradient(135deg, var(--warn-soft), var(--surface));
+      border-color: rgba(217, 119, 6, 0.30);
+    }
+    .ls-top {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    @media (min-width: 640px) {
+      .ls-top { flex-direction: row; align-items: center; justify-content: space-between; }
+    }
+    .ls-headline {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 800;
+      font-size: 0.98rem;
+      line-height: 1.3;
+    }
+    .live-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--live);
+      flex-shrink: 0;
+      animation: pulseDot 1.4s ease-in-out infinite;
+    }
+    .ls-sub { font-size: 0.82rem; color: var(--muted); margin-top: 3px; }
+
+    /* ---------------- COLLAPSIBLE PANELS ---------------- */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+    .drawer { display: none; }
+    .drawer.open { display: block; }
+
+    .btn-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      background: var(--grad-brand);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.80rem;
+      cursor: pointer;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn.secondary {
+      background: var(--surface-2);
+      color: var(--text-2);
+      border-color: var(--border);
+    }
+    .btn.secondary:hover { border-color: var(--brand); color: var(--brand); }
+    .btn.ghost {
+      background: transparent;
+      color: var(--muted);
+      border-color: var(--border);
+    }
+    .btn.ghost:hover { color: var(--text); border-color: var(--border-strong); }
+
+    /* Substation details drawer inside summary/panel */
+    .si-details { display: none; margin-top: 12px; padding-top: 12px; border-top: 1px dashed var(--border-strong); }
+    .si-details.open { display: block; }
+    .volt-pill {
+      display: inline-flex;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.70rem;
+      font-weight: 800;
+      white-space: nowrap;
+      background: var(--brand-soft);
+      color: var(--brand);
+    }
+    .si-metrics { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 10px; }
+    @media (min-width: 560px) { .si-metrics { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 780px) { .si-metrics { grid-template-columns: repeat(4, 1fr); } }
+    .si-tile {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 9px 11px;
+    }
+    .si-tile-label { font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .si-tile-val { font-size: 0.88rem; font-weight: 700; color: var(--text); margin-top: 2px; word-break: break-word; }
+    .si-tile-sub { font-size: 0.72rem; color: var(--muted); margin-top: 1px; }
+    .si-footer {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .si-issue-link { color: var(--brand); font-weight: 700; text-decoration: none; }
+    .si-issue-link:hover { text-decoration: underline; }
+
+    /* OpenFreeMap Outage Map & Heatmap */
+    .map-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+      display: none;
+    }
+    .map-panel.open { display: block; }
+    .map-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .map-toolbar-left { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .map-meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 9px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      background: var(--surface-2);
+      color: var(--text-2);
+    }
+    .map-stage { position: relative; }
+    #mapContainer {
+      width: 100%;
+      height: 360px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    @media (min-width: 640px) { #mapContainer { height: 440px; } }
+    .map-empty-overlay {
+      position: absolute;
+      left: 50%;
+      top: 14px;
+      transform: translateX(-50%);
+      z-index: 4;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-2);
+      box-shadow: var(--shadow-sm);
+      display: none;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      max-width: calc(100% - 24px);
+    }
+    .map-empty-overlay.visible { display: inline-flex; }
+    .map-legend {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px 14px;
+      margin-top: 9px;
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .legend-items { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .legend-item { display: inline-flex; align-items: center; gap: 5px; font-weight: 600; color: var(--text-2); }
+    .legend-swatch { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+    .legend-swatch.live { background: #e11d48; box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.22); }
+    .legend-swatch.upcoming { background: #f59e0b; box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.22); }
+    .legend-swatch.ended { background: #6366f1; box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.22); }
+    .heat-bar {
+      width: 84px;
+      height: 8px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(13, 148, 136, 0.35), #f59e0b, #f97316, #e11d48);
+      display: inline-block;
+    }
+    .maplibregl-popup-content {
+      background: var(--surface) !important;
+      color: var(--text) !important;
+      border: 1px solid var(--border-strong);
+      border-radius: 12px !important;
+      padding: 11px 13px !important;
+      box-shadow: var(--shadow-md) !important;
+      font-family: inherit !important;
+      max-width: 270px;
+    }
+    .maplibregl-popup-tip { border-top-color: var(--surface) !important; border-bottom-color: var(--surface) !important; }
+    .maplibregl-popup-close-button { color: var(--muted) !important; font-size: 16px !important; padding: 4px 7px !important; }
+    .map-pop-title { font-weight: 800; font-size: 0.88rem; margin-bottom: 5px; padding-right: 16px; }
+    .map-pop-ev {
+      padding: 6px 0;
+      border-top: 1px solid var(--border);
+      font-size: 0.76rem;
+      color: var(--text-2);
+    }
+    .map-pop-ev:first-of-type { border-top: none; padding-top: 2px; }
+    .map-pop-row { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 2px; }
+    .map-pop-tag {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: 0.65rem;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    .map-pop-tag.live { background: var(--live-soft); color: var(--live); }
+    .map-pop-tag.upcoming { background: var(--warn-soft); color: var(--warn); }
+    .map-pop-tag.ended { background: var(--surface-2); color: var(--muted); }
+    .map-pop-btn {
+      margin-top: 8px;
+      width: 100%;
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: none;
+      background: var(--grad-brand);
+      color: #ffffff;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* Health Drawer */
+    .health-err {
+      margin-top: 6px;
+      padding: 8px 10px;
+      border-radius: 9px;
+      background: var(--err-soft);
+      color: var(--err);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.74rem;
+      word-break: break-word;
+    }
+
+    /* ---------------- VIEW HEADER (MAIN FOCUS) ---------------- */
+    .view-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin: 4px 0 12px;
+    }
+    .seg-control {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 3px;
+      gap: 3px;
+      flex: 1 1 240px;
+      box-shadow: var(--shadow-sm);
+    }
+    @media (min-width: 640px) { .seg-control { flex: 0 0 auto; } }
+    .seg-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 1;
+      gap: 6px;
+      padding: 7px 8px;
+      border-radius: 9px;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.80rem;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    @media (min-width: 520px) { .seg-btn { padding: 7px 13px; font-size: 0.82rem; } }
+    .seg-btn.active { background: var(--grad-brand); color: #ffffff; }
+    .view-tools {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      flex: 1 1 180px;
+    }
+    @media (min-width: 640px) { .view-tools { flex: 0 0 auto; justify-content: flex-end; } }
+    .count-label { font-size: 0.82rem; font-weight: 700; color: var(--muted); white-space: nowrap; }
+
+    /* Filters & Subscribe Drawers */
+    .select-grid { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 10px; }
+    @media (min-width: 600px) { .select-grid { grid-template-columns: 1fr 1fr; } }
+    select {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.86rem;
+    }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; }
+    .pills { display: flex; flex-wrap: wrap; gap: 5px; }
+    .pill-btn {
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .pill-btn.active { background: var(--grad-brand); border-color: transparent; color: #ffffff; }
+
+    .subscribe-url {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.74rem;
+      color: var(--muted);
+      word-break: break-all;
+      background: var(--surface-2);
+      padding: 8px 10px;
+      border-radius: 9px;
+      margin: 8px 0 10px;
+    }
+    .guide-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .guide-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .guide-tab.active { background: var(--grad-brand); border-color: transparent; color: #ffffff; }
+    .detected-tag { font-size: 0.64rem; padding: 1px 5px; border-radius: 999px; background: rgba(255, 255, 255, 0.24); }
+    .guide-body {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+      font-size: 0.84rem;
+      color: var(--text-2);
+    }
+    .guide-body ol { margin: 6px 0 0; padding-left: 18px; }
+    .guide-body li { margin-bottom: 5px; }
+    .guide-body a { color: var(--brand); font-weight: 600; text-decoration: none; }
+
+    /* ---------------- TIMELINE & VISUAL 24H GRAPH ---------------- */
+    .timeline-group {
+      position: relative;
+      padding-left: 20px;
+      margin-bottom: 20px;
+    }
+    .timeline-group::before {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 10px;
+      bottom: -14px;
+      width: 2px;
+      background: var(--border-strong);
+    }
+    .timeline-group:last-child::before { bottom: 12px; }
+    .tl-date-header {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+      position: relative;
+    }
+    .tl-node {
+      position: absolute;
+      left: -20px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--surface);
+      border: 3px solid var(--muted);
+    }
+    .tl-node.upcoming { border-color: var(--brand); }
+    .tl-node.live { border-color: var(--live); box-shadow: 0 0 0 4px var(--live-soft); }
+    .tl-date-label { font-weight: 800; font-size: 0.92rem; letter-spacing: -0.01em; }
+    .day-pill {
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .day-pill.live { background: var(--live-soft); color: var(--live); }
+    .day-pill.upcoming { background: var(--brand-soft); color: var(--brand); }
+    .tl-cards { display: grid; gap: 10px; }
+
+    /* Outage Card */
+    .outage-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s ease;
+    }
+    .outage-row.is-live {
+      border-color: rgba(225, 29, 72, 0.42);
+      box-shadow: 0 0 0 1px rgba(225, 29, 72, 0.12), var(--shadow-sm);
+    }
+    .outage-row:hover { border-color: var(--border-strong); }
+    .outage-head {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      padding: 13px 15px;
+      cursor: pointer;
+      display: block;
+    }
+    .oh-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .oh-left { min-width: 0; flex: 1; }
+    .oh-station {
+      font-weight: 800;
+      font-size: 0.97rem;
+      line-height: 1.3;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .live-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: var(--live-soft);
+      color: var(--live);
+      white-space: nowrap;
+    }
+    .oh-time-line {
+      font-size: 0.80rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .oh-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .dur-pill {
+      padding: 3px 8px;
+      border-radius: 8px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      background: var(--surface-2);
+      color: var(--text-2);
+    }
+    .src-tag {
+      padding: 3px 8px;
+      border-radius: 8px;
+      font-size: 0.70rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .src-tag.portal { background: var(--brand-soft); color: var(--brand); }
+    .src-tag.news { background: var(--warn-soft); color: var(--warn); }
+    .chev { color: var(--muted); font-size: 0.85rem; transition: transform 0.16s ease; }
+    .outage-row.expanded .chev { transform: rotate(180deg); }
+
+    /* 24-Hour Graph with Live NOW Playhead */
+    .graph-wrap { position: relative; padding-top: 2px; }
+    .graph-wrap.has-now { padding-top: 22px; }
+    .now-marker {
+      position: absolute;
+      top: 0;
+      height: 28px;
+      width: 2px;
+      background: var(--live);
+      transform: translateX(-1px);
+      z-index: 5;
+      pointer-events: none;
+    }
+    .now-marker::after {
+      content: "";
+      position: absolute;
+      bottom: -4px;
+      left: -3px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--live);
+      box-shadow: 0 0 0 3px var(--live-soft);
+    }
+    .now-tag {
+      position: absolute;
+      top: -1px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: var(--live);
+      color: #ffffff;
+      font-size: 0.64rem;
+      font-weight: 800;
+      white-space: nowrap;
+      letter-spacing: 0.03em;
+      box-shadow: 0 2px 6px rgba(225, 29, 72, 0.35);
+    }
+    .now-tag.align-left { left: 0; transform: none; }
+    .now-tag.align-right { left: auto; right: 0; transform: none; }
+
+    .daybar-track {
+      position: relative;
+      height: 12px;
+      border-radius: 999px;
+      background: var(--track);
+      overflow: hidden;
+    }
+    .daybar-fill {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      border-radius: 999px;
+      min-width: 10px;
+    }
+    .daybar-fill.portal { background: var(--grad-portal); }
+    .daybar-fill.news { background: var(--grad-news); }
+    .daybar-fill.live { background: var(--grad-live); }
+    .daybar-ticks {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 4px;
+      font-size: 0.67rem;
+      font-weight: 600;
+      color: var(--muted);
+      user-select: none;
+    }
+
+    /* Expandable Detail Body */
+    .outage-body {
+      display: none;
+      padding: 0 15px 14px;
+      border-top: 1px dashed var(--border);
+      font-size: 0.84rem;
+    }
+    .outage-row.expanded .outage-body { display: block; padding-top: 12px; }
+    .meta { color: var(--muted); font-size: 0.82rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: 5px; margin: 8px 0; }
+    .chip {
+      padding: 3px 9px;
+      border-radius: 8px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.77rem;
+      color: var(--text-2);
+    }
+    .ob-footer {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.79rem;
+      color: var(--muted);
+    }
+    .ob-footer a { color: var(--brand); text-decoration: none; font-weight: 600; }
+    .ob-footer a:hover { text-decoration: underline; }
+
+    /* ---------------- CALENDAR VIEW ---------------- */
+    .cal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .cal-month { font-weight: 800; font-size: 1.02rem; }
+    .cal-weekdays {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 4px;
+      text-align: center;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; }
+    .cal-cell {
+      min-height: 54px;
+      border-radius: 11px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 6px 4px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+    .cal-cell.muted { opacity: 0.30; cursor: default; }
+    .cal-cell.today { border-color: var(--live); }
+    .cal-cell.has-cut { background: var(--brand-soft); border-color: rgba(13, 148, 136, 0.35); }
+    .cal-cell.selected { background: var(--grad-brand); color: #ffffff; border-color: transparent; }
+    .cal-daynum { font-weight: 700; font-size: 0.84rem; }
+    .cal-dots { display: flex; gap: 3px; align-items: center; }
+    .cal-dot { width: 6px; height: 6px; border-radius: 50%; }
+    .cal-dot.portal { background: var(--brand); }
+    .cal-dot.news { background: var(--warn); }
+    .cal-cell.selected .cal-dot { background: #ffffff; }
+    .cal-cnt { font-size: 0.67rem; font-weight: 800; }
+    .cal-day-detail { margin-top: 14px; }
+    .cal-day-title { font-weight: 800; font-size: 0.90rem; margin: 0 0 8px; color: var(--brand); }
+
+    .empty {
+      text-align: center;
+      padding: 32px 16px;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: 16px;
+      font-size: 0.88rem;
+    }
+    footer { margin-top: 28px; color: var(--muted); font-size: 0.78rem; text-align: center; }
+    footer a { color: var(--brand); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- MINIMAL TOP BAR -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+        </div>
+        <div class="brand-copy">
+          <div class="brand-row">
+            <h1 class="brand-title">BESCOM Outages</h1>
+            <span class="city-tag">Bengaluru</span>
+          </div>
+          <span class="brand-updated" id="updatedPill" title="Last schedule check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <polyline points="12 7 12 12 15.5 14"></polyline>
+            </svg>
+            <span id="updatedText">Updating…</span>
+          </span>
+        </div>
+      </div>
+      <div class="top-actions">
+        <button type="button" class="icon-btn" id="themeBtn" aria-label="Toggle dark/light theme" title="Switch theme">
+          <span id="themeIcon">◐</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- PRIMARY FOCUS #1: SEARCH / LOCATE -->
+    <section class="search-section">
+      <div class="search-shell" id="searchWrap">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          autocomplete="off"
+          role="combobox"
+          aria-autocomplete="list"
+          aria-expanded="false"
+          aria-controls="acDropdown"
+          placeholder="Search your area or substation (e.g. Indiranagar, BTM, Whitefield)…"
+        />
+        <span class="spinner input-spinner" id="inputSpinner" aria-hidden="true"></span>
+        <button type="button" class="clear-btn" id="clearSearchBtn" aria-label="Clear search">&times;</button>
+        <button type="button" class="locate-pill" id="locateBtn" title="Only checks GPS when you tap this button">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M12 2v3m0 14v3M2 12h3m14 0h3"></path>
+          </svg>
+          <span class="locate-label" id="locateBtnText">Locate me</span>
+        </button>
+        <div class="ac-dropdown" id="acDropdown" role="listbox"></div>
+      </div>
+      <div class="geo-banner" id="geoStatus">
+        <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+          <circle cx="12" cy="10" r="3"></circle>
+        </svg>
+        <span id="geoStatusText"></span>
+      </div>
+    </section>
+
+    <!-- CONTEXTUAL AREA / LIVE POWER STATUS BANNER (APPEARS WHEN LIVE CUTS OR AREA SELECTED) -->
+    <section class="live-summary" id="liveSummary"></section>
+
+    <!-- PRIMARY FOCUS #2: OUTAGES VIEW BAR -->
+    <div class="view-bar">
+      <div class="seg-control" id="viewSwitcher" role="tablist">
+        <button type="button" class="seg-btn active" data-view="timeline" role="tab">Timeline</button>
+        <button type="button" class="seg-btn" data-view="map" role="tab">Map</button>
+        <button type="button" class="seg-btn" data-view="calendar" role="tab">Calendar</button>
+        <button type="button" class="seg-btn" data-view="list" role="tab">List</button>
+      </div>
+      <div class="view-tools">
+        <span class="count-label" id="countLine">Loading…</span>
+        <button type="button" class="btn secondary" id="toggleSubscribeBtn">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          <span>Subscribe (.ics)</span>
+        </button>
+        <button type="button" class="btn ghost" id="toggleFiltersBtn">Filters ▾</button>
+      </div>
+    </div>
+
+    <!-- CLICK-TO-SHOW SUBSCRIBE & OS-AWARE CALENDAR GUIDE -->
+    <section class="panel drawer" id="subscribeDrawer">
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;">
+        <div>
+          <strong id="feedLabel">All BESCOM Scheduled Outages</strong>
+          <div class="meta">Subscribe once to get automatic phone/Home Assistant reminders</div>
+        </div>
+        <div class="btn-row">
+          <button type="button" class="btn" id="gcalBtn" style="display:none"><span id="gcalBtnText">Add to Google Calendar</span></button>
+          <a class="btn" id="webcalBtn" href="feeds/all.ics">Open in Calendar</a>
+          <button type="button" class="btn secondary" id="copyBtn"><span id="copyBtnText">Copy .ics URL</span></button>
+          <a class="btn secondary" id="downloadIcsBtn" href="feeds/all.ics" download style="display:none">Download .ics</a>
+          <button type="button" class="btn ghost" id="resetBtn" style="display:none">Reset</button>
+        </div>
+      </div>
+      <div class="meta" id="calActionHint" style="display:none;margin-top:8px;color:var(--brand);font-weight:600;"></div>
+      <div class="subscribe-url" id="feedUrl">feeds/all.ics</div>
+      <div class="guide-tabs" id="guideTabs">
+        <button type="button" class="guide-tab" data-os="ios">iOS / iPhone</button>
+        <button type="button" class="guide-tab" data-os="android">Android</button>
+        <button type="button" class="guide-tab" data-os="desktop">Desktop</button>
+        <button type="button" class="guide-tab" data-os="ha">Home Assistant</button>
+      </div>
+      <div class="guide-body" id="guideBody"></div>
+    </section>
+
+    <!-- CLICK-TO-SHOW FILTERS -->
+    <section class="panel drawer" id="filterDrawer">
+      <div class="select-grid">
+        <select id="divisionSelect" aria-label="Filter by BESCOM Division">
+          <option value="">All Divisions</option>
+        </select>
+        <select id="substationSelect" aria-label="Filter by Substation">
+          <option value="">All Substations</option>
+        </select>
+      </div>
+      <div class="pill-row">
+        <div class="pills" id="timePills">
+          <button type="button" class="pill-btn active" data-time="all">All</button>
+          <button type="button" class="pill-btn" data-time="upcoming">Upcoming</button>
+          <button type="button" class="pill-btn" data-time="past">Past</button>
+        </div>
+        <div class="pills" id="sourcePills">
+          <button type="button" class="pill-btn active" data-src="all">All Sources</button>
+          <button type="button" class="pill-btn" data-src="bescom_portal">BESCOM Portal</button>
+          <button type="button" class="pill-btn" data-src="web_news">News</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE BENGALURU OUTAGE AREA & HEATMAP (OPENFREEMAP) -->
+    <section class="map-panel" id="mapPanel">
+      <div class="map-toolbar">
+        <div class="map-toolbar-left">
+          <div class="pills" id="mapScopePills">
+            <button type="button" class="pill-btn active" data-map-scope="today">Today</button>
+            <button type="button" class="pill-btn" data-map-scope="upcoming">Upcoming</button>
+            <button type="button" class="pill-btn" data-map-scope="all">All</button>
+          </div>
+          <span class="map-meta-pill" id="mapCountPill">Loading map…</span>
+        </div>
+        <div class="pills" id="mapLayerPills">
+          <button type="button" class="pill-btn active" data-map-layer="zones">Area Zones</button>
+          <button type="button" class="pill-btn" data-map-layer="heatmap">Heatmap</button>
+        </div>
+      </div>
+      <div class="map-stage">
+        <div id="mapContainer"></div>
+        <div class="map-empty-overlay" id="mapEmptyOverlay">
+          <span id="mapEmptyText">No power cuts mapped for today</span>
+          <button type="button" class="btn secondary" id="mapSwitchUpcomingBtn" style="padding:3px 9px;font-size:0.72rem;">Show Upcoming</button>
+        </div>
+      </div>
+      <div class="map-legend" id="mapLegend"></div>
+    </section>
+
+    <!-- MAIN OUTAGES VIEWPORT -->
+    <main id="outageViewport"></main>
+
+    <footer>
+      Open-source Bengaluru BESCOM/KPTCL tracker ·
+      <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a> ·
+      <a href="data/stations.json">stations.json</a> ·
+      <a href="data/all.json">all.json</a> ·
+      <a href="data/analytics.json">analytics.json</a> ·
+      <button type="button" class="footer-diag-btn" id="diagToggleBtn">Diagnostics</button>
+    </footer>
+
+    <!-- MAINTAINER DIAGNOSTICS DRAWER (TUCKED AT BOTTOM) -->
+    <section class="panel drawer" id="healthDrawer" style="margin-top:12px;"></section>
+  </div>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script>
+    const state = {
+      events: [],
+      archiveMonthsLoaded: new Set(),
+      archiveAvailableMonths: new Set(),
+      index: { divisions: [], substations: [], all_ics_path: "feeds/all.ics" },
+      stations: [],
+      statusData: null,
+      areaToStations: new Map(),
+      selectedStation: null,
+      selectedAreaLabel: "",
+      selectedStationDistKm: null,
+      altStations: [],
+      stationDetailsOpen: false,
+      activeView: "timeline",
+      calYear: null,
+      calMonth: null,
+      calSelectedDate: null,
+      timeFilter: "all",
+      srcFilter: "all",
+      detectedOS: "desktop",
+      activeGuideOS: "desktop",
+      map: null,
+      mapLoaded: false,
+      mapScope: "today",
+      mapLayer: "zones",
+      mapHasFittedKey: "",
+      mapPopup: null,
+      geoCache: {},
+      geoPending: new Set(),
+      userMarker: null,
+      stationMarker: null,
+      acItems: [],
+      acActiveIdx: -1,
+      acLoading: false,
+      acGeoTimer: null,
+      acGeoResults: [],
+      acGeoQuery: "",
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    /* ---------------- THEME & TIME HELPERS ---------------- */
+    const SUN_SVG = `<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>`;
+    const MOON_SVG = `<svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>`;
+
+    function initTheme() {
+      const qpTheme = new URLSearchParams(window.location.search).get("theme");
+      const saved = localStorage.getItem("bescom_theme");
+      const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      const theme = (qpTheme === "dark" || qpTheme === "light") ? qpTheme : (saved || (prefersDark ? "dark" : "light"));
+      document.documentElement.setAttribute("data-theme", theme);
+      $("themeIcon").innerHTML = theme === "dark" ? SUN_SVG : MOON_SVG;
+    }
+    function getMapStyleUrl() {
+      const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      return isDark
+        ? "https://basemaps.cartocdn.com/gl/dark-matter-gl-style/style.json"
+        : "https://tiles.openfreemap.org/styles/positron";
+    }
+    function toggleTheme() {
+      const cur = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      const next = cur === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("bescom_theme", next);
+      $("themeIcon").innerHTML = next === "dark" ? SUN_SVG : MOON_SVG;
+      if (state.map) {
+        state.mapLoaded = false;
+        state.map.setStyle(getMapStyleUrl());
+      }
+    }
+
+    function nowISTInfo() {
+      const ist = new Date(Date.now() + 5.5 * 3600 * 1000);
+      const ymd = ist.toISOString().slice(0, 10);
+      const h = ist.getUTCHours();
+      const m = ist.getUTCMinutes();
+      return {
+        ymd,
+        mins: h * 60 + m,
+        hm: `${String(h).padStart(2, "0")}:${String(m).padStart(2, "0")}`,
+      };
+    }
+
+    function detectOS() {
+      const ua = navigator.userAgent || "";
+      const platform = navigator.platform || "";
+      if (/android/i.test(ua)) return "android";
+      if (/iPad|iPhone|iPod/.test(ua) || (platform === "MacIntel" && navigator.maxTouchPoints > 1)) return "ios";
+      return "desktop";
+    }
+
+    function detectGitHubRepoBase() {
+      const host = window.location.hostname || "";
+      if (host.endsWith(".github.io")) {
+        const owner = host.replace(".github.io", "");
+        const repo = (window.location.pathname || "").split("/").filter(Boolean)[0] || "power-outages";
+        return `https://github.com/${owner}/${repo}`;
+      }
+      return "";
+    }
+
+    function buildCorrectionIssueUrl(areaLabel, stationName) {
+      const base = detectGitHubRepoBase();
+      if (!base) return "";
+      const params = new URLSearchParams({
+        template: "station-correction.yml",
+        title: `[Station Correction] ${areaLabel || stationName}`,
+        area: areaLabel || "",
+        current_station: stationName || "",
+      });
+      return `${base}/issues/new?${params.toString()}`;
+    }
+
+    function haversineKm(lat1, lon1, lat2, lon2) {
+      const R = 6371;
+      const dLat = ((lat2 - lat1) * Math.PI) / 180;
+      const dLon = ((lon2 - lon1) * Math.PI) / 180;
+      const a = Math.sin(dLat / 2) ** 2 + Math.cos((lat1 * Math.PI) / 180) * Math.cos((lat2 * Math.PI) / 180) * Math.sin(dLon / 2) ** 2;
+      return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    }
+
+    function escapeHtml(s) {
+      return String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function timeToMins(hm) {
+      const [h, m] = String(hm || "00:00").split(":").map((x) => parseInt(x, 10) || 0);
+      return h * 60 + m;
+    }
+
+    function formatMinsShort(mins) {
+      const h = Math.floor(mins / 60);
+      const m = mins % 60;
+      if (h === 0) return `${m}m`;
+      return m ? `${h}h ${m}m` : `${h}h`;
+    }
+
+    function isOutageLiveNow(ev, nowInfo) {
+      if (!ev || ev.date > nowInfo.ymd || (ev.end_date || ev.date) < nowInfo.ymd) return false;
+      const sMin = timeToMins(ev.start_time);
+      let eMin = timeToMins(ev.end_time);
+      if (eMin <= sMin) eMin = 24 * 60;
+      return nowInfo.mins >= sMin && nowInfo.mins < eMin;
+    }
+
+    function formatFriendlyDate(ymd) {
+      const today = nowISTInfo().ymd;
+      const dt = new Date(`${ymd}T00:00:00+05:30`);
+      const label = dt.toLocaleDateString("en-IN", { weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: "Asia/Kolkata" });
+      if (ymd === today) return `Today · ${label}`;
+      const tom = new Date(Date.now() + 5.5 * 3600 * 1000 + 86400000).toISOString().slice(0, 10);
+      if (ymd === tom) return `Tomorrow · ${label}`;
+      return label;
+    }
+
+    /* ---------------- FEEDS & OS GUIDE ---------------- */
+    function matchStationToFeed(st) {
+      if (!st) return null;
+      const subs = state.index.substations || [];
+      const exact = subs.find((x) => x.slug === st.slug || x.name.toLowerCase() === st.name.toLowerCase());
+      if (exact) return exact;
+      const core = st.name.toLowerCase().replace(/220\/66\/11|220\/66|66\/11|220|66|kv|muss|r\/s|s\/s|substation|station/g, "").trim();
+      if (core.length >= 4) return subs.find((x) => x.name.toLowerCase().includes(core));
+      return null;
+    }
+
+    function currentFeed() {
+      const sub = $("substationSelect").value;
+      if (sub) {
+        const hit = state.index.substations.find((x) => x.slug === sub);
+        if (hit) return { label: `Substation: ${hit.name}`, path: hit.ics_path, filtered: true };
+      }
+      const div = $("divisionSelect").value;
+      if (div) {
+        const hit = state.index.divisions.find((x) => x.slug === div);
+        if (hit) return { label: `Division: ${hit.name}`, path: hit.ics_path, filtered: true };
+      }
+      if (state.selectedStation) {
+        const idxHit = matchStationToFeed(state.selectedStation);
+        if (idxHit) return { label: `Substation: ${idxHit.name}`, path: idxHit.ics_path, filtered: true };
+      }
+      return { label: "All BESCOM Scheduled Outages", path: state.index.all_ics_path || "feeds/all.ics", filtered: false };
+    }
+
+    function updateSubscribeBox() {
+      const feed = currentFeed();
+      const absUrl = new URL(feed.path, window.location.href).href;
+      const webcalUrl = absUrl.replace(/^https?:/, "webcal:");
+      const isAndroid = state.detectedOS === "android";
+      const isIOS = state.detectedOS === "ios";
+
+      $("feedLabel").textContent = feed.label;
+      $("feedUrl").textContent = absUrl;
+      $("webcalBtn").href = webcalUrl;
+      $("downloadIcsBtn").href = absUrl;
+      $("downloadIcsBtn").setAttribute("download", feed.path.split("/").pop() || "bescom-outages.ics");
+
+      if (isAndroid) {
+        // Android has no native webcal:// handler; use Google Calendar + Download .ics instead
+        $("gcalBtn").style.display = "inline-flex";
+        $("webcalBtn").style.display = "none";
+        $("downloadIcsBtn").style.display = "inline-flex";
+      } else if (isIOS) {
+        $("gcalBtn").style.display = "none";
+        $("webcalBtn").style.display = "inline-flex";
+        $("webcalBtn").textContent = "Open in Apple Calendar";
+        $("downloadIcsBtn").style.display = "none";
+      } else {
+        $("gcalBtn").style.display = "inline-flex";
+        $("webcalBtn").style.display = "inline-flex";
+        $("webcalBtn").className = "btn secondary";
+        $("webcalBtn").textContent = "Apple / Outlook";
+        $("downloadIcsBtn").style.display = "none";
+      }
+      $("resetBtn").style.display = feed.filtered ? "inline-flex" : "none";
+      renderGuide();
+    }
+
+    function renderGuide() {
+      const os = state.activeGuideOS;
+      const absUrl = new URL(currentFeed().path, window.location.href).href;
+      const webcalUrl = absUrl.replace(/^https?:/, "webcal:");
+
+      $("guideTabs").querySelectorAll(".guide-tab").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.os === os);
+        const existingTag = btn.querySelector(".detected-tag");
+        if (existingTag) existingTag.remove();
+        if (btn.dataset.os === state.detectedOS) {
+          const span = document.createElement("span");
+          span.className = "detected-tag";
+          span.textContent = "Your device";
+          btn.appendChild(span);
+        }
+      });
+
+      const guides = {
+        ios: `
+          <strong>Apple Calendar (iPhone / iPad)</strong>
+          <ol>
+            <li>Tap <a href="${escapeHtml(webcalUrl)}">Open in Calendar</a> and confirm <strong>Subscribe</strong>.</li>
+            <li><em>Manual:</em> Copy URL → <strong>Settings → Apps → Calendar → Calendar Accounts → Add Account → Other → Add Subscribed Calendar</strong>.</li>
+            <li>In Calendar → <strong>Calendars → (i)</strong> → turn on <strong>Event Alerts</strong>.</li>
+          </ol>
+        `,
+        android: `
+          <strong>Google Calendar (Android)</strong>
+          <ol>
+            <li>Tap <strong>Add to Google Calendar</strong> above (this copies the feed URL and opens Google Calendar).</li>
+            <li>Because Android's Calendar app blocks direct URL links, tap Chrome's <strong>⋮ menu → Desktop site</strong>, paste the URL into <strong>URL of calendar</strong>, and tap <strong>Add calendar</strong>.</li>
+            <li>In the Google Calendar app → <strong>Settings → BESCOM Outages → Sync ON</strong> &amp; enable notifications.</li>
+          </ol>
+          <div class="meta" style="margin-top:6px"><strong>Quick alternative:</strong> Tap <strong>Download .ics</strong> to import current outages right now, or use the free <strong>ICSx⁵</strong> app for automatic background sync on Android.</div>
+        `,
+        desktop: `
+          <strong>Desktop (Google / Apple / Outlook)</strong>
+          <ol>
+            <li><strong>Google Calendar:</strong> <a href="https://calendar.google.com/calendar/u/0/r/settings/addbyurl" target="_blank" rel="noopener">Add calendar → From URL</a> → paste.</li>
+            <li><strong>Apple Calendar:</strong> Click <a href="${escapeHtml(webcalUrl)}">Open in Calendar</a> or press <code>⌥⌘S</code>.</li>
+            <li><strong>Outlook:</strong> Calendar → <em>Add calendar → Subscribe from web</em>.</li>
+          </ol>
+        `,
+        ha: `
+          <strong>Home Assistant (Zero Add-ons)</strong>
+          <ol>
+            <li>Copy the <code>.ics</code> URL above.</li>
+            <li><strong>Settings → Devices &amp; Services → Add Integration → Remote Calendar</strong> → paste.</li>
+            <li>Use a Calendar trigger (e.g. <code>-01:00:00</code>) for advance alerts, and optionally poll <code>data/status.json</code> via a <code>rest</code> sensor.</li>
+          </ol>
+        `,
+      };
+      $("guideBody").innerHTML = guides[os] || guides.desktop;
+    }
+
+    function formatLastUpdatedIST(isoUtc) {
+      if (!isoUtc) return { short: "—", full: "Not synced yet" };
+      const dt = new Date(isoUtc);
+      if (isNaN(dt.getTime())) return { short: "—", full: "Unknown" };
+      const istYmd = new Date(dt.getTime() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
+      const todayYmd = nowISTInfo().ymd;
+      const timeStr = dt.toLocaleTimeString("en-IN", {
+        hour: "numeric",
+        minute: "2-digit",
+        hour12: true,
+        timeZone: "Asia/Kolkata",
+      }).toUpperCase();
+      const dateStr = dt.toLocaleDateString("en-IN", {
+        day: "numeric",
+        month: "short",
+        timeZone: "Asia/Kolkata",
+      });
+      const short = istYmd === todayYmd ? `Updated ${timeStr} IST` : `Updated ${dateStr}, ${timeStr} IST`;
+      const full = `Last updated ${dateStr}, ${timeStr} IST`;
+      return { short, full };
+    }
+
+    function renderHealthDrawer() {
+      const box = $("healthDrawer");
+      const st = state.statusData;
+      if (!st) { box.innerHTML = `<div class="meta">No diagnostics available yet.</div>`; return; }
+      const srcs = Object.entries(st.sources || {}).map(([k, v]) => {
+        const ok = v && v.ok;
+        return `<span class="chip">${ok ? "✓" : "!"} ${escapeHtml(k)}: ${ok ? "OK" : "Error"}</span>`;
+      }).join("");
+      const errs = (st.parse_errors || []).map((e) => `<div class="health-err">${escapeHtml(e.slice(0, 320))}</div>`).join("");
+      const upd = formatLastUpdatedIST(st.last_run_utc);
+      box.innerHTML = `
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;">
+          <div style="display:flex;align-items:center;gap:7px;">
+            <span class="dot ${escapeHtml(st.status || "")}"></span>
+            <strong>Sync Diagnostics: ${escapeHtml((st.status || "unknown").toUpperCase())}</strong>
+          </div>
+          <span class="meta">${escapeHtml(upd.full)} · Failures: ${st.consecutive_failures || 0} · AI calls: ${st.gemini_calls_this_run || 0} · <a href="data/status.json">status.json</a></span>
+        </div>
+        <div class="chips">${srcs}</div>
+        ${errs || `<div class="meta" style="margin-top:6px">All sources healthy on last run.</div>`}
+      `;
+    }
+
+    /* ---------------- CONTEXTUAL SUMMARY + SUBSTATION CARD ---------------- */
+    function renderLiveSummary(filteredEvents) {
+      const box = $("liveSummary");
+      const now = nowISTInfo();
+      const liveNow = filteredEvents.filter((ev) => isOutageLiveNow(ev, now));
+      const upcoming = filteredEvents.filter((ev) => (ev.end_date || ev.date) >= now.ymd && !isOutageLiveNow(ev, now));
+      const st = state.selectedStation;
+
+      if (!st && !liveNow.length) {
+        box.className = "live-summary";
+        box.innerHTML = "";
+        return;
+      }
+
+      let stateClass = "is-ok";
+      let headline = "";
+      let subline = "";
+
+      if (liveNow.length) {
+        stateClass = "is-live";
+        const first = liveNow[0];
+        let eMin = timeToMins(first.end_time);
+        if (eMin <= timeToMins(first.start_time)) eMin = 24 * 60;
+        const leftMins = Math.max(1, eMin - now.mins);
+        headline = `<span class="live-dot"></span><span>${liveNow.length} scheduled power cut${liveNow.length === 1 ? "" : "s"} in progress now</span>`;
+        subline = `${first.station} until ${first.end_time} IST (${formatMinsShort(leftMins)} remaining)${liveNow.length > 1 ? ` · +${liveNow.length - 1} more` : ""}`;
+      } else if (upcoming.length) {
+        stateClass = "is-upcoming";
+        const next = upcoming[0];
+        headline = `<span>Next scheduled cut: ${escapeHtml(formatFriendlyDate(next.date))} · ${escapeHtml(next.start_time)}–${escapeHtml(next.end_time)}</span>`;
+        subline = `${next.station}${st ? ` · Serving station: ${st.name}` : ""}`;
+      } else if (st) {
+        stateClass = "is-ok";
+        headline = `<span>No scheduled cuts for ${escapeHtml(state.selectedAreaLabel || st.name)}</span>`;
+        const quickBits = [st.name, st.voltage, st.peak_load_mw || st.capacity_mva].filter(Boolean).join(" · ");
+        subline = `Serving station: ${quickBits}`;
+      }
+
+      let detailsHtml = "";
+      let rightBtns = "";
+      if (st) {
+        const loadVal = [st.peak_load_mw, st.capacity_mva].filter(Boolean).join(" · ") || "Not reported";
+        const hierarchy = [st.division, st.circle, st.zone].filter(Boolean).join(" · ") || "Bengaluru (BESCOM)";
+        const kptclLine = [st.kptcl_division, st.kptcl_circle].filter(Boolean).join(" / ") || (st.operator || "KPTCL / BESCOM");
+        const upstreamVal = st.upstream_station || (/(220|400)/.test(st.voltage || "") ? "Primary Transmission" : "Not mapped yet");
+        const distText = state.selectedStationDistKm != null
+          ? `${state.selectedStationDistKm.toFixed(1)} km away`
+          : (st.lat != null ? `${st.lat.toFixed(4)}, ${st.lon.toFixed(4)}` : "Not mapped");
+        const areasChips = (st.areas || []).slice(0, 16).map((a) => `<span class="chip">${escapeHtml(a)}</span>`).join("");
+        const feedersText = (st.feeders || []).length ? st.feeders.slice(0, 6).join(", ") : "";
+        const issueUrl = buildCorrectionIssueUrl(state.selectedAreaLabel, st.name);
+        const altHtml = state.altStations.length > 1
+          ? `<div class="chips"><span class="meta" style="align-self:center">Nearby/other matches:</span> ${state.altStations
+              .filter((x) => x.slug !== st.slug).slice(0, 4)
+              .map((x) => `<button type="button" class="btn secondary" data-select-dir-station="${escapeHtml(x.slug)}">${escapeHtml(x.name)}</button>`)
+              .join("")}</div>`
+          : "";
+        const issueHtml = issueUrl
+          ? `<a class="si-issue-link" href="${escapeHtml(issueUrl)}" target="_blank" rel="noopener">Wrong station or capacity? Suggest a correction on GitHub →</a>`
+          : `<span class="si-issue-link">Spotted an error? Open a GitHub Station Correction issue once deployed.</span>`;
+
+        rightBtns = `
+          <div class="btn-row">
+            <span class="volt-pill">${escapeHtml(st.voltage || "66/11 kV")}</span>
+            ${st.lat != null ? `<button type="button" class="btn secondary" id="showStationMapBtn">Map</button>` : ""}
+            <button type="button" class="btn secondary" id="toggleStationDetailsBtn">${state.stationDetailsOpen ? "Hide grid ▴" : "Grid details ▾"}</button>
+          </div>
+        `;
+        detailsHtml = `
+          <div class="si-details ${state.stationDetailsOpen ? "open" : ""}" id="siDetails">
+            <div class="si-metrics">
+              <div class="si-tile"><div class="si-tile-label">Serving Substation</div><div class="si-tile-val">${escapeHtml(st.name)}</div><div class="si-tile-sub">${escapeHtml(st.voltage || "66/11 kV")}</div></div>
+              <div class="si-tile"><div class="si-tile-label">Upstream Station</div><div class="si-tile-val">${escapeHtml(upstreamVal)}</div><div class="si-tile-sub">${escapeHtml(st.upstream_source || "Transmission link")}</div></div>
+              <div class="si-tile"><div class="si-tile-label">Load / Capacity</div><div class="si-tile-val">${escapeHtml(loadVal)}</div><div class="si-tile-sub">BESCOM reported peak / MVA</div></div>
+              <div class="si-tile"><div class="si-tile-label">Division &amp; Location</div><div class="si-tile-val">${escapeHtml(hierarchy)}</div><div class="si-tile-sub">${escapeHtml(distText)} · ${escapeHtml(kptclLine)}</div></div>
+            </div>
+            ${feedersText ? `<div class="meta"><strong>Feeders:</strong> ${escapeHtml(feedersText)}</div>` : ""}
+            ${areasChips ? `<div class="chips">${areasChips}</div>` : ""}
+            ${altHtml}
+            <div class="si-footer">
+              <span>Built from official BESCOM schedules &amp; OpenStreetMap.</span>
+              ${issueHtml}
+            </div>
+          </div>
+        `;
+      }
+
+      box.className = `live-summary visible ${stateClass}`;
+      box.innerHTML = `
+        <div class="ls-top">
+          <div style="min-width:0">
+            <div class="ls-headline">${headline}</div>
+            <div class="ls-sub">${escapeHtml(subline)}</div>
+          </div>
+          ${rightBtns}
+        </div>
+        ${detailsHtml}
+      `;
+
+      const detBtn = $("toggleStationDetailsBtn");
+      if (detBtn) {
+        detBtn.addEventListener("click", () => {
+          state.stationDetailsOpen = !state.stationDetailsOpen;
+          renderLiveSummary(getFilteredEvents());
+        });
+      }
+      const mapBtn = $("showStationMapBtn");
+      if (mapBtn && st && st.lat != null) {
+        mapBtn.addEventListener("click", () => {
+          setActiveView("map");
+          ensureMap(st.lat, st.lon, 13);
+          plotStationMarker(st);
+          if (state.map) state.map.flyTo({ center: [st.lon, st.lat], zoom: 13 });
+        });
+      }
+    }
+
+    function selectDirectoryStation(st, areaLabel = "", distKm = null, alts = []) {
+      state.selectedStation = st;
+      state.selectedAreaLabel = areaLabel;
+      state.selectedStationDistKm = distKm;
+      state.altStations = alts.length ? alts : (st ? [st] : []);
+      state.stationDetailsOpen = false;
+      if (st && st.lat != null && state.map) plotStationMarker(st);
+      const feedMatch = matchStationToFeed(st);
+      if (feedMatch) { $("divisionSelect").value = ""; $("substationSelect").value = feedMatch.slug; }
+      updateSubscribeBox();
+    }
+
+    function findStationsForAreaQuery(query) {
+      const q = (query || "").trim().toLowerCase();
+      if (q.length < 2) return [];
+      const scored = [];
+      for (const st of state.stations) {
+        let score = 0;
+        const nameLow = st.name.toLowerCase();
+        if (nameLow === q) score += 100;
+        else if (nameLow.includes(q)) score += 60;
+        if ((st.division || "").toLowerCase().includes(q)) score += 25;
+        for (const a of st.areas || []) {
+          const al = a.toLowerCase();
+          if (al === q) score += 90;
+          else if (al.includes(q) || q.includes(al)) score += 50;
+        }
+        if (score > 0) scored.push({ st, score });
+      }
+      scored.sort((a, b) => b.score - a.score);
+      return scored.map((x) => x.st);
+    }
+
+    function findNearestGeoStations(lat, lon, limit = 5) {
+      return state.stations
+        .filter((s) => s.lat != null && s.lon != null)
+        .map((s) => ({ st: s, distKm: haversineKm(lat, lon, s.lat, s.lon) }))
+        .sort((a, b) => a.distKm - b.distKm)
+        .slice(0, limit);
+    }
+
+    /* ---------------- OUTAGE MAP, AREA HIGHLIGHTS, HEATMAP & EXPLICIT-CLICK GPS ---------------- */
+    function loadGeoCache() {
+      try {
+        const raw = localStorage.getItem("bescom_geo_cache_v1");
+        if (raw) state.geoCache = JSON.parse(raw) || {};
+      } catch { state.geoCache = {}; }
+    }
+    function saveGeoCache() {
+      try { localStorage.setItem("bescom_geo_cache_v1", JSON.stringify(state.geoCache)); } catch {}
+    }
+
+    function cleanPlaceKey(raw) {
+      return String(raw || "")
+        .replace(/\(.*?\)/g, " ")
+        .replace(/\b(400|220|110|66|33|11)\s*\/\s*(220|110|66|33|11)(?:\s*\/\s*11)?\s*kv\b/gi, " ")
+        .replace(/\b(400|220|110|66|33|11)\s*kv\b/gi, " ")
+        .replace(/\b(bescom|kptcl|muss|sub[-\s]?division|division|unit|power\s+distribution\s+cent(?:re|er)|distribution\s+cent(?:re|er)|substation|station|r\/s|s\/s|feeder|circle|zone)\b/gi, " ")
+        .replace(/[^a-zA-Z0-9\s-]/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    function getOutageStatus(ev, nowInfo) {
+      if (isOutageLiveNow(ev, nowInfo)) return "live";
+      const endDate = ev.end_date || ev.date;
+      if (ev.date > nowInfo.ymd) return "upcoming";
+      if (endDate < nowInfo.ymd) return "ended";
+      const sMin = timeToMins(ev.start_time);
+      let eMin = timeToMins(ev.end_time);
+      if (eMin <= sMin) eMin = 24 * 60;
+      return eMin > nowInfo.mins ? "upcoming" : "ended";
+    }
+
+    function getMapScopedEvents(filteredEvents) {
+      const now = nowISTInfo();
+      if (state.mapScope === "today") {
+        return filteredEvents.filter((ev) => ev.date <= now.ymd && (ev.end_date || ev.date) >= now.ymd);
+      }
+      if (state.mapScope === "upcoming") {
+        return filteredEvents.filter((ev) => (ev.end_date || ev.date) >= now.ymd);
+      }
+      return filteredEvents;
+    }
+
+    function hasWholeWord(haystack, needle) {
+      if (!haystack || !needle || needle.length < 4) return false;
+      const esc = needle.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      return new RegExp(`(?:^|\\b)${esc}(?:\\b|$)`, "i").test(haystack);
+    }
+
+    function matchGeoStationByName(rawName) {
+      const low = String(rawName || "").trim().toLowerCase();
+      const core = cleanPlaceKey(rawName).toLowerCase();
+      if (!low && !core) return null;
+      let best = null;
+      let bestScore = 0;
+      for (const st of state.stations) {
+        if (st.lat == null || st.lon == null) continue;
+        const stLow = st.name.toLowerCase();
+        const stCore = cleanPlaceKey(st.name).toLowerCase();
+        let score = 0;
+        if (stLow === low) score = 100;
+        else if (core.length >= 4 && stCore === core) score = 95;
+        else if (core.length >= 4 && stCore.length >= 4 && (hasWholeWord(stCore, core) || hasWholeWord(core, stCore))) score = 80;
+        else if (core.length >= 4 && (st.areas || []).some((a) => a.toLowerCase() === core)) score = 70;
+        if (score > bestScore) { bestScore = score; best = st; }
+      }
+      return bestScore >= 70 ? best : null;
+    }
+
+    function resolveEventLocations(ev, missingSet) {
+      const out = [];
+      const seenCoord = new Set();
+      const candidates = [ev.station, ...(ev.substations || [])].filter(Boolean);
+      const isBroad = /\b(220|400)\s*(?:\/|\s)?\s*(?:66|kv)|sub[-\s]?division|division\b/i.test(ev.station || "");
+
+      for (const name of candidates) {
+        const hit = matchGeoStationByName(name);
+        if (hit) {
+          const ck = `${hit.lat.toFixed(3)},${hit.lon.toFixed(3)}`;
+          if (!seenCoord.has(ck)) {
+            seenCoord.add(ck);
+            const rKm = /\b(220|400)\b/.test(hit.voltage || "") ? 3.5 : 2.3;
+            out.push({ lat: hit.lat, lon: hit.lon, label: hit.name, radiusKm: rKm, station: hit });
+          }
+        }
+      }
+
+      if (!out.length) {
+        for (const area of (ev.areas || []).slice(0, 6)) {
+          const hit = matchGeoStationByName(area);
+          if (hit) {
+            const ck = `${hit.lat.toFixed(3)},${hit.lon.toFixed(3)}`;
+            if (!seenCoord.has(ck)) {
+              seenCoord.add(ck);
+              out.push({ lat: hit.lat, lon: hit.lon, label: area, radiusKm: 2.2, station: hit });
+            }
+          }
+        }
+      }
+
+      if (!out.length) {
+        const place = cleanPlaceKey(ev.station);
+        if (place.length >= 3) {
+          const key = place.toLowerCase();
+          const cached = state.geoCache[key];
+          if (cached && cached.lat != null && cached.lon != null) {
+            out.push({ lat: cached.lat, lon: cached.lon, label: ev.station, radiusKm: isBroad ? 3.2 : 2.3, station: null });
+          } else if (cached === undefined && missingSet) {
+            missingSet.add(place);
+          }
+        }
+      }
+      return out;
+    }
+
+    async function resolveMissingPlaces(places) {
+      const queue = Array.from(places).filter((p) => !state.geoPending.has(p.toLowerCase())).slice(0, 10);
+      if (!queue.length) return;
+      for (const p of queue) state.geoPending.add(p.toLowerCase());
+      let updated = false;
+      for (const place of queue) {
+        const key = place.toLowerCase();
+        try {
+          const url = `https://nominatim.openstreetmap.org/search?format=jsonv2&q=${encodeURIComponent(place + ", Bengaluru, Karnataka")}&limit=1&viewbox=77.30,13.30,77.90,12.70&bounded=1`;
+          const resp = await fetch(url, { headers: { Accept: "application/json" } });
+          if (resp.ok) {
+            const rows = await resp.json();
+            if (rows && rows[0]) {
+              state.geoCache[key] = { lat: parseFloat(rows[0].lat), lon: parseFloat(rows[0].lon) };
+            } else {
+              state.geoCache[key] = null;
+            }
+            saveGeoCache();
+            if (state.activeView === "map") updateOutageMap(getFilteredEvents(), true);
+          }
+        } catch {}
+        state.geoPending.delete(key);
+        if (queue.length > 1) await new Promise((r) => setTimeout(r, 250));
+      }
+    }
+
+    function makeGeoCircle(lon, lat, radiusKm, steps = 48) {
+      const coords = [];
+      const earthKm = 6371;
+      const latRad = (lat * Math.PI) / 180;
+      const dLat = (radiusKm / earthKm) * (180 / Math.PI);
+      const dLon = (radiusKm / (earthKm * Math.cos(latRad))) * (180 / Math.PI);
+      for (let i = 0; i <= steps; i++) {
+        const ang = (i / steps) * 2 * Math.PI;
+        coords.push([lon + dLon * Math.cos(ang), lat + dLat * Math.sin(ang)]);
+      }
+      return [coords];
+    }
+
+    function buildOutageMapData(events) {
+      const now = nowISTInfo();
+      const missingPlaces = new Set();
+      const clusters = new Map();
+      const priority = { live: 3, upcoming: 2, ended: 1 };
+
+      for (const ev of events) {
+        const locs = resolveEventLocations(ev, missingPlaces);
+        const status = getOutageStatus(ev, now);
+        const sMin = timeToMins(ev.start_time);
+        let eMin = timeToMins(ev.end_time);
+        if (eMin <= sMin) eMin = 24 * 60;
+        const hrs = Math.max(0.5, (eMin - sMin) / 60);
+
+        for (const loc of locs) {
+          const ck = `${loc.lat.toFixed(3)},${loc.lon.toFixed(3)}`;
+          if (!clusters.has(ck)) {
+            clusters.set(ck, {
+              lat: loc.lat,
+              lon: loc.lon,
+              label: loc.label,
+              radiusKm: loc.radiusKm,
+              status,
+              totalHours: 0,
+              events: [],
+              seenEvIds: new Set(),
+            });
+          }
+          const c = clusters.get(ck);
+          if (!c.seenEvIds.has(ev.id)) {
+            c.seenEvIds.add(ev.id);
+            c.events.push({
+              id: ev.id,
+              station: ev.station,
+              date: ev.date,
+              start_time: ev.start_time,
+              end_time: ev.end_time,
+              dur: formatMinsShort(eMin - sMin),
+              status,
+              reason: ev.reason || "",
+              source_label: ev.source_label || "",
+            });
+            c.totalHours += hrs;
+            if (priority[status] > priority[c.status]) c.status = status;
+            if (loc.radiusKm > c.radiusKm) c.radiusKm = loc.radiusKm;
+          }
+        }
+      }
+
+      const zoneFeatures = [];
+      const pointFeatures = [];
+      for (const c of clusters.values()) {
+        const statusBoost = c.status === "live" ? 1.25 : (c.status === "upcoming" ? 1.05 : 0.85);
+        const weight = Math.min(1.65, Math.max(0.75, (0.7 + Math.min(c.totalHours, 24) / 24) * statusBoost));
+        const rKm = Math.min(4.8, c.radiusKm + Math.min(1.0, (c.events.length - 1) * 0.35));
+        const payload = JSON.stringify({ label: c.label, lat: c.lat, lon: c.lon, events: c.events });
+
+        zoneFeatures.push({
+          type: "Feature",
+          properties: { status: c.status, label: c.label, count: c.events.length, payload },
+          geometry: { type: "Polygon", coordinates: makeGeoCircle(c.lon, c.lat, rKm) },
+        });
+        pointFeatures.push({
+          type: "Feature",
+          properties: { status: c.status, label: c.label, count: c.events.length, weight, payload },
+          geometry: { type: "Point", coordinates: [c.lon, c.lat] },
+        });
+      }
+
+      return {
+        zonesFC: { type: "FeatureCollection", features: zoneFeatures },
+        pointsFC: { type: "FeatureCollection", features: pointFeatures },
+        clusters: Array.from(clusters.values()),
+        missingPlaces,
+      };
+    }
+
+    function openClusterPopup(payloadObj, lngLat) {
+      if (!state.map || !payloadObj) return;
+      if (state.mapPopup) state.mapPopup.remove();
+      const evHtml = (payloadObj.events || []).slice(0, 5).map((e) => {
+        const statusLabel = e.status === "live" ? "Live now" : (e.status === "upcoming" ? "Upcoming" : "Ended");
+        return `
+          <div class="map-pop-ev">
+            <div class="map-pop-row">
+              <strong>${escapeHtml(e.station)}</strong>
+              <span class="map-pop-tag ${escapeHtml(e.status)}">${statusLabel}</span>
+            </div>
+            <div>${escapeHtml(formatFriendlyDate(e.date))} · ${escapeHtml(e.start_time)}–${escapeHtml(e.end_time)} IST (${escapeHtml(e.dur)})</div>
+            ${e.reason ? `<div style="opacity:0.8;margin-top:1px">${escapeHtml(e.reason)}</div>` : ""}
+          </div>
+        `;
+      }).join("");
+      const firstStation = (payloadObj.events && payloadObj.events[0] && payloadObj.events[0].station) || payloadObj.label;
+      const html = `
+        <div class="map-pop-title">${escapeHtml(payloadObj.label)}</div>
+        ${evHtml}
+        <button type="button" class="map-pop-btn" data-map-filter="${escapeHtml(firstStation)}">Filter &amp; Subscribe</button>
+      `;
+      state.mapPopup = new maplibregl.Popup({ offset: 14, maxWidth: "280px" })
+        .setLngLat(lngLat || [payloadObj.lon, payloadObj.lat])
+        .setHTML(html)
+        .addTo(state.map);
+    }
+
+    function attachOutageMapLayers() {
+      if (!state.map) return;
+      const m = state.map;
+      if (!m.getSource("outage-zones")) {
+        m.addSource("outage-zones", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+      }
+      if (!m.getSource("outage-points")) {
+        m.addSource("outage-points", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+      }
+
+      if (!m.getLayer("outage-zones-fill")) {
+        m.addLayer({
+          id: "outage-zones-fill",
+          type: "fill",
+          source: "outage-zones",
+          paint: {
+            "fill-color": ["match", ["get", "status"], "live", "#e11d48", "upcoming", "#f59e0b", "#6366f1"],
+            "fill-opacity": ["match", ["get", "status"], "live", 0.30, "upcoming", 0.24, 0.18],
+          },
+        });
+      }
+      if (!m.getLayer("outage-zones-line")) {
+        m.addLayer({
+          id: "outage-zones-line",
+          type: "line",
+          source: "outage-zones",
+          paint: {
+            "line-color": ["match", ["get", "status"], "live", "#e11d48", "upcoming", "#d97706", "#6366f1"],
+            "line-width": ["match", ["get", "status"], "live", 2.4, 1.8],
+            "line-opacity": 0.85,
+          },
+        });
+      }
+      if (!m.getLayer("outage-heat-outer")) {
+        m.addLayer({
+          id: "outage-heat-outer",
+          type: "circle",
+          source: "outage-points",
+          paint: {
+            "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, ["*", 38, ["get", "weight"]], 12, ["*", 66, ["get", "weight"]], 14, ["*", 96, ["get", "weight"]]],
+            "circle-color": "#f59e0b",
+            "circle-blur": 1,
+            "circle-opacity": 0.42,
+          },
+        });
+      }
+      if (!m.getLayer("outage-heat-mid")) {
+        m.addLayer({
+          id: "outage-heat-mid",
+          type: "circle",
+          source: "outage-points",
+          paint: {
+            "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, ["*", 24, ["get", "weight"]], 12, ["*", 42, ["get", "weight"]], 14, ["*", 62, ["get", "weight"]]],
+            "circle-color": "#f97316",
+            "circle-blur": 0.85,
+            "circle-opacity": 0.52,
+          },
+        });
+      }
+      if (!m.getLayer("outage-heat-core")) {
+        m.addLayer({
+          id: "outage-heat-core",
+          type: "circle",
+          source: "outage-points",
+          paint: {
+            "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, ["*", 12, ["get", "weight"]], 12, ["*", 22, ["get", "weight"]], 14, ["*", 34, ["get", "weight"]]],
+            "circle-color": "#e11d48",
+            "circle-blur": 0.65,
+            "circle-opacity": 0.68,
+          },
+        });
+      }
+      if (!m.getLayer("outage-dots")) {
+        m.addLayer({
+          id: "outage-dots",
+          type: "circle",
+          source: "outage-points",
+          paint: {
+            "circle-radius": ["interpolate", ["linear"], ["zoom"], 9, 6, 13, 9],
+            "circle-color": ["match", ["get", "status"], "live", "#e11d48", "upcoming", "#f59e0b", "#6366f1"],
+            "circle-stroke-color": "#ffffff",
+            "circle-stroke-width": 2,
+          },
+        });
+      }
+      if (!m.getLayer("outage-labels")) {
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        m.addLayer({
+          id: "outage-labels",
+          type: "symbol",
+          source: "outage-points",
+          minzoom: 8.5,
+          layout: {
+            "text-field": ["get", "label"],
+            "text-font": isDark ? ["Open Sans Bold", "Noto Sans Regular"] : ["Noto Sans Bold", "Noto Sans Regular"],
+            "text-size": 11.5,
+            "text-offset": [0, 1.3],
+            "text-anchor": "top",
+            "text-max-width": 11,
+          },
+          paint: {
+            "text-color": isDark ? "#f8fafc" : "#0f172a",
+            "text-halo-color": isDark ? "#0b1120" : "#ffffff",
+            "text-halo-width": 1.8,
+          },
+        });
+      }
+      applyMapLayerVisibility();
+    }
+
+    function applyMapLayerVisibility() {
+      if (!state.map || !state.mapLoaded) return;
+      const m = state.map;
+      const isHeat = state.mapLayer === "heatmap";
+      if (m.getLayer("outage-zones-fill")) m.setLayoutProperty("outage-zones-fill", "visibility", isHeat ? "none" : "visible");
+      if (m.getLayer("outage-zones-line")) m.setLayoutProperty("outage-zones-line", "visibility", isHeat ? "none" : "visible");
+      for (const hid of ["outage-heat-outer", "outage-heat-mid", "outage-heat-core"]) {
+        if (m.getLayer(hid)) m.setLayoutProperty(hid, "visibility", isHeat ? "visible" : "none");
+      }
+      if (m.getLayer("outage-dots")) m.setPaintProperty("outage-dots", "circle-opacity", isHeat ? 0.75 : 1);
+      renderMapLegend();
+    }
+
+    function renderMapLegend() {
+      const el = $("mapLegend");
+      if (!el) return;
+      if (state.mapLayer === "heatmap") {
+        el.innerHTML = `
+          <div class="legend-items">
+            <span class="legend-item">Low <span class="heat-bar"></span> High impact</span>
+          </div>
+          <span>Tap a hotspot for outage details, or anywhere to check your substation</span>
+        `;
+      } else {
+        el.innerHTML = `
+          <div class="legend-items">
+            <span class="legend-item"><span class="legend-swatch live"></span>Live now</span>
+            <span class="legend-item"><span class="legend-swatch upcoming"></span>Upcoming</span>
+            <span class="legend-item"><span class="legend-swatch ended"></span>Ended</span>
+          </div>
+          <span>Tap a zone for details, or anywhere to check your substation</span>
+        `;
+      }
+    }
+
+    function updateOutageMap(filteredEvents, refit = false) {
+      const scoped = getMapScopedEvents(filteredEvents);
+      const data = buildOutageMapData(scoped);
+      const scopeWord = state.mapScope === "today" ? "today" : (state.mapScope === "upcoming" ? "upcoming" : "shown");
+      const countPill = $("mapCountPill");
+      if (countPill) {
+        if (data.missingPlaces.size > 0) {
+          countPill.textContent = `${data.clusters.length} mapped · locating ${data.missingPlaces.size}…`;
+        } else {
+          countPill.textContent = `${data.clusters.length} area${data.clusters.length === 1 ? "" : "s"} ${scopeWord}`;
+        }
+      }
+
+      const emptyOverlay = $("mapEmptyOverlay");
+      if (emptyOverlay) {
+        const showEmpty = scoped.length === 0;
+        emptyOverlay.classList.toggle("visible", showEmpty);
+        if (showEmpty) {
+          $("mapEmptyText").textContent = state.mapScope === "today" ? "No power cuts mapped for today" : "No power cuts match this filter";
+          $("mapSwitchUpcomingBtn").style.display = state.mapScope === "today" ? "inline-flex" : "none";
+        }
+      }
+
+      if (data.missingPlaces.size > 0) resolveMissingPlaces(data.missingPlaces);
+
+      if (state.map && state.mapLoaded) {
+        const zs = state.map.getSource("outage-zones");
+        const ps = state.map.getSource("outage-points");
+        if (zs) zs.setData(data.zonesFC);
+        if (ps) ps.setData(data.pointsFC);
+        applyMapLayerVisibility();
+
+        const fitKey = `${state.mapScope}:${data.clusters.map((c) => `${c.lat.toFixed(2)},${c.lon.toFixed(2)}`).join("|")}`;
+        if ((refit || state.mapHasFittedKey !== fitKey) && data.clusters.length > 0) {
+          const isFirstFit = !state.mapHasFittedKey;
+          state.mapHasFittedKey = fitKey;
+          if (data.clusters.length === 1) {
+            if (isFirstFit) state.map.jumpTo({ center: [data.clusters[0].lon, data.clusters[0].lat], zoom: 11.8 });
+            else state.map.flyTo({ center: [data.clusters[0].lon, data.clusters[0].lat], zoom: 11.8, duration: 450 });
+          } else {
+            const bounds = new maplibregl.LngLatBounds();
+            for (const c of data.clusters) {
+              const padKm = Math.max(c.radiusKm || 2.5, 3.2) + 2.2;
+              const dLat = (padKm / 6371) * (180 / Math.PI);
+              const dLon = (padKm / (6371 * Math.cos((c.lat * Math.PI) / 180))) * (180 / Math.PI);
+              bounds.extend([c.lon - dLon, c.lat - dLat]);
+              bounds.extend([c.lon + dLon, c.lat + dLat]);
+            }
+            state.map.fitBounds(bounds, { padding: 36, maxZoom: 12.0, animate: !isFirstFit, duration: 450 });
+          }
+        }
+      }
+      renderMapLegend();
+    }
+
+    function setGeoMessage(msg) {
+      const box = $("geoStatus");
+      if (!msg) { box.classList.remove("visible"); return; }
+      $("geoStatusText").textContent = msg;
+      box.classList.add("visible");
+    }
+
+    function ensureMap(lat = 12.9716, lng = 77.5946, zoom = 10.8) {
+      $("mapPanel").classList.add("open");
+      if (state.map) {
+        state.map.resize();
+        if (state.mapLoaded) updateOutageMap(getFilteredEvents(), false);
+        return;
+      }
+      if (typeof maplibregl === "undefined") {
+        setGeoMessage("Map library unavailable. Search your area above.");
+        return;
+      }
+      state.map = new maplibregl.Map({
+        container: "mapContainer",
+        style: getMapStyleUrl(),
+        center: [lng, lat],
+        zoom: zoom,
+      });
+      state.map.addControl(new maplibregl.NavigationControl(), "top-right");
+      state.map.on("style.load", () => {
+        state.mapLoaded = true;
+        attachOutageMapLayers();
+        updateOutageMap(getFilteredEvents(), true);
+      });
+      state.map.on("mousemove", (e) => {
+        if (!state.mapLoaded) return;
+        const layers = ["outage-dots", "outage-zones-fill"].filter((id) => state.map.getLayer(id));
+        const hits = layers.length ? state.map.queryRenderedFeatures(e.point, { layers }) : [];
+        state.map.getCanvas().style.cursor = hits.length ? "pointer" : "";
+      });
+      state.map.on("click", (e) => {
+        if (state.mapLoaded) {
+          const layers = ["outage-dots", "outage-zones-fill"].filter((id) => state.map.getLayer(id));
+          const hits = layers.length ? state.map.queryRenderedFeatures(e.point, { layers }) : [];
+          if (hits.length && hits[0].properties && hits[0].properties.payload) {
+            try {
+              const payload = JSON.parse(hits[0].properties.payload);
+              openClusterPopup(payload, e.lngLat);
+              return;
+            } catch {}
+          }
+        }
+        placePinAndLookup(e.lngLat.lat, e.lngLat.lng);
+      });
+    }
+
+    function plotStationMarker(st) {
+      if (!state.map || st.lat == null || st.lon == null) return;
+      if (state.stationMarker) state.stationMarker.remove();
+      const popup = new maplibregl.Popup({ offset: 24 }).setHTML(
+        `<div style="color:#0f172a;font-family:sans-serif;font-size:12px;"><strong>${escapeHtml(st.name)}</strong><br/>${escapeHtml(st.voltage || "66/11 kV")}${st.peak_load_mw ? " · " + escapeHtml(st.peak_load_mw) : ""}</div>`
+      );
+      state.stationMarker = new maplibregl.Marker({ color: "#d97706" }).setLngLat([st.lon, st.lat]).setPopup(popup).addTo(state.map);
+    }
+
+    async function placePinAndLookup(lat, lng, presetLabel = "") {
+      ensureMap(lat, lng, 13);
+      if (state.map) {
+        state.map.flyTo({ center: [lng, lat], zoom: 13 });
+        if (!state.userMarker) state.userMarker = new maplibregl.Marker({ color: "#0d9488" }).setLngLat([lng, lat]).addTo(state.map);
+        else state.userMarker.setLngLat([lng, lat]);
+      }
+
+      setGeoMessage(`Identifying Bengaluru area at (${lat.toFixed(4)}, ${lng.toFixed(4)})…`);
+      let primaryLabel = presetLabel;
+      let areaCandidates = presetLabel ? [presetLabel] : [];
+      try {
+        const url = `https://nominatim.openstreetmap.org/reverse?format=jsonv2&lat=${encodeURIComponent(lat)}&lon=${encodeURIComponent(lng)}&zoom=16&addressdetails=1`;
+        const resp = await fetch(url, { headers: { Accept: "application/json" } });
+        if (resp.ok) {
+          const data = await resp.json();
+          const addr = data.address || {};
+          areaCandidates = Array.from(new Set([
+            presetLabel, addr.neighbourhood, addr.suburb, addr.quarter, addr.village, addr.town, addr.city_district, addr.road,
+          ].filter(Boolean)));
+          primaryLabel = presetLabel || areaCandidates[0] || (data.display_name || "").split(",")[0] || "Selected point";
+        }
+      } catch {}
+
+      let matchedStations = [];
+      let matchedTerm = "";
+      for (const cand of areaCandidates) {
+        const hits = findStationsForAreaQuery(cand);
+        if (hits.length) { matchedStations = hits; matchedTerm = cand; break; }
+      }
+      const nearest = findNearestGeoStations(lat, lng, 5);
+      if (matchedStations.length) {
+        const top = matchedStations[0];
+        const dist = top.lat != null ? haversineKm(lat, lng, top.lat, top.lon) : null;
+        selectDirectoryStation(top, primaryLabel || matchedTerm, dist, matchedStations);
+      } else if (nearest.length) {
+        selectDirectoryStation(nearest[0].st, primaryLabel || "Pinned location", nearest[0].distKm, nearest.map((n) => n.st));
+      }
+
+      const queryToShow = matchedTerm || primaryLabel;
+      $("searchInput").value = queryToShow;
+      $("clearSearchBtn").classList.toggle("visible", !!queryToShow);
+      closeAutocomplete();
+      render();
+      setGeoMessage(state.selectedStation ? `Detected ${primaryLabel} → ${state.selectedStation.name}` : `Pinned ${primaryLabel}`);
+    }
+
+    function handleLocateClick() {
+      if (!navigator.geolocation) {
+        setGeoMessage("GPS not supported in this browser. Tap anywhere on the map below to pick your area.");
+        setActiveView("map");
+        return;
+      }
+      if (!window.isSecureContext) {
+        setGeoMessage("Browser GPS requires HTTPS (live on GitHub Pages or localhost). Tap anywhere on the map below to pick your area.");
+        setActiveView("map");
+        return;
+      }
+      const btn = $("locateBtn");
+      btn.disabled = true;
+      $("locateBtnText").textContent = "Locating…";
+      setGeoMessage("Requesting current location…");
+
+      navigator.geolocation.getCurrentPosition(
+        async (pos) => {
+          btn.disabled = false;
+          $("locateBtnText").textContent = "Locate me";
+          await placePinAndLookup(pos.coords.latitude, pos.coords.longitude);
+        },
+        (err) => {
+          btn.disabled = false;
+          $("locateBtnText").textContent = "Locate me";
+          setGeoMessage(`${err.code === 1 ? "Location permission denied." : "Could not get GPS position."} Tap Map or search above.`);
+          ensureMap();
+        },
+        { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 }
+      );
+    }
+
+    /* ---------------- AUTOCOMPLETE WITH LOADER ---------------- */
+    function buildLocalOptions(rawQuery) {
+      const q = rawQuery.trim().toLowerCase();
+      const items = [];
+      const seenLabels = new Set();
+
+      for (const [lowArea, info] of state.areaToStations.entries()) {
+        if (!q || lowArea.includes(q)) {
+          const topSt = info.stations[0];
+          items.push({
+            kind: "dir_area",
+            icon: "📍",
+            label: info.display,
+            sub: topSt ? `Served by ${topSt.name}` : "Bengaluru locality",
+            badge: topSt && topSt.voltage ? topSt.voltage : "Area",
+            areaLabel: info.display,
+            station: topSt,
+            alts: info.stations,
+          });
+          seenLabels.add(lowArea);
+          if (items.length >= 6 && q) break;
+        }
+      }
+      for (const st of state.stations) {
+        const hay = [st.name, st.division, ...(st.areas || [])].join(" ").toLowerCase();
+        if (!q || hay.includes(q)) {
+          const lk = st.name.toLowerCase();
+          if (seenLabels.has(lk)) continue;
+          seenLabels.add(lk);
+          const loadBit = st.peak_load_mw || st.capacity_mva;
+          items.push({
+            kind: "dir_station",
+            icon: "⚡",
+            label: st.name,
+            sub: [st.division, loadBit].filter(Boolean).join(" · ") || "BESCOM / KPTCL Substation",
+            badge: st.voltage || "Substation",
+            station: st,
+          });
+          if (items.length >= 11) break;
+        }
+      }
+      for (const s of state.index.substations || []) {
+        if (!q || s.name.toLowerCase().includes(q)) {
+          if (seenLabels.has(s.name.toLowerCase())) continue;
+          seenLabels.add(s.name.toLowerCase());
+          items.push({
+            kind: "feed_substation",
+            icon: "📅",
+            label: s.name,
+            sub: "Active outage feed (.ics)",
+            badge: `${s.event_count} cut${s.event_count === 1 ? "" : "s"}`,
+            slug: s.slug,
+          });
+        }
+      }
+      return items.slice(0, 10);
+    }
+
+    function renderAutocomplete(forceOpen = false) {
+      const dd = $("acDropdown");
+      const q = $("searchInput").value.trim();
+      const localItems = buildLocalOptions(q);
+      const combined = [...localItems];
+      if (q.length >= 2 && state.acGeoQuery === q.toLowerCase() && state.acGeoResults.length) {
+        for (const g of state.acGeoResults) combined.push(g);
+      }
+
+      state.acItems = combined;
+      state.acActiveIdx = -1;
+      if (!forceOpen && !q) { closeAutocomplete(); return; }
+
+      let html = "";
+      if (state.acLoading) {
+        html += `<div class="ac-loader"><span class="spinner"></span><span>Finding Bengaluru areas for "${escapeHtml(q)}"…</span></div>`;
+      }
+      if (!combined.length && !state.acLoading) {
+        html += `<div class="ac-empty">${q.length < 2 ? "Type a Bengaluru locality or substation…" : `No matches for "${escapeHtml(q)}" — try a nearby area or Map.`}</div>`;
+      } else {
+        const localCount = localItems.length;
+        if (localCount > 0) html += `<div class="ac-section">${q ? "Areas &amp; Substations" : "Bengaluru Substations &amp; Areas"}</div>`;
+        combined.forEach((it, idx) => {
+          if (idx === localCount && combined.length > localCount) html += `<div class="ac-section">Bengaluru Map Places</div>`;
+          html += `
+            <button type="button" class="ac-item" role="option" data-ac-idx="${idx}">
+              <span class="ac-left">
+                <span>${it.icon}</span>
+                <span><span class="ac-label">${escapeHtml(it.label)}</span><span class="ac-sub">${escapeHtml(it.sub)}</span></span>
+              </span>
+              <span class="ac-badge">${escapeHtml(it.badge)}</span>
+            </button>
+          `;
+        });
+      }
+      dd.innerHTML = html;
+      dd.classList.add("open");
+      $("searchInput").setAttribute("aria-expanded", "true");
+    }
+
+    function closeAutocomplete() {
+      $("acDropdown").classList.remove("open");
+      $("searchInput").setAttribute("aria-expanded", "false");
+      state.acActiveIdx = -1;
+    }
+
+    function setAcLoading(flag) {
+      state.acLoading = flag;
+      $("inputSpinner").classList.toggle("visible", flag);
+    }
+
+    function scheduleBengaluruPlaceSearch(rawQuery) {
+      clearTimeout(state.acGeoTimer);
+      const q = rawQuery.trim();
+      if (q.length < 2) { setAcLoading(false); state.acGeoResults = []; state.acGeoQuery = ""; return; }
+      setAcLoading(true);
+      renderAutocomplete(true);
+
+      state.acGeoTimer = setTimeout(async () => {
+        try {
+          const url = `https://nominatim.openstreetmap.org/search?format=jsonv2&q=${encodeURIComponent(q + ", Bengaluru, Karnataka")}&limit=5&addressdetails=1&viewbox=77.30,13.30,77.90,12.70&bounded=1`;
+          const resp = await fetch(url, { headers: { Accept: "application/json" } });
+          if (resp.ok) {
+            const rows = await resp.json();
+            if ($("searchInput").value.trim().toLowerCase() === q.toLowerCase()) {
+              state.acGeoQuery = q.toLowerCase();
+              state.acGeoResults = (rows || []).map((r) => ({
+                kind: "place",
+                icon: "🗺️",
+                label: (r.name || r.display_name.split(",")[0] || q).trim(),
+                sub: r.display_name.split(",").slice(1, 4).join(",").trim() || "Bengaluru",
+                badge: "Map",
+                lat: parseFloat(r.lat),
+                lng: parseFloat(r.lon),
+              }));
+            }
+          }
+        } catch {}
+        finally {
+          if ($("searchInput").value.trim().toLowerCase() === q.toLowerCase()) {
+            setAcLoading(false);
+            if ($("acDropdown").classList.contains("open")) renderAutocomplete(true);
+          }
+        }
+      }, 300);
+    }
+
+    function pickAutocompleteItem(idx) {
+      const it = state.acItems[idx];
+      if (!it) return;
+      closeAutocomplete();
+      setAcLoading(false);
+      $("clearSearchBtn").classList.add("visible");
+
+      if (it.kind === "dir_area") {
+        $("searchInput").value = it.areaLabel;
+        $("divisionSelect").value = "";
+        $("substationSelect").value = "";
+        selectDirectoryStation(it.station, it.areaLabel, null, it.alts || []);
+        render();
+      } else if (it.kind === "dir_station") {
+        $("searchInput").value = it.station.name;
+        $("divisionSelect").value = "";
+        $("substationSelect").value = "";
+        selectDirectoryStation(it.station, "", null, [it.station]);
+        render();
+      } else if (it.kind === "feed_substation") {
+        $("searchInput").value = it.label;
+        $("divisionSelect").value = "";
+        $("substationSelect").value = it.slug;
+        const dirHits = findStationsForAreaQuery(it.label);
+        selectDirectoryStation(dirHits[0] || null, it.label, null, dirHits);
+        render();
+      } else if (it.kind === "place") {
+        placePinAndLookup(it.lat, it.lng, it.label);
+      }
+    }
+
+    function highlightAcItem() {
+      $("acDropdown").querySelectorAll(".ac-item").forEach((el, i) => {
+        el.classList.toggle("active", i === state.acActiveIdx);
+        if (i === state.acActiveIdx) el.scrollIntoView({ block: "nearest" });
+      });
+    }
+
+    /* ---------------- OUTAGE VIEWS WITH LIVE NOW GRAPH MARKER ---------------- */
+    function getFilteredEvents() {
+      const q = $("searchInput").value.trim().toLowerCase();
+      const divSlug = $("divisionSelect").value;
+      const subSlug = $("substationSelect").value;
+      const now = nowISTInfo();
+
+      const divName = (state.index.divisions.find((d) => d.slug === divSlug) || {}).name || "";
+      const subName = (state.index.substations.find((s) => s.slug === subSlug) || {}).name || "";
+
+      const list = state.events.filter((ev) => {
+        if (state.timeFilter === "upcoming" && (ev.end_date || ev.date) < now.ymd) return false;
+        if (state.timeFilter === "past" && (ev.end_date || ev.date) >= now.ymd) return false;
+        if (state.srcFilter !== "all") {
+          const types = new Set((ev.sources || []).map((s) => s.source_type));
+          types.add(ev.source_type);
+          if (!types.has(state.srcFilter)) return false;
+        }
+        if (divName && (ev.division || "").toLowerCase() !== divName.toLowerCase()) return false;
+        if (subName) {
+          const allSubs = [ev.station, ...(ev.substations || [])].map((x) => String(x).toLowerCase());
+          if (!allSubs.includes(subName.toLowerCase())) return false;
+        }
+        if (q) {
+          const hay = [
+            ev.station, ev.division, ev.zone, ev.circle, ev.reason, ev.source_label,
+            ...(ev.substations || []), ...(ev.areas || []), ...(ev.feeders || []),
+          ].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      list.sort((a, b) => {
+        const aLive = isOutageLiveNow(a, now);
+        const bLive = isOutageLiveNow(b, now);
+        if (aLive !== bLive) return aLive ? -1 : 1;
+        const aUp = (a.end_date || a.date) >= now.ymd;
+        const bUp = (b.end_date || b.date) >= now.ymd;
+        if (aUp !== bUp) return aUp ? -1 : 1;
+        if (aUp) return (a.date + a.start_time).localeCompare(b.date + b.start_time);
+        return (b.date + b.start_time).localeCompare(a.date + a.start_time);
+      });
+      return list;
+    }
+
+    function renderOutageRow(ev, showDatePrefix = false) {
+      const now = nowISTInfo();
+      const isPortal = ev.source_type === "bescom_portal";
+      const isLive = isOutageLiveNow(ev, now);
+      const sMin = timeToMins(ev.start_time);
+      let eMin = timeToMins(ev.end_time);
+      if (eMin <= sMin) eMin = 24 * 60;
+      const leftPct = Math.max(0, Math.min(100, (sMin / 1440) * 100));
+      const widthPct = Math.max(2, Math.min(100 - leftPct, ((eMin - sMin) / 1440) * 100));
+      const dur = formatMinsShort(eMin - sMin);
+      const remMins = isLive ? Math.max(1, eMin - now.mins) : 0;
+
+      // Show current-time marker on the 24h graph whenever this outage is currently ongoing!
+      let nowMarkerHtml = "";
+      if (isLive) {
+        const nowPct = Math.max(1, Math.min(99, (now.mins / 1440) * 100));
+        const tagAlign = nowPct < 14 ? "align-left" : (nowPct > 86 ? "align-right" : "");
+        nowMarkerHtml = `
+          <div class="now-marker" style="left:${nowPct.toFixed(2)}%">
+            <span class="now-tag ${tagAlign}">NOW · ${escapeHtml(now.hm)}</span>
+          </div>
+        `;
+      }
+
+      const divMeta = [ev.circle, ev.division].filter(Boolean).join(" · ") || (ev.zone && ev.zone.length < 40 ? ev.zone : "");
+      const areasHtml = (ev.areas || []).slice(0, 20).map((a) => `<span class="chip">${escapeHtml(a)}</span>`).join("");
+      const sourcesHtml = (ev.sources || []).map((s) => {
+        const text = escapeHtml(s.source_label + (s.source_document ? ` (${s.source_document})` : ""));
+        return s.source_url ? `<a href="${escapeHtml(s.source_url)}" target="_blank" rel="noopener">${text}</a>` : text;
+      }).join(" · ");
+
+      const subButtons = [];
+      const seenBtns = new Set();
+      for (const sName of [ev.station, ...(ev.substations || [])].slice(0, 3)) {
+        const hit = (state.index.substations || []).find((s) => s.name.toLowerCase() === String(sName).toLowerCase());
+        if (hit && !seenBtns.has(hit.slug)) {
+          seenBtns.add(hit.slug);
+          subButtons.push(`<button type="button" class="btn secondary" data-pick-sub="${escapeHtml(hit.slug)}">Subscribe: ${escapeHtml(hit.name)}</button>`);
+        }
+      }
+
+      const barTone = isLive ? "live" : (isPortal ? "portal" : "news");
+      const timeSubtitle = isLive
+        ? `${showDatePrefix ? `${ev.date} · ` : ""}${ev.start_time} – ${ev.end_time} IST · ${formatMinsShort(remMins)} left`
+        : `${showDatePrefix ? `${ev.date} · ` : ""}${ev.start_time} – ${ev.end_time} IST`;
+
+      return `
+        <article class="outage-row ${isLive ? "is-live" : ""}">
+          <button type="button" class="outage-head" data-toggle-row>
+            <div class="oh-top">
+              <div class="oh-left">
+                <div class="oh-station">
+                  <span>${escapeHtml(ev.station)}</span>
+                  ${isLive ? `<span class="live-badge"><span class="live-dot"></span>Live now</span>` : ""}
+                </div>
+                <div class="oh-time-line">${escapeHtml(timeSubtitle)}</div>
+              </div>
+              <div class="oh-right">
+                <span class="dur-pill">${escapeHtml(dur)}</span>
+                <span class="src-tag ${isPortal ? "portal" : "news"}">${isPortal ? "Portal" : "News"}</span>
+                <span class="chev">▾</span>
+              </div>
+            </div>
+            <div class="graph-wrap ${isLive ? "has-now" : ""}">
+              ${nowMarkerHtml}
+              <div class="daybar-track">
+                <div class="daybar-fill ${barTone}" style="left:${leftPct.toFixed(1)}%;width:${widthPct.toFixed(1)}%"></div>
+              </div>
+              <div class="daybar-ticks">
+                <span>12a</span><span>6a</span><span>12p</span><span>6p</span><span>12a</span>
+              </div>
+            </div>
+          </button>
+          <div class="outage-body">
+            <div class="meta">${escapeHtml(divMeta || "Bengaluru / BESCOM")}${ev.reason ? " — " + escapeHtml(ev.reason) : ""}</div>
+            ${areasHtml ? `<div class="chips">${areasHtml}</div>` : `<div class="meta" style="margin-top:6px">No individual localities listed in notice.</div>`}
+            <div class="ob-footer">
+              <div>Source: ${sourcesHtml || escapeHtml(ev.source_label)}</div>
+              <div class="btn-row">${subButtons.join("")}</div>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderTimelineView(events) {
+      if (!events.length) {
+        return `<div class="empty">No scheduled power cuts match this filter. Tap <strong>Subscribe (.ics)</strong> above to get alerted automatically when BESCOM posts the next schedule.</div>`;
+      }
+      const now = nowISTInfo();
+      const byDate = new Map();
+      for (const ev of events.slice(0, 120)) {
+        if (!byDate.has(ev.date)) byDate.set(ev.date, []);
+        byDate.get(ev.date).push(ev);
+      }
+
+      let html = "";
+      for (const [ymd, dayEvents] of byDate.entries()) {
+        const anyLive = dayEvents.some((e) => isOutageLiveNow(e, now));
+        const hasPending = ymd > now.ymd || (ymd === now.ymd && dayEvents.some((e) => {
+          const s = timeToMins(e.start_time);
+          let end = timeToMins(e.end_time);
+          if (end <= s) end = 24 * 60;
+          return end > now.mins;
+        }));
+        const nodeCls = anyLive ? "live" : (hasPending ? "upcoming" : "");
+        const badgeHtml = anyLive
+          ? `<span class="day-pill live">Live now</span>`
+          : (hasPending ? `<span class="day-pill upcoming">Upcoming</span>` : (ymd === now.ymd ? `<span class="day-pill" style="background:var(--surface-2);color:var(--muted)">Ended</span>` : ""));
+
+        html += `
+          <section class="timeline-group">
+            <div class="tl-date-header">
+              <span class="tl-node ${nodeCls}"></span>
+              <span class="tl-date-label">${escapeHtml(formatFriendlyDate(ymd))}</span>
+              ${badgeHtml}
+              <span class="meta">(${dayEvents.length})</span>
+            </div>
+            <div class="tl-cards">
+              ${dayEvents.map((ev) => renderOutageRow(ev, false)).join("")}
+            </div>
+          </section>
+        `;
+      }
+      return html;
+    }
+
+    function renderCalendarView(events) {
+      const today = nowISTInfo().ymd;
+      if (state.calYear == null || state.calMonth == null) {
+        const anchor = (events[0] && events[0].date) || today;
+        state.calYear = parseInt(anchor.slice(0, 4), 10);
+        state.calMonth = parseInt(anchor.slice(5, 7), 10) - 1;
+      }
+
+      const byDate = new Map();
+      for (const ev of events) {
+        if (!byDate.has(ev.date)) byDate.set(ev.date, []);
+        byDate.get(ev.date).push(ev);
+      }
+
+      const year = state.calYear;
+      const month = state.calMonth;
+      const monthName = new Date(Date.UTC(year, month, 1)).toLocaleDateString("en-IN", { month: "long", year: "numeric", timeZone: "UTC" });
+      const firstDow = (new Date(Date.UTC(year, month, 1)).getUTCDay() + 6) % 7;
+      const daysInMonth = new Date(Date.UTC(year, month + 1, 0)).getUTCDate();
+      const monthPrefix = `${year}-${String(month + 1).padStart(2, "0")}-`;
+
+      if (!state.calSelectedDate || !state.calSelectedDate.startsWith(monthPrefix)) {
+        const firstCut = Array.from(byDate.keys()).sort().find((d) => d.startsWith(monthPrefix));
+        state.calSelectedDate = firstCut || (today.startsWith(monthPrefix) ? today : `${monthPrefix}01`);
+      }
+
+      let cellsHtml = "";
+      for (let i = 0; i < firstDow; i++) cellsHtml += `<div class="cal-cell muted"></div>`;
+      for (let d = 1; d <= daysInMonth; d++) {
+        const ymd = `${monthPrefix}${String(d).padStart(2, "0")}`;
+        const dayEvs = byDate.get(ymd) || [];
+        const hasPortal = dayEvs.some((e) => e.source_type === "bescom_portal");
+        const hasNews = dayEvs.some((e) => e.source_type !== "bescom_portal");
+        const cls = ["cal-cell", ymd === today ? "today" : "", dayEvs.length ? "has-cut" : "", ymd === state.calSelectedDate ? "selected" : ""].filter(Boolean).join(" ");
+        const dotsHtml = dayEvs.length
+          ? `<div class="cal-dots">${hasPortal ? `<span class="cal-dot portal"></span>` : ""}${hasNews ? `<span class="cal-dot news"></span>` : ""}<span class="cal-cnt">${dayEvs.length}</span></div>`
+          : `<div class="cal-dots"></div>`;
+        cellsHtml += `<button type="button" class="${cls}" data-cal-date="${ymd}"><span class="cal-daynum">${d}</span>${dotsHtml}</button>`;
+      }
+
+      const selEvents = byDate.get(state.calSelectedDate) || [];
+      const selLabel = formatFriendlyDate(state.calSelectedDate);
+      const detailHtml = selEvents.length
+        ? `<div class="tl-cards">${selEvents.map((ev) => renderOutageRow(ev, false)).join("")}</div>`
+        : `<div class="empty" style="padding:18px">No scheduled power cuts on ${escapeHtml(selLabel)}.</div>`;
+
+      return `
+        <section class="panel">
+          <div class="cal-header">
+            <button type="button" class="btn secondary" id="calPrevBtn">‹ Prev</button>
+            <span class="cal-month">${escapeHtml(monthName)}</span>
+            <button type="button" class="btn secondary" id="calNextBtn">Next ›</button>
+          </div>
+          <div class="cal-weekdays"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+          <div class="cal-grid">${cellsHtml}</div>
+          <div class="cal-day-detail">
+            <h3 class="cal-day-title">${escapeHtml(selLabel)} (${selEvents.length})</h3>
+            ${detailHtml}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderListView(events) {
+      if (!events.length) return `<div class="empty">No scheduled power cuts match this filter.</div>`;
+      return `<div class="tl-cards">${events.slice(0, 120).map((ev) => renderOutageRow(ev, true)).join("")}</div>`;
+    }
+
+    async function maybeLoadArchiveMonth(year, monthIdx) {
+      const mk = `${year}-${String(monthIdx + 1).padStart(2, "0")}`;
+      if (state.archiveMonthsLoaded.has(mk) || !state.archiveAvailableMonths.has(mk)) return;
+      state.archiveMonthsLoaded.add(mk);
+      try {
+        const resp = await fetch(`data/archive/${mk}.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!resp.ok) return;
+        const data = await resp.json();
+        const existingIds = new Set(state.events.map((e) => e.id));
+        let added = 0;
+        for (const ev of data.events || []) {
+          if (!existingIds.has(ev.id)) { state.events.push(ev); existingIds.add(ev.id); added += 1; }
+        }
+        if (added > 0) { buildAreaIndex(); render(); }
+      } catch {}
+    }
+
+    function setActiveView(viewName) {
+      state.activeView = viewName;
+      $("viewSwitcher").querySelectorAll("[data-view]").forEach((b) => b.classList.toggle("active", b.dataset.view === viewName));
+      render();
+    }
+
+    function render() {
+      updateSubscribeBox();
+      const filtered = getFilteredEvents();
+      renderLiveSummary(filtered);
+      $("countLine").textContent = `${filtered.length} outage${filtered.length === 1 ? "" : "s"}`;
+
+      const vp = $("outageViewport");
+      if (state.activeView === "map") {
+        ensureMap();
+        updateOutageMap(filtered, false);
+        const scoped = getMapScopedEvents(filtered);
+        vp.innerHTML = scoped.length
+          ? renderTimelineView(scoped)
+          : `<div class="empty">No scheduled power cuts for this map window. Switch to <strong>Upcoming</strong> or <strong>All</strong> above, or tap anywhere on the map to check your serving substation.</div>`;
+      } else {
+        $("mapPanel").classList.remove("open");
+        if (state.activeView === "calendar") {
+          vp.innerHTML = renderCalendarView(filtered);
+          const prev = $("calPrevBtn");
+          const next = $("calNextBtn");
+          if (prev) prev.addEventListener("click", () => { state.calMonth -= 1; if (state.calMonth < 0) { state.calMonth = 11; state.calYear -= 1; } maybeLoadArchiveMonth(state.calYear, state.calMonth); render(); });
+          if (next) next.addEventListener("click", () => { state.calMonth += 1; if (state.calMonth > 11) { state.calMonth = 0; state.calYear += 1; } maybeLoadArchiveMonth(state.calYear, state.calMonth); render(); });
+        } else if (state.activeView === "list") {
+          vp.innerHTML = renderListView(filtered);
+        } else {
+          vp.innerHTML = renderTimelineView(filtered);
+        }
+      }
+    }
+
+    function buildAreaIndex() {
+      const map = new Map();
+      for (const st of state.stations) {
+        for (const a of st.areas || []) {
+          const clean = String(a).trim();
+          const low = clean.toLowerCase();
+          if (low.length < 3) continue;
+          if (!map.has(low)) map.set(low, { display: clean, stations: [] });
+          map.get(low).stations.push(st);
+        }
+      }
+      for (const ev of state.events) {
+        for (const a of ev.areas || []) {
+          const clean = String(a).trim();
+          const low = clean.toLowerCase();
+          if (low.length < 3 || map.has(low)) continue;
+          map.set(low, { display: clean, stations: findStationsForAreaQuery(ev.station) });
+        }
+      }
+      state.areaToStations = new Map(Array.from(map.entries()).sort((a, b) => a[0].localeCompare(b[0])));
+    }
+
+    async function init() {
+      initTheme();
+      loadGeoCache();
+      const qp = new URLSearchParams(window.location.search);
+      const urlView = qp.get("view") || (window.location.hash === "#map" ? "map" : "");
+      if (["timeline", "map", "calendar", "list"].includes(urlView)) {
+        state.activeView = urlView;
+        $("viewSwitcher").querySelectorAll("[data-view]").forEach((b) => b.classList.toggle("active", b.dataset.view === urlView));
+      }
+      if (qp.get("layer") === "heatmap") {
+        state.mapLayer = "heatmap";
+        $("mapLayerPills").querySelectorAll("[data-map-layer]").forEach((b) => b.classList.toggle("active", b.dataset.mapLayer === "heatmap"));
+      }
+      if (["today", "upcoming", "all"].includes(qp.get("scope") || "")) {
+        state.mapScope = qp.get("scope");
+        $("mapScopePills").querySelectorAll("[data-map-scope]").forEach((b) => b.classList.toggle("active", b.dataset.mapScope === state.mapScope));
+      }
+      state.detectedOS = detectOS();
+      state.activeGuideOS = state.detectedOS;
+      const bust = `t=${Date.now()}`;
+      const fetchOpts = { cache: "no-store" };
+
+      try {
+        const [allRes, idxRes, stRes, dirRes, archRes, geoRes] = await Promise.all([
+          fetch(`data/all.json?${bust}`, fetchOpts),
+          fetch(`data/index.json?${bust}`, fetchOpts),
+          fetch(`data/status.json?${bust}`, fetchOpts),
+          fetch(`data/stations.json?${bust}`, fetchOpts),
+          fetch(`data/archive/index.json?${bust}`, fetchOpts).catch(() => ({ ok: false })),
+          fetch(`data/geocode_cache.json?${bust}`, fetchOpts).catch(() => ({ ok: false })),
+        ]);
+        if (geoRes && geoRes.ok) {
+          const staticGeo = await geoRes.json();
+          state.geoCache = { ...(staticGeo || {}), ...state.geoCache };
+        }
+        if (allRes.ok) state.events = (await allRes.json()).events || [];
+        if (archRes && archRes.ok) {
+          const ad = await archRes.json();
+          state.archiveAvailableMonths = new Set((ad.months || []).map((m) => m.month));
+        }
+        if (idxRes.ok) {
+          state.index = await idxRes.json();
+          for (const div of state.index.divisions || []) {
+            const opt = document.createElement("option");
+            opt.value = div.slug;
+            opt.textContent = `${div.name} (${div.event_count})`;
+            $("divisionSelect").appendChild(opt);
+          }
+          for (const sub of state.index.substations || []) {
+            const opt = document.createElement("option");
+            opt.value = sub.slug;
+            opt.textContent = `${sub.name} (${sub.event_count})`;
+            $("substationSelect").appendChild(opt);
+          }
+        }
+        if (dirRes.ok) state.stations = (await dirRes.json()).stations || [];
+        buildAreaIndex();
+        if (stRes.ok) {
+          const st = await stRes.json();
+          state.statusData = st;
+          const upd = formatLastUpdatedIST(st.last_run_utc);
+          $("updatedText").textContent = upd.short;
+          $("updatedPill").title = upd.full;
+          renderHealthDrawer();
+        }
+      } catch {
+        $("updatedText").textContent = "Offline";
+      }
+      render();
+      // Keep the live NOW graph marker ticking every minute
+      setInterval(() => {
+        if (state.events.some((ev) => isOutageLiveNow(ev, nowISTInfo()))) render();
+      }, 60000);
+    }
+
+    // Event bindings (geolocation ONLY on explicit button click)
+    $("themeBtn").addEventListener("click", toggleTheme);
+    $("locateBtn").addEventListener("click", handleLocateClick);
+    $("diagToggleBtn").addEventListener("click", () => {
+      const open = $("healthDrawer").classList.toggle("open");
+      if (open) $("healthDrawer").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+    $("toggleSubscribeBtn").addEventListener("click", () => $("subscribeDrawer").classList.toggle("open"));
+    $("toggleFiltersBtn").addEventListener("click", () => {
+      const open = $("filterDrawer").classList.toggle("open");
+      $("toggleFiltersBtn").textContent = open ? "Filters ▴" : "Filters ▾";
+    });
+
+    $("viewSwitcher").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-view]");
+      if (!btn) return;
+      setActiveView(btn.dataset.view);
+    });
+
+    $("mapScopePills").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-map-scope]");
+      if (!btn) return;
+      state.mapScope = btn.dataset.mapScope;
+      state.mapHasFittedKey = "";
+      $("mapScopePills").querySelectorAll("[data-map-scope]").forEach((b) => b.classList.toggle("active", b === btn));
+      render();
+    });
+
+    $("mapLayerPills").addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-map-layer]");
+      if (!btn) return;
+      state.mapLayer = btn.dataset.mapLayer;
+      $("mapLayerPills").querySelectorAll("[data-map-layer]").forEach((b) => b.classList.toggle("active", b === btn));
+      applyMapLayerVisibility();
+    });
+
+    $("mapSwitchUpcomingBtn").addEventListener("click", () => {
+      state.mapScope = "upcoming";
+      state.mapHasFittedKey = "";
+      $("mapScopePills").querySelectorAll("[data-map-scope]").forEach((b) => b.classList.toggle("active", b.dataset.mapScope === "upcoming"));
+      render();
+    });
+
+    $("searchInput").addEventListener("focus", () => renderAutocomplete(true));
+    $("searchInput").addEventListener("input", () => {
+      const val = $("searchInput").value;
+      $("clearSearchBtn").classList.toggle("visible", !!val);
+      if (!val.trim()) state.selectedStation = null;
+      render();
+      renderAutocomplete(true);
+      scheduleBengaluruPlaceSearch(val);
+    });
+    $("searchInput").addEventListener("keydown", (e) => {
+      if (!$("acDropdown").classList.contains("open") || !state.acItems.length) return;
+      if (e.key === "ArrowDown") { e.preventDefault(); state.acActiveIdx = (state.acActiveIdx + 1) % state.acItems.length; highlightAcItem(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); state.acActiveIdx = (state.acActiveIdx - 1 + state.acItems.length) % state.acItems.length; highlightAcItem(); }
+      else if (e.key === "Enter" && state.acActiveIdx >= 0) { e.preventDefault(); pickAutocompleteItem(state.acActiveIdx); }
+      else if (e.key === "Escape") { closeAutocomplete(); }
+    });
+    $("clearSearchBtn").addEventListener("click", () => {
+      $("searchInput").value = "";
+      $("clearSearchBtn").classList.remove("visible");
+      $("divisionSelect").value = "";
+      $("substationSelect").value = "";
+      state.selectedStation = null;
+      setGeoMessage("");
+      setAcLoading(false);
+      closeAutocomplete();
+      render();
+      $("searchInput").focus();
+    });
+    $("acDropdown").addEventListener("mousedown", (e) => {
+      const btn = e.target.closest("[data-ac-idx]");
+      if (btn) { e.preventDefault(); pickAutocompleteItem(parseInt(btn.dataset.acIdx, 10)); }
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!$("searchWrap").contains(e.target)) closeAutocomplete();
+
+      const rowToggle = e.target.closest("[data-toggle-row]");
+      if (rowToggle) { rowToggle.closest(".outage-row").classList.toggle("expanded"); return; }
+
+      const calDay = e.target.closest("[data-cal-date]");
+      if (calDay) { state.calSelectedDate = calDay.dataset.calDate; render(); return; }
+
+      const dirBtn = e.target.closest("[data-select-dir-station]");
+      if (dirBtn) {
+        const hit = state.stations.find((x) => x.slug === dirBtn.dataset.selectDirStation);
+        if (hit) { selectDirectoryStation(hit, state.selectedAreaLabel, null, state.altStations); render(); }
+        return;
+      }
+
+      const mapFilterBtn = e.target.closest("[data-map-filter]");
+      if (mapFilterBtn) {
+        const stationName = mapFilterBtn.dataset.mapFilter || "";
+        if (state.mapPopup) state.mapPopup.remove();
+        $("searchInput").value = stationName;
+        $("clearSearchBtn").classList.add("visible");
+        const hits = findStationsForAreaQuery(stationName);
+        if (hits.length) selectDirectoryStation(hits[0], "", null, hits);
+        $("subscribeDrawer").classList.add("open");
+        render();
+        $("subscribeDrawer").scrollIntoView({ behavior: "smooth", block: "nearest" });
+        return;
+      }
+
+      const subBtn = e.target.closest("[data-pick-sub]");
+      if (subBtn) {
+        $("divisionSelect").value = "";
+        $("substationSelect").value = subBtn.dataset.pickSub;
+        const idxSub = state.index.substations.find((s) => s.slug === subBtn.dataset.pickSub);
+        if (idxSub) {
+          const hits = findStationsForAreaQuery(idxSub.name);
+          if (hits.length) selectDirectoryStation(hits[0], "", null, hits);
+        }
+        $("subscribeDrawer").classList.add("open");
+        render();
+        $("subscribeDrawer").scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    });
+
+    $("divisionSelect").addEventListener("change", () => { $("substationSelect").value = ""; render(); });
+    $("substationSelect").addEventListener("change", render);
+    $("resetBtn").addEventListener("click", () => {
+      $("divisionSelect").value = "";
+      $("substationSelect").value = "";
+      state.selectedStation = null;
+      render();
+    });
+
+    $("guideTabs").addEventListener("click", (e) => {
+      const tab = e.target.closest("[data-os]");
+      if (!tab) return;
+      state.activeGuideOS = tab.dataset.os;
+      renderGuide();
+    });
+
+    $("timePills").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-time]");
+      if (!btn) return;
+      state.timeFilter = btn.dataset.time;
+      $("timePills").querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
+      render();
+    });
+
+    $("sourcePills").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-src]");
+      if (!btn) return;
+      state.srcFilter = btn.dataset.src;
+      $("sourcePills").querySelectorAll("button").forEach((b) => b.classList.toggle("active", b === btn));
+      render();
+    });
+
+    $("gcalBtn").addEventListener("click", async () => {
+      const url = $("feedUrl").textContent;
+      const hint = $("calActionHint");
+      try { await navigator.clipboard.writeText(url); } catch {}
+      if (state.detectedOS === "android") {
+        hint.textContent = "Feed URL copied! In Google Calendar, switch browser to 'Desktop site', paste the URL, and tap Add calendar.";
+        hint.style.display = "block";
+        window.open("https://calendar.google.com/calendar/u/0/r/settings/addbyurl", "_blank", "noopener");
+      } else {
+        hint.style.display = "none";
+        const gcalUrl = `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(url)}`;
+        window.open(gcalUrl, "_blank", "noopener");
+      }
+    });
+
+    $("copyBtn").addEventListener("click", async () => {
+      const url = $("feedUrl").textContent;
+      try {
+        await navigator.clipboard.writeText(url);
+        $("copyBtnText").textContent = "Copied!";
+        setTimeout(() => ($("copyBtnText").textContent = "Copy .ics URL"), 1800);
+      } catch {
+        prompt("Copy .ics feed URL:", url);
+      }
+    });
+
+    init();
+  </script>
+</body>
+</html>

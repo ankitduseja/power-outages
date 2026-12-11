@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//BESCOM Outages Tracker//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BESCOM Power Outages - 66/11 KV MUSS Davanagere
+X-WR-TIMEZONE:Asia/Kolkata
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Asia/Kolkata
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0530
+TZOFFSETTO:+0530
+TZNAME:IST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-11-28_davanagere_1000@bescom-outages
+DTSTAMP:20261211T100334Z
+DTSTART;TZID=Asia/Kolkata:20261128T100000
+DTEND;TZID=Asia/Kolkata:20261128T170000
+SUMMARY:Power Cut: 66/11 KV MUSS Davanagere [BESCOM Portal]
+DESCRIPTION:Source: BESCOM Portal (KPTCL Planned Outages)\nSource Link: BES
+ COM Portal (KPTCL Planned Outages) (Approved Line Clear details for the mo
+ nth of November-2026 (KPTCL)) - https://bescom.karnataka.gov.in/uploads/me
+ dia_to_upload1795245663.pdf\nStation: 66/11 KV MUSS Davanagere\nDivision: 
+ Tumkur / CTAZ / Davangere\nSubstations: 66/11 KV MUSS Davanagere\, 220kV S
+ RS Davangere\, 66kV Yaragunta line\, 66kV Davanagere line\, 66/11kV MUSS Y
+ ARAGUNTA\, Obajjihalli\nFeeders: F1 SVT\, F2 MCCB\, F4 BT\, F5 Mauneshwar\
+ , F6 DCM\, F7 G&S\, F8 KTJ\, F9 PJ\, F10 CGH\, F11 LF1\, F12 Basaveshwara\
+ , F13 Trishul\, F14 Jayanagara\, F15 Ejukola\, F16 Nijalingappa\, F17 Maga
+ nagara Palike\, F18 Durgambhika\, All 11kV feeders emnating from YARAGUNTA
+  & OBHAJJIHALLI stations\, All 11kV feeders emnating from Davanagere stati
+ ons\, F1 Chittanahalli\, F2 sri sai\, F3-kakkaragolla\, F4-Avaragolla\, F5
+ -Devarahatti\, F6-shivali\, F7-Shivanagara\, F8-Vijayanagar\, F9-shaneshwa
+ ra\, F10-water works\, F11-Bathi\, F12- Narayana\, F13-industrial\, F14-Ya
+ ragunta\, F15-commercial\, F16-SJM\, F17-Amruth nagar\, F18-Neelanahalli\,
+  F19-STP\, F20-kodihalli\, F01 Arasapura\, F2-anjaneya\, F3-maganahalli\, 
+ F4-Obajjihalli\, F5-water works\, F6-Hale kadlebalu\, F9-udaipur\, F8-srin
+ agara camp\nAffected Areas: Mahanagarapalike\, Jayanagara\, Mandipete\, G&
+ H\, Mouneshwar\, KTJ\, PJ\, CGH\, Trishul\, Swimmingpool\, Durgambika\, KS
+ RTC\, Sai\, Bashaweshara\, LF1\, DCM\, BT surrounding Areas\, Arasapura\, 
+ anjaneya\, maganahalli\, Obajjihalli\, Hale kadlebalu\, srinagara and uday
+ apura surrounding areas\, water works\, Bathi\, Narayana\, industrial\, Ya
+ ragunta\, commercial\, SJM\, Amruth nagar\, Neelanahalli\, STP\, kodihalli
+ \, srinagara\, udayapura surrounding areas\nReason: Quarterly /monthly/yea
+ rly meintenance and transformer-2 tan delta test 66kv breakers sevicing an
+ d 66kv CTs oil arresting work\nAlternate Supply: No
+LOCATION:Mahanagarapalike\, Jayanagara\, Mandipete\, G&H\, Mouneshwar\, KTJ
+URL:https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf
+CATEGORIES:BESCOM,Power Outage,BESCOM Portal
+END:VEVENT
+END:VCALENDAR
