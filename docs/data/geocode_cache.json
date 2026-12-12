@@ -2,6 +2,7 @@
   "100mva power transformer-1": null,
   "100mva power transformer-2": null,
   "100mva power transformer-2 nrs dbpura": null,
+  "11011kv keregodi": null,
   "20 mva power transformer-2 at somanahalli bengaluru": null,
   "220 66 11 kv hebbal": null,
   "66 11kvs s urdigere": null,
@@ -14,6 +15,11 @@
   "baddihalli": null,
   "balenahally": null,
   "banashankari 3rd stage arehalli": null,
+  "bannerghatta": {
+    "lat": 12.94608,
+    "lon": 77.60738
+  },
+  "barguru": null,
   "beladhara": null,
   "bellavi": null,
   "benkikere": null,
@@ -23,6 +29,7 @@
     "lon": 77.67733
   },
   "bharamasagara": null,
+  "bharathiyacity": null,
   "brigade orchade": null,
   "byandana halli": null,
   "bylakonena halli": null,
@@ -31,8 +38,11 @@
     "lon": 77.54203
   },
   "c t kere": null,
+  "cb gere": null,
+  "chandralayout": null,
   "changavara": null,
   "chikkagollarahatti": null,
+  "chikkajuru": null,
   "chitradurga": null,
   "chitrahalli": null,
   "devnahalli": null,
@@ -46,9 +56,11 @@
     "lon": 77.47828
   },
   "godabanahalu": null,
+  "golflink": null,
   "gowribidanur": null,
   "gundamgere": null,
   "hagalawadi": null,
+  "halkurike": null,
   "hangal": null,
   "harohalli line-1 bay at somanahalli": null,
   "hd pura": null,
@@ -56,6 +68,7 @@
   "hennurroad": null,
   "hireguntanuru": null,
   "holalkere": null,
+  "honnali": null,
   "hulimangala": {
     "lat": 12.8227,
     "lon": 77.64954
@@ -110,10 +123,15 @@
   },
   "nrs dbpura": null,
   "pandarahally": null,
+  "pattanayakana halli": null,
   "pillagumpa": null,
   "pipeline industrial area": {
     "lat": 13.04443,
     "lon": 77.52425
+  },
+  "rajankunte": {
+    "lat": 13.17286,
+    "lon": 77.56531
   },
   "rampura": {
     "lat": 12.84113,
@@ -148,6 +166,10 @@
     "lon": 77.71748
   },
   "shoba apartment": null,
+  "sira": {
+    "lat": 12.98146,
+    "lon": 77.61041
+  },
   "sirigere": null,
   "somalapura": {
     "lat": 12.9686,
@@ -158,10 +180,12 @@
   "somanahalli-tatguni line bay at somanahalli": null,
   "srs davanagere": null,
   "srs davangere": null,
+  "sub- ngef": null,
   "t gollahalli": {
     "lat": 12.82153,
     "lon": 77.58527
   },
+  "t k halli- harohalli- 2 line at t k halli": null,
   "t k halli-akkurmole": null,
   "tavarekere": {
     "lat": 12.922,
