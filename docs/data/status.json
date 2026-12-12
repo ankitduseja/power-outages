@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "last_run_utc": "2026-12-11T16:58:40Z",
+  "last_run_utc": "2026-12-12T02:30:07Z",
   "consecutive_failures": 0,
   "files_discovered": 5,
   "new_files_detected": 0,
@@ -39,8 +39,8 @@
   },
   "parse_errors": [],
   "warnings": [],
-  "total_events": 276,
+  "total_events": 273,
   "total_archived_events": 278,
   "archived_months": 2,
-  "upcoming_events": 1
+  "upcoming_events": 0
 }

@@ -7,12 +7,17 @@
   "66 11kvs s urdigere": null,
   "aimangala": null,
   "arshinaghatta": null,
+  "attur yelahanka": {
+    "lat": 13.09332,
+    "lon": 77.56187
+  },
   "baddihalli": null,
   "balenahally": null,
   "banashankari 3rd stage arehalli": null,
   "beladhara": null,
   "bellavi": null,
   "benkikere": null,
+  "bevoor sankalagere vandaraguppe and dashavara": null,
   "bg kere": {
     "lat": 12.92071,
     "lon": 77.67733
@@ -32,6 +37,8 @@
   "chitrahalli": null,
   "devnahalli": null,
   "doddasarangi": null,
+  "dooddayennegere": null,
+  "elita promonade": null,
   "existing nrs db pura - vijayapura sc line": null,
   "forest gate industrial area": null,
   "g hosahalli": {
@@ -40,6 +47,7 @@
   },
   "godabanahalu": null,
   "gowribidanur": null,
+  "gundamgere": null,
   "hagalawadi": null,
   "hangal": null,
   "harohalli line-1 bay at somanahalli": null,
@@ -68,6 +76,7 @@
   },
   "kalpa industrial area": null,
   "kanakapura-tk halli line-2": null,
+  "kanakapura-tk halli line-3": null,
   "kiadb harohalli to somanahalli": null,
   "kodigehalli": {
     "lat": 13.00317,
@@ -88,11 +97,18 @@
     "lat": 13.05925,
     "lon": 77.46151
   },
+  "malladihalli": null,
   "masabul masabalu": null,
   "mathighatta gate": null,
   "melekote": null,
   "mussbevinahalli": null,
   "nagasamudra": null,
+  "nayakanahatti": null,
+  "nrs": {
+    "lat": 12.91511,
+    "lon": 77.56249
+  },
+  "nrs dbpura": null,
   "pandarahally": null,
   "pillagumpa": null,
   "pipeline industrial area": {
@@ -107,6 +123,14 @@
     "lat": 12.98817,
     "lon": 77.44312
   },
+  "rbi layout": {
+    "lat": 12.88738,
+    "lon": 77.58404
+  },
+  "rmv": {
+    "lat": 13.03601,
+    "lon": 77.56953
+  },
   "rs anthrasanahalli": null,
   "sampige": {
     "lat": 13.07158,
@@ -118,6 +142,7 @@
     "lon": 77.78614
   },
   "sas guttur": null,
+  "saslu": null,
   "seegehalli": {
     "lat": 13.01648,
     "lon": 77.71748
@@ -142,6 +167,7 @@
     "lat": 12.922,
     "lon": 77.60963
   },
+  "tekalavatti": null,
   "thimmasandra": {
     "lat": 12.72431,
     "lon": 77.64801
@@ -159,6 +185,7 @@
     "lon": 77.52708
   },
   "vijapura": null,
+  "vijaypura": null,
   "widia": {
     "lat": 13.05119,
     "lon": 77.50731

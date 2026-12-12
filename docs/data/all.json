@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-11T16:58:46Z",
+  "generated_at_utc": "2026-12-12T02:30:14Z",
   "country": "in",
   "city": "bengaluru",
   "region_path": "in/bengaluru",
   "window_past_days": 30,
-  "event_count": 276,
-  "upcoming_count": 1,
+  "event_count": 273,
+  "upcoming_count": 0,
   "total_archived_events": 278,
   "events": [
     {
@@ -62,105 +62,6 @@
       "feeders": [],
       "areas": [],
       "reason": "For erection of additional towers and replacement of conductor in the existing line corridor in the work of line strenthening of Existing 66kV NRS DB Pura Vijayapura SC line",
-      "alternate_supply": "",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:54:32Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-07_pillagumpa_0700",
-      "date": "2026-11-07",
-      "end_date": "2026-11-11",
-      "start_time": "07:00",
-      "end_time": "18:00",
-      "start_iso": "2026-11-07T07:00:00+05:30",
-      "end_iso": "2026-11-11T18:00:00+05:30",
-      "station": "66/11 kV Pillagumpa Station",
-      "zone": "",
-      "circle": "",
-      "division": "",
-      "substations": [
-        "66/11 kV Pillagumpa Station"
-      ],
-      "feeders": [],
-      "areas": [],
-      "reason": "Carry out the augmentation work of the existing 1×20 MVA TR-2 by replacing it with the newly allotted 31.5 MVA transformer, Line Clearance (LC) is required for Transformer-2.",
-      "alternate_supply": "",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:54:32Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-07_kodigehalli_0700",
-      "date": "2026-11-07",
-      "end_date": "2026-11-11",
-      "start_time": "07:00",
-      "end_time": "18:00",
-      "start_iso": "2026-11-07T07:00:00+05:30",
-      "end_iso": "2026-11-11T18:00:00+05:30",
-      "station": "66kv Kodigehalli Station",
-      "zone": "",
-      "circle": "",
-      "division": "",
-      "substations": [
-        "66kv Kodigehalli Station"
-      ],
-      "feeders": [],
-      "areas": [],
-      "reason": "Replacing of 20MVA Power Transformer-1 along with 25KA, 11kV Bank-1 & its feeder by 31.5MVA Power transformer and 31.5kA 11kV bank and feeders.",
-      "alternate_supply": "",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:54:32Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-11_harohalli-bay-at-somanahalli_1000",
-      "date": "2026-11-11",
-      "end_date": "2026-11-11",
-      "start_time": "10:00",
-      "end_time": "15:00",
-      "start_iso": "2026-11-11T10:00:00+05:30",
-      "end_iso": "2026-11-11T15:00:00+05:30",
-      "station": "66kV Harohalli line-1 bay at 220/66/11kV R/S Somanahalli",
-      "zone": "BRAZ",
-      "circle": "South Circle",
-      "division": "Kengeri",
-      "substations": [
-        "66kV Harohalli line-1 bay at 220/66/11kV R/S Somanahalli",
-        "220/66/11kV R/S Somanahalli"
-      ],
-      "feeders": [],
-      "areas": [
-        "Sanjeevayyanadoddi"
-      ],
-      "reason": "For carrying out periodical maintenance works as per maintenance schedule for 3rd quarter of FY 2026-27.",
       "alternate_supply": "",
       "source_type": "bescom_portal",
       "source_label": "BESCOM Portal (KPTCL Planned Outages)",

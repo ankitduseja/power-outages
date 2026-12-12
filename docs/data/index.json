@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T16:58:46Z",
+  "generated_at_utc": "2026-12-12T02:30:14Z",
   "country": "in",
   "city": "bengaluru",
   "region_path": "in/bengaluru",
@@ -310,7 +310,7 @@
     {
       "slug": "kengeri",
       "name": "Kengeri",
-      "event_count": 5,
+      "event_count": 4,
       "total_archived_count": 6,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/kengeri.ics"
@@ -2990,7 +2990,7 @@
       "slug": "pillagumpa",
       "name": "66/11 kV Pillagumpa Station",
       "in_directory": false,
-      "event_count": 2,
+      "event_count": 1,
       "total_archived_count": 2,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/pillagumpa.ics",
@@ -8418,7 +8418,7 @@
       "slug": "kodigehalli",
       "name": "Kodigehalli Substation",
       "in_directory": true,
-      "event_count": 3,
+      "event_count": 2,
       "total_archived_count": 3,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/kodigehalli.ics",
@@ -9495,7 +9495,7 @@
       "slug": "somanahalli",
       "name": "Somanahalli Substation",
       "in_directory": true,
-      "event_count": 12,
+      "event_count": 11,
       "total_archived_count": 13,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/somanahalli.ics",
@@ -9707,7 +9707,7 @@
       "in_directory": false,
       "event_count": 2,
       "total_archived_count": 2,
-      "upcoming_count": 1,
+      "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/tavarekere-subdivision.ics",
       "areas": []
     },
