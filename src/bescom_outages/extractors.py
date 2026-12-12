@@ -301,6 +301,8 @@ def extract_pdf(raw: bytes, max_chars_per_chunk: int = 14000) -> ExtractedDocume
 def extract_docx(raw: bytes, max_chars_per_chunk: int = 16000) -> ExtractedDocument:
     """Extract tables and paragraphs from .docx (python-docx or stdlib XML fallback)."""
     lines: list[str] = []
+    warnings: list[str] = []
+    used_python_docx = False
     try:
         import docx  # type: ignore
 
@@ -313,7 +315,13 @@ def extract_docx(raw: bytes, max_chars_per_chunk: int = 16000) -> ExtractedDocum
                 vals = [re.sub(r"\s+", " ", c.text).strip() for c in row.cells]
                 if any(vals):
                     lines.append(" | ".join(vals))
+        used_python_docx = True
     except ImportError:
+        pass
+    except Exception as exc:
+        warnings.append(f"python-docx fallback triggered: {exc}")
+
+    if not used_python_docx:
         with zipfile.ZipFile(io.BytesIO(raw)) as zf:
             xml_bytes = zf.read("word/document.xml")
         root = ET.fromstring(xml_bytes)
@@ -339,6 +347,7 @@ def extract_docx(raw: bytes, max_chars_per_chunk: int = 16000) -> ExtractedDocum
         raw_bytes=raw,
         mime_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
         estimated_rows=len(lines),
+        warnings=warnings,
     )
 
 
