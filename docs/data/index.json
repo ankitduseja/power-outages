@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T13:30:14Z",
+  "generated_at_utc": "2026-12-13T02:30:14Z",
   "country": "in",
   "city": "bengaluru",
   "region_path": "in/bengaluru",
@@ -54,7 +54,7 @@
     {
       "slug": "channagiri",
       "name": "Channagiri",
-      "event_count": 2,
+      "event_count": 1,
       "total_archived_count": 2,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/channagiri.ics"
@@ -254,7 +254,7 @@
     {
       "slug": "jayanagar",
       "name": "Jayanagar",
-      "event_count": 2,
+      "event_count": 1,
       "total_archived_count": 2,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/jayanagar.ics"
@@ -310,7 +310,7 @@
     {
       "slug": "kengeri",
       "name": "Kengeri",
-      "event_count": 4,
+      "event_count": 3,
       "total_archived_count": 6,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/kengeri.ics"
@@ -3443,7 +3443,7 @@
       "slug": "arehalli",
       "name": "66/11kV Arehalli",
       "in_directory": true,
-      "event_count": 2,
+      "event_count": 1,
       "total_archived_count": 2,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/arehalli.ics",
@@ -6865,7 +6865,7 @@
       "slug": "benkikere",
       "name": "Benkikere",
       "in_directory": false,
-      "event_count": 4,
+      "event_count": 3,
       "total_archived_count": 4,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/benkikere.ics",
@@ -7954,7 +7954,7 @@
       "slug": "isro-layout",
       "name": "ISRO Layout Substation",
       "in_directory": true,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/isro-layout.ics",
@@ -9020,7 +9020,7 @@
       "slug": "padmanabanagar",
       "name": "Padmanabanagar S/s",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/padmanabanagar.ics",
@@ -9495,7 +9495,7 @@
       "slug": "somanahalli",
       "name": "Somanahalli Substation",
       "in_directory": true,
-      "event_count": 11,
+      "event_count": 10,
       "total_archived_count": 13,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/somanahalli.ics",
@@ -9605,7 +9605,7 @@
       "slug": "subramanyapura",
       "name": "Subramanyapura Substation",
       "in_directory": true,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/subramanyapura.ics",

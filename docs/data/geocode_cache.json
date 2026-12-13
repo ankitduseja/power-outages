@@ -13,6 +13,7 @@
     "lon": 77.56187
   },
   "baddihalli": null,
+  "bagur": null,
   "balenahally": null,
   "banashankari 3rd stage arehalli": null,
   "bannerghatta": {
@@ -47,8 +48,20 @@
   "chitrahalli": null,
   "devnahalli": null,
   "doddasarangi": null,
+  "dommasandra": {
+    "lat": 12.87771,
+    "lon": 77.75348
+  },
   "dooddayennegere": null,
+  "electronic city": {
+    "lat": 12.84876,
+    "lon": 77.64825
+  },
   "elita promonade": null,
+  "epip": {
+    "lat": 12.97819,
+    "lon": 77.72465
+  },
   "existing nrs db pura - vijayapura sc line": null,
   "forest gate industrial area": null,
   "g hosahalli": {
@@ -61,6 +74,7 @@
   "gundamgere": null,
   "hagalawadi": null,
   "halkurike": null,
+  "halurameshwara": null,
   "hangal": null,
   "harohalli line-1 bay at somanahalli": null,
   "hd pura": null,
@@ -69,9 +83,18 @@
   "hireguntanuru": null,
   "holalkere": null,
   "honnali": null,
+  "hosahalli": {
+    "lat": 12.96604,
+    "lon": 77.5415
+  },
+  "hosdurga": null,
   "hulimangala": {
     "lat": 12.8227,
     "lon": 77.64954
+  },
+  "iggalur": {
+    "lat": 12.78114,
+    "lon": 77.70145
   },
   "javagondanahalli": null,
   "kachohalli": {
@@ -106,9 +129,14 @@
     "lat": 12.98456,
     "lon": 77.45405
   },
+  "madadakere": null,
   "madanayakanahalli": {
     "lat": 13.05925,
     "lon": 77.46151
+  },
+  "madure": {
+    "lat": 13.20247,
+    "lon": 77.45799
   },
   "malladihalli": null,
   "masabul masabalu": null,
@@ -117,6 +145,8 @@
   "mussbevinahalli": null,
   "nagasamudra": null,
   "nayakanahatti": null,
+  "neergunda": null,
+  "ng halli": null,
   "nrs": {
     "lat": 12.91511,
     "lon": 77.56249
@@ -133,6 +163,7 @@
     "lat": 13.17286,
     "lon": 77.56531
   },
+  "ramagiri": null,
   "rampura": {
     "lat": 12.84113,
     "lon": 77.32713
@@ -160,12 +191,14 @@
     "lon": 77.78614
   },
   "sas guttur": null,
+  "sasaluhalla": null,
   "saslu": null,
   "seegehalli": {
     "lat": 13.01648,
     "lon": 77.71748
   },
   "shoba apartment": null,
+  "sir m v layout": null,
   "sira": {
     "lat": 12.98146,
     "lon": 77.61041

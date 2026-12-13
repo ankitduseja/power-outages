@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-12T13:30:14Z",
+  "generated_at_utc": "2026-12-13T02:30:14Z",
   "country": "in",
   "city": "bengaluru",
   "region_path": "in/bengaluru",
   "window_past_days": 30,
-  "event_count": 273,
+  "event_count": 270,
   "upcoming_count": 0,
   "total_archived_events": 278,
   "events": [
@@ -62,157 +62,6 @@
       "feeders": [],
       "areas": [],
       "reason": "For erection of additional towers and replacement of conductor in the existing line corridor in the work of line strenthening of Existing 66kV NRS DB Pura Vijayapura SC line",
-      "alternate_supply": "",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:54:32Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-12_benkikere_1000",
-      "date": "2026-11-12",
-      "end_date": "2026-11-12",
-      "start_time": "10:00",
-      "end_time": "18:00",
-      "start_iso": "2026-11-12T10:00:00+05:30",
-      "end_iso": "2026-11-12T18:00:00+05:30",
-      "station": "Benkikere",
-      "zone": "CTAZ",
-      "circle": "Davanagere",
-      "division": "Channagiri",
-      "substations": [
-        "Benkikere"
-      ],
-      "feeders": [
-        "F1 Madapura",
-        "F2 Hebbalagere",
-        "F3 Hodigere",
-        "F4 Honnebagi",
-        "F5 Benkikere NJY",
-        "F6 Narashettihalli",
-        "F7 Benkikere",
-        "F8 V Bannihatti",
-        "F9 Hebbalagere NJY",
-        "F10 Benakanahalli",
-        "F13 Shettihalli",
-        "F14 Haralakatta"
-      ],
-      "areas": [
-        "F1 Madapura",
-        "F2 Hebbalagere",
-        "F3 Hodigere",
-        "F4 Honnebagi",
-        "F5 Benkikere NJY",
-        "F6 Narashettihalli",
-        "F7 Benkikere",
-        "F8 V Bannihatti",
-        "F9 Hebbalagere NJY",
-        "F10 Benakanahalli",
-        "F13 Shettihalli",
-        "F14 Haralakatta"
-      ],
-      "reason": "GOS replacement work",
-      "alternate_supply": "",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:54:32Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-12_isro-layout_1000",
-      "date": "2026-11-12",
-      "end_date": "2026-11-12",
-      "start_time": "10:00",
-      "end_time": "17:00",
-      "start_iso": "2026-11-12T10:00:00+05:30",
-      "end_iso": "2026-11-12T17:00:00+05:30",
-      "station": "66/11kV ISRO Layout",
-      "zone": "BMAZ",
-      "circle": "South Circle",
-      "division": "Jayanagar",
-      "substations": [
-        "66/11kV ISRO Layout",
-        "220/66kV Subramanyapura S/s",
-        "66/11kV Subramanyapura",
-        "ISRO Layout S/s",
-        "Padmanabanagar S/s",
-        "Arehalli S/s",
-        "220/66kV Subramanyapura"
-      ],
-      "feeders": [],
-      "areas": [
-        "ISRO Layout",
-        "ISRO layout Ind. Area",
-        "Kumarswamy layout",
-        "Vittal nagara",
-        "Vikram nagar",
-        "Ilyaznagar",
-        "Yelchenahalli",
-        "surrounding area",
-        "Padmanabanagar S/s",
-        "66kV Arehalli S/s",
-        "Gubbalala",
-        "Uttarahalli",
-        "Adarsha aprtments I & II",
-        "Mantri Tranquill apartments",
-        "Maruthi layout",
-        "Bharath layout",
-        "Doddakallasandra Ind.area",
-        "Agara",
-        "Yadalam nagar",
-        "Maruthi nagar"
-      ],
-      "reason": "Periodical maintenance work",
-      "alternate_supply": "",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:54:32Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-12_somanahalli-bidadi-bay-at-somanahalli_1000",
-      "date": "2026-11-12",
-      "end_date": "2026-11-12",
-      "start_time": "10:00",
-      "end_time": "15:00",
-      "start_iso": "2026-11-12T10:00:00+05:30",
-      "end_iso": "2026-11-12T15:00:00+05:30",
-      "station": "220kV Somanahalli-Bidadi line-1 bay at 220/66/11kV R/S Somanahalli",
-      "zone": "BMAZ",
-      "circle": "South Circle",
-      "division": "Kengeri",
-      "substations": [
-        "220kV Somanahalli-Bidadi line-1 bay at 220/66/11kV R/S Somanahalli",
-        "220/66/11kV R/S Somanahalli",
-        "66kV Somanahalli-T.K Halli B-2 Line"
-      ],
-      "feeders": [],
-      "areas": [],
-      "reason": "For carrying out periodical maintenance works as per maintenance schedule for 3rd quarter of FY 2026-27.",
       "alternate_supply": "",
       "source_type": "bescom_portal",
       "source_label": "BESCOM Portal (KPTCL Planned Outages)",
