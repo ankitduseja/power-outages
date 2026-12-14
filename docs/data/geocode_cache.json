@@ -8,13 +8,23 @@
   "220 66 11 kv hebbal": null,
   "66 11 manyatha tech park": null,
   "66 11kvs s urdigere": null,
+  "66 1kv bukkapattana": null,
+  "66 1kv dodda agrahara": null,
+  "66 1kv kallambella": null,
+  "66 1kv sira66": null,
   "aimangala": null,
   "amarjyothi 31 5mva tr-1 31 5mva tr-2 banks and feeders": null,
+  "anekal": {
+    "lat": 12.88722,
+    "lon": 77.67042
+  },
+  "apparel park": null,
   "arshinaghatta": null,
   "attur yelahanka": {
     "lat": 13.09332,
     "lon": 77.56187
   },
+  "b- 20mva transformer- 4": null,
   "baddihalli": null,
   "bagmane tech": {
     "lat": 12.97854,
@@ -39,6 +49,10 @@
   "bharamasagara": null,
   "bharathiyacity": null,
   "brigade orchade": null,
+  "byadarahalli": {
+    "lat": 12.97791,
+    "lon": 77.48409
+  },
   "byandana halli": null,
   "bylakonena halli": null,
   "c n halli": {
@@ -69,6 +83,7 @@
     "lat": 12.84876,
     "lon": 77.64825
   },
+  "electronic city ph-2 sec-1": null,
   "electronic city ph2 sec2": null,
   "elita promonade": null,
   "epip": {
@@ -164,6 +179,7 @@
   "masabul masabalu": null,
   "mathighatta gate": null,
   "melekote": null,
+  "mittemari": null,
   "mussbevinahalli": null,
   "musstavarekere": null,
   "nagasamudra": null,
@@ -182,6 +198,7 @@
     "lat": 13.04443,
     "lon": 77.52425
   },
+  "platinumcity": null,
   "prestige shantiniketan power transformer-ii bank-ii bank-2a": null,
   "primal tech park": null,
   "ragahavendra dhama": null,
@@ -207,6 +224,7 @@
     "lon": 77.56953
   },
   "rs anthrasanahalli": null,
+  "rs chintamani": null,
   "sampige": {
     "lat": 13.07158,
     "lon": 77.65653
@@ -269,9 +287,15 @@
     "lon": 77.52708
   },
   "vijapura": null,
+  "vijayanagar": {
+    "lat": 12.97095,
+    "lon": 77.53739
+  },
   "vijaypura": null,
   "widia": {
     "lat": 13.05119,
     "lon": 77.50731
-  }
+  },
+  "yadavani": null,
+  "yarandanahalli": null
 }
