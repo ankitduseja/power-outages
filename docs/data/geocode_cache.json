@@ -18,6 +18,7 @@
     "lat": 12.88722,
     "lon": 77.67042
   },
+  "ankasandra": null,
   "apparel park": null,
   "arshinaghatta": null,
   "attur yelahanka": {
@@ -26,6 +27,7 @@
   },
   "b- 20mva transformer- 4": null,
   "baddihalli": null,
+  "bagganadoddi": null,
   "bagmane tech": {
     "lat": 12.97854,
     "lon": 77.66193
@@ -48,6 +50,10 @@
   },
   "bharamasagara": null,
   "bharathiyacity": null,
+  "bidare": {
+    "lat": 13.03208,
+    "lon": 77.74584
+  },
   "brigade orchade": null,
   "byadarahalli": {
     "lat": 12.97791,
@@ -73,6 +79,7 @@
     "lon": 77.68697
   },
   "devnahalli": null,
+  "doddaguni": null,
   "doddasarangi": null,
   "dommasandra": {
     "lat": 12.87771,
@@ -114,11 +121,17 @@
   "heggere": null,
   "hennurroad": null,
   "hireguntanuru": null,
+  "hirehalli": null,
   "holalkere": null,
   "honnali": null,
+  "honnudike": null,
   "hosahalli": {
     "lat": 12.96604,
     "lon": 77.5415
+  },
+  "hosakere": {
+    "lat": 12.88521,
+    "lon": 77.66502
   },
   "hosdurga": null,
   "hulimangala": {
@@ -130,11 +143,16 @@
     "lon": 77.70145
   },
   "javagondanahalli": null,
+  "k g temple": {
+    "lat": 12.96419,
+    "lon": 77.57758
+  },
   "kachohalli": {
     "lat": 13.00975,
     "lon": 77.47947
   },
   "kachohalli industrial area": null,
+  "kadaba": null,
   "kadabagere": {
     "lat": 12.98577,
     "lon": 77.47895
@@ -144,6 +162,7 @@
     "lon": 77.31711
   },
   "kalpa industrial area": null,
+  "kanakapura-maniyambal line": null,
   "kanakapura-tk halli line-2": null,
   "kanakapura-tk halli line-3": null,
   "khb colony": {
@@ -186,6 +205,7 @@
   "nayakanahatti": null,
   "neergunda": null,
   "ng halli": null,
+  "nittur": null,
   "nrs": {
     "lat": 12.91511,
     "lon": 77.56249
@@ -225,6 +245,10 @@
   },
   "rs anthrasanahalli": null,
   "rs chintamani": null,
+  "samanduru": {
+    "lat": 12.7133,
+    "lon": 77.75417
+  },
   "sampige": {
     "lat": 13.07158,
     "lon": 77.65653
@@ -241,6 +265,7 @@
     "lat": 13.01648,
     "lon": 77.71748
   },
+  "shettigondanahalli": null,
   "shoba apartment": null,
   "sir m v layout": null,
   "sira": {
@@ -252,12 +277,14 @@
     "lat": 12.9686,
     "lon": 77.86124
   },
+  "somanahalli - yedamadu- hanumanthanagara line": null,
   "somanahalli-bidadi line-1 bay at somanahalli": null,
   "somanahalli-kanakapura line 1 bay at somanahalli bengaluru": null,
   "somanahalli-tatguni line bay at somanahalli": null,
   "srs davanagere": null,
   "srs davangere": null,
   "sub- ngef": null,
+  "suryanagara": null,
   "t gollahalli": {
     "lat": 12.82153,
     "lon": 77.58527
