@@ -12,8 +12,10 @@
   "66 1kv dodda agrahara": null,
   "66 1kv kallambella": null,
   "66 1kv sira66": null,
+  "adugodi gis": null,
   "aimangala": null,
   "amarjyothi 31 5mva tr-1 31 5mva tr-2 banks and feeders": null,
+  "anagodu": null,
   "anekal": {
     "lat": 12.88722,
     "lon": 77.67042
@@ -54,6 +56,7 @@
     "lat": 13.03208,
     "lon": 77.74584
   },
+  "bmtc sub-": null,
   "brigade orchade": null,
   "byadarahalli": {
     "lat": 12.97791,
@@ -74,11 +77,23 @@
   "chikkajuru": null,
   "chitradurga": null,
   "chitrahalli": null,
+  "d cross": {
+    "lat": 13.00275,
+    "lon": 77.62509
+  },
+  "devanahalli": {
+    "lat": 13.24835,
+    "lon": 77.71344
+  },
   "devarabisanahalli": {
     "lat": 12.92348,
     "lon": 77.68697
   },
   "devnahalli": null,
+  "doddabelavangala": {
+    "lat": 13.28888,
+    "lon": 77.42158
+  },
   "doddaguni": null,
   "doddasarangi": null,
   "dommasandra": {
@@ -105,6 +120,7 @@
   },
   "godabanahalu": null,
   "golflink": null,
+  "gowrasamudra": null,
   "gowribidanur": null,
   "gubbi": {
     "lat": 13.06719,
@@ -142,6 +158,10 @@
     "lat": 12.78114,
     "lon": 77.70145
   },
+  "indiranagar": {
+    "lat": 12.97329,
+    "lon": 77.64047
+  },
   "javagondanahalli": null,
   "k g temple": {
     "lat": 12.96419,
@@ -165,6 +185,11 @@
   "kanakapura-maniyambal line": null,
   "kanakapura-tk halli line-2": null,
   "kanakapura-tk halli line-3": null,
+  "kathrikehal": null,
+  "keppel purvankara": {
+    "lat": 13.01425,
+    "lon": 77.55499
+  },
   "khb colony": {
     "lat": 12.99299,
     "lon": 77.62502
@@ -175,6 +200,7 @@
     "lon": 77.72728
   },
   "kolala": null,
+  "konasagara": null,
   "kora": null,
   "kundanna": null,
   "machohalli": {
@@ -202,8 +228,14 @@
   "mussbevinahalli": null,
   "musstavarekere": null,
   "nagasamudra": null,
+  "nandihalli": null,
+  "nandini l o": {
+    "lat": 12.95767,
+    "lon": 77.60098
+  },
   "nayakanahatti": null,
   "neergunda": null,
+  "nelamangala line-1 bay": null,
   "ng halli": null,
   "nittur": null,
   "nrs": {
@@ -254,6 +286,7 @@
     "lon": 77.65653
   },
   "sankenahalli": null,
+  "sarakki sub-": null,
   "sarjapura": {
     "lat": 12.86009,
     "lon": 77.78614

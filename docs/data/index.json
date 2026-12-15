@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T13:30:15Z",
+  "generated_at_utc": "2026-12-15T02:30:16Z",
   "country": "in",
   "city": "bengaluru",
   "region_path": "in/bengaluru",
@@ -46,7 +46,7 @@
     {
       "slug": "chandapura",
       "name": "Chandapura",
-      "event_count": 4,
+      "event_count": 3,
       "total_archived_count": 4,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/chandapura.ics"
@@ -86,7 +86,7 @@
     {
       "slug": "davanagere",
       "name": "Davanagere",
-      "event_count": 13,
+      "event_count": 12,
       "total_archived_count": 13,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/davanagere.ics"
@@ -262,7 +262,7 @@
     {
       "slug": "jayanagar-and-rr-nagara",
       "name": "Jayanagar and RR nagara",
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/jayanagar-and-rr-nagara.ics"
@@ -310,7 +310,7 @@
     {
       "slug": "kengeri",
       "name": "Kengeri",
-      "event_count": 3,
+      "event_count": 2,
       "total_archived_count": 6,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/kengeri.ics"
@@ -1748,7 +1748,7 @@
       "slug": "srs-davanagere",
       "name": "220kV SRS Davanagere",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/srs-davanagere.ics",
@@ -2060,7 +2060,7 @@
       "slug": "hulimangala",
       "name": "66/11 KV Hulimangala",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/hulimangala.ics",
@@ -3443,7 +3443,7 @@
       "slug": "arehalli",
       "name": "66/11kV Arehalli",
       "in_directory": true,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 2,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/arehalli.ics",
@@ -6799,7 +6799,7 @@
       "slug": "banashankari",
       "name": "Banashankari",
       "in_directory": true,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/banashankari.ics",
@@ -9495,7 +9495,7 @@
       "slug": "somanahalli",
       "name": "Somanahalli Substation",
       "in_directory": true,
-      "event_count": 10,
+      "event_count": 9,
       "total_archived_count": 13,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/somanahalli.ics",
