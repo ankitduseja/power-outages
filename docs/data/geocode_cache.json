@@ -23,6 +23,7 @@
   "ankasandra": null,
   "apparel park": null,
   "arshinaghatta": null,
+  "attigere": null,
   "attur yelahanka": {
     "lat": 13.09332,
     "lon": 77.56187
@@ -37,10 +38,12 @@
   "bagur": null,
   "balenahally": null,
   "banashankari 3rd stage arehalli": null,
+  "banaswadi sub-": null,
   "bannerghatta": {
     "lat": 12.94608,
     "lon": 77.60738
   },
+  "banuvalli": null,
   "barguru": null,
   "beladhara": null,
   "bellavi": null,
@@ -131,6 +134,7 @@
   "hagalawadi": null,
   "halkurike": null,
   "halurameshwara": null,
+  "halvagalu": null,
   "hangal": null,
   "harohalli line-1 bay at somanahalli": null,
   "hd pura": null,
@@ -154,6 +158,7 @@
     "lat": 12.8227,
     "lon": 77.64954
   },
+  "huliyar": null,
   "iggalur": {
     "lat": 12.78114,
     "lon": 77.70145
@@ -177,6 +182,7 @@
     "lat": 12.98577,
     "lon": 77.47895
   },
+  "kadajji": null,
   "kalluru": {
     "lat": 12.94498,
     "lon": 77.31711
@@ -203,6 +209,10 @@
   "konasagara": null,
   "kora": null,
   "kundanna": null,
+  "kurubarahalli": {
+    "lat": 13.00084,
+    "lon": 77.5359
+  },
   "machohalli": {
     "lat": 13.00656,
     "lon": 77.45206
@@ -223,17 +233,20 @@
   "malladihalli": null,
   "masabul masabalu": null,
   "mathighatta gate": null,
+  "mayakonda": null,
   "melekote": null,
   "mittemari": null,
   "mussbevinahalli": null,
   "musstavarekere": null,
   "nagasamudra": null,
+  "nandigudi": null,
   "nandihalli": null,
   "nandini l o": {
     "lat": 12.95767,
     "lon": 77.60098
   },
   "nayakanahatti": null,
+  "neelagunda": null,
   "neergunda": null,
   "nelamangala line-1 bay": null,
   "ng halli": null,
@@ -253,6 +266,11 @@
   "platinumcity": null,
   "prestige shantiniketan power transformer-ii bank-ii bank-2a": null,
   "primal tech park": null,
+  "punabhghatta": null,
+  "puttenahalli yelahanka": {
+    "lat": 13.10994,
+    "lon": 77.57919
+  },
   "ragahavendra dhama": null,
   "rajankunte": {
     "lat": 13.17286,
@@ -314,6 +332,10 @@
   "somanahalli-bidadi line-1 bay at somanahalli": null,
   "somanahalli-kanakapura line 1 bay at somanahalli bengaluru": null,
   "somanahalli-tatguni line bay at somanahalli": null,
+  "south city": {
+    "lat": 12.89093,
+    "lon": 77.67048
+  },
   "srs davanagere": null,
   "srs davangere": null,
   "sub- ngef": null,
@@ -330,6 +352,11 @@
     "lon": 77.60963
   },
   "tekalavatti": null,
+  "thallak": null,
+  "thimmanahalli": {
+    "lat": 12.96263,
+    "lon": 77.77708
+  },
   "thimmasandra": {
     "lat": 12.72431,
     "lon": 77.64801
