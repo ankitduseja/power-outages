@@ -28,6 +28,7 @@
     "lat": 13.09332,
     "lon": 77.56187
   },
+  "b- 20mva transformer -3": null,
   "b- 20mva transformer- 4": null,
   "baddihalli": null,
   "bagganadoddi": null,
@@ -53,6 +54,10 @@
   "bg kere": {
     "lat": 12.92071,
     "lon": 77.67733
+  },
+  "bhaktharahalli": {
+    "lat": 13.01849,
+    "lon": 77.78447
   },
   "bharamasagara": null,
   "bharathiyacity": null,
@@ -86,6 +91,10 @@
     "lon": 77.62509
   },
   "dasudi": null,
+  "davanagere": {
+    "lat": 12.96913,
+    "lon": 77.73551
+  },
   "devanahalli": {
     "lat": 13.24835,
     "lon": 77.71344
@@ -140,12 +149,16 @@
   "halvagalu": null,
   "handanakere": null,
   "hangal": null,
+  "haridasanahalli": null,
+  "harluru muddenhalli bay": null,
   "harohalli line-1 bay at somanahalli": null,
   "hd pura": null,
   "heggere": null,
   "hennurroad": null,
   "hireguntanuru": null,
   "hirehalli": null,
+  "hiremalanahole": null,
+  "hiriyur": null,
   "holalkere": null,
   "honnali": null,
   "honnudike": null,
@@ -171,6 +184,11 @@
     "lat": 12.97329,
     "lon": 77.64047
   },
+  "iskcon": {
+    "lat": 12.88812,
+    "lon": 77.54815
+  },
+  "itagi": null,
   "jakkasandra": {
     "lat": 12.92068,
     "lon": 77.63571
@@ -242,6 +260,10 @@
   "malladihalli": null,
   "masabul masabalu": null,
   "mathighatta gate": null,
+  "mathikere": {
+    "lat": 13.03336,
+    "lon": 77.55818
+  },
   "mayakonda": null,
   "melekote": null,
   "mittemari": null,
@@ -278,6 +300,7 @@
   },
   "platinumcity": null,
   "prestige shantiniketan power transformer-ii bank-ii bank-2a": null,
+  "prestige tech park bay": null,
   "primal tech park": null,
   "punabhghatta": null,
   "puttenahalli yelahanka": {
@@ -308,6 +331,10 @@
   },
   "rs anthrasanahalli": null,
   "rs chintamani": null,
+  "sahakarnagar": {
+    "lat": 13.06295,
+    "lon": 77.58196
+  },
   "samanduru": {
     "lat": 12.7133,
     "lon": 77.75417
@@ -350,6 +377,7 @@
     "lat": 12.89093,
     "lon": 77.67048
   },
+  "south city 31 5mva power transformer-2": null,
   "srs davanagere": null,
   "srs davangere": null,
   "st johns wood sub-": null,
@@ -378,6 +406,10 @@
   "thimmasandra": {
     "lat": 12.72431,
     "lon": 77.64801
+  },
+  "thippuru": {
+    "lat": 12.81965,
+    "lon": 77.44163
   },
   "tiptur": null,
   "tubagere": null,
