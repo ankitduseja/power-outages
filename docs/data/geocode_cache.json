@@ -46,6 +46,7 @@
   "banuvalli": null,
   "barguru": null,
   "beladhara": null,
+  "belaguli": null,
   "bellavi": null,
   "benkikere": null,
   "bevoor sankalagere vandaraguppe and dashavara": null,
@@ -84,10 +85,12 @@
     "lat": 13.00275,
     "lon": 77.62509
   },
+  "dasudi": null,
   "devanahalli": {
     "lat": 13.24835,
     "lon": 77.71344
   },
+  "devarabelakere": null,
   "devarabisanahalli": {
     "lat": 12.92348,
     "lon": 77.68697
@@ -135,6 +138,7 @@
   "halkurike": null,
   "halurameshwara": null,
   "halvagalu": null,
+  "handanakere": null,
   "hangal": null,
   "harohalli line-1 bay at somanahalli": null,
   "hd pura": null,
@@ -166,6 +170,10 @@
   "indiranagar": {
     "lat": 12.97329,
     "lon": 77.64047
+  },
+  "jakkasandra": {
+    "lat": 12.92068,
+    "lon": 77.63571
   },
   "javagondanahalli": null,
   "k g temple": {
@@ -230,6 +238,7 @@
     "lat": 13.20247,
     "lon": 77.45799
   },
+  "malebennur": null,
   "malladihalli": null,
   "masabul masabalu": null,
   "mathighatta gate": null,
@@ -256,6 +265,10 @@
     "lon": 77.56249
   },
   "nrs dbpura": null,
+  "padmanabhanagara": {
+    "lat": 12.91581,
+    "lon": 77.55422
+  },
   "pandarahally": null,
   "pattanayakana halli": null,
   "pillagumpa": null,
@@ -331,6 +344,7 @@
   "somanahalli - yedamadu- hanumanthanagara line": null,
   "somanahalli-bidadi line-1 bay at somanahalli": null,
   "somanahalli-kanakapura line 1 bay at somanahalli bengaluru": null,
+  "somanahalli-mylasandra line 1 bay at somanahalli": null,
   "somanahalli-tatguni line bay at somanahalli": null,
   "south city": {
     "lat": 12.89093,
@@ -338,6 +352,7 @@
   },
   "srs davanagere": null,
   "srs davangere": null,
+  "st johns wood sub-": null,
   "sub- ngef": null,
   "suryanagara": null,
   "t gollahalli": {
@@ -347,12 +362,15 @@
   "t k halli- harohalli- 2 line at t k halli": null,
   "t k halli-akkurmole": null,
   "talagunda": null,
+  "talakere": null,
   "tavarekere": {
     "lat": 12.922,
     "lon": 77.60963
   },
   "tekalavatti": null,
+  "telegi": null,
   "thallak": null,
+  "thandaga": null,
   "thimmanahalli": {
     "lat": 12.96263,
     "lon": 77.77708
@@ -361,6 +379,7 @@
     "lat": 12.72431,
     "lon": 77.64801
   },
+  "tiptur": null,
   "tubagere": null,
   "tumkur": {
     "lat": 13.01553,
@@ -368,6 +387,7 @@
   },
   "turuvanur": null,
   "turuvekere": null,
+  "uccangidurga": null,
   "ungra": null,
   "vaddarahalli": {
     "lat": 12.75222,
@@ -379,6 +399,7 @@
     "lon": 77.53739
   },
   "vijaypura": null,
+  "vr doddi line": null,
   "widia": {
     "lat": 13.05119,
     "lon": 77.50731
