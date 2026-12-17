@@ -1,49 +1,13 @@
 {
-  "generated_at_utc": "2026-12-16T13:30:14Z",
+  "generated_at_utc": "2026-12-17T02:30:15Z",
   "country": "in",
   "city": "bengaluru",
   "region_path": "in/bengaluru",
   "window_past_days": 30,
-  "event_count": 234,
+  "event_count": 229,
   "upcoming_count": 0,
   "total_archived_events": 278,
   "events": [
-    {
-      "id": "2026-11-02_kiadb-harohalli-to-somanahalli_0600",
-      "date": "2026-11-02",
-      "end_date": "2026-11-16",
-      "start_time": "06:00",
-      "end_time": "18:00",
-      "start_iso": "2026-11-02T06:00:00+05:30",
-      "end_iso": "2026-11-16T18:00:00+05:30",
-      "station": "220kV KIADB Harohalli to Somanahalli",
-      "zone": "BRAZ",
-      "circle": "BRAZ",
-      "division": "",
-      "substations": [
-        "220kV KIADB Harohalli to Somanahalli",
-        "BWSSB 220kV Harohalli",
-        "220kv Somanahalli",
-        "220kV Kanakapura to KIADB Harohalli Station",
-        "KIADB Harohalli Station"
-      ],
-      "feeders": [],
-      "areas": [],
-      "reason": "At Tower No-184,187,199,210 located between BWSSB Harohalli and Somanahalli LC will be continued for 3 days as their will be de-stringing, Tower dismantling, Tower erection at same location and stringing work of 4 to 5 spans.",
-      "alternate_supply": "",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:54:32Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
     {
       "id": "2026-11-03_existing-nrs-db-pura-vijayapura-sc_1000",
       "date": "2026-11-03",
@@ -72,149 +36,6 @@
           "source_label": "BESCOM Portal (KPTCL Planned Outages)",
           "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
           "discovered_at_utc": "2026-12-10T18:54:32Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-16_srs-davangere_0900",
-      "date": "2026-11-16",
-      "end_date": "2026-11-16",
-      "start_time": "09:00",
-      "end_time": "13:00",
-      "start_iso": "2026-11-16T09:00:00+05:30",
-      "end_iso": "2026-11-16T13:00:00+05:30",
-      "station": "220kV SRS Davangere",
-      "zone": "CTAZ",
-      "circle": "Davangere",
-      "division": "Davangere",
-      "substations": [
-        "220kV SRS Davangere"
-      ],
-      "feeders": [
-        "220kV Guttur line-2"
-      ],
-      "areas": [],
-      "reason": "3rd Quarterly /monthly maintenance",
-      "alternate_supply": "YES",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:55:14Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-16_shoba-apartment_1000",
-      "date": "2026-11-16",
-      "end_date": "2026-11-16",
-      "start_time": "10:00",
-      "end_time": "17:00",
-      "start_iso": "2026-11-16T10:00:00+05:30",
-      "end_iso": "2026-11-16T17:00:00+05:30",
-      "station": "66/11kV Shoba Apartment S/s",
-      "zone": "BMAZ South",
-      "circle": "BMAZ South",
-      "division": "HSR Layout & Koramangala",
-      "substations": [
-        "66/11kV Shoba Apartment S/s"
-      ],
-      "feeders": [],
-      "areas": [
-        "Sarjapura",
-        "Cessana garden",
-        "Outer ring road",
-        "Central mall",
-        "Exora Business park",
-        "Shobha Apartments",
-        "Salarpuria Softzone",
-        "Thakshasheela Health care"
-      ],
-      "reason": "3rd Quarterely Maintenance work of 66/11kV Transformers, 66kV Breakers,66kV CT's & PT's",
-      "alternate_supply": "Load change over by BESCOM maintenance",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:55:14Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-16_20-mva-power-transformer-2-at-somanahalli-bengal_1000",
-      "date": "2026-11-16",
-      "end_date": "2026-11-16",
-      "start_time": "10:00",
-      "end_time": "15:00",
-      "start_iso": "2026-11-16T10:00:00+05:30",
-      "end_iso": "2026-11-16T15:00:00+05:30",
-      "station": "66/11kV, 20 MVA Power Transformer-2 at 220/66/11kV R/S, KPTCL, Somanahalli, Bengaluru",
-      "zone": "BMAZ South",
-      "circle": "South Circle",
-      "division": "O&M Division, BESCOM, Kengeri",
-      "substations": [
-        "66/11kV, 20 MVA Power Transformer-2 at 220/66/11kV R/S, KPTCL, Somanahalli, Bengaluru"
-      ],
-      "feeders": [],
-      "areas": [],
-      "reason": "For carrying out periodical maintenance works as per maintenance schedule for 3rd quarter of FY 2026-27",
-      "alternate_supply": "Will be changed over to 20MVA Transformer-1 through bus coupler",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:55:14Z",
-          "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-16_widia_1000",
-      "date": "2026-11-16",
-      "end_date": "2026-11-16",
-      "start_time": "10:00",
-      "end_time": "17:00",
-      "start_iso": "2026-11-16T10:00:00+05:30",
-      "end_iso": "2026-11-16T17:00:00+05:30",
-      "station": "66/11kV WIDIA MUSS",
-      "zone": "BMAZ North",
-      "circle": "North",
-      "division": "Peenya Sub Division",
-      "substations": [
-        "66/11kV WIDIA MUSS"
-      ],
-      "feeders": [
-        "F11 Jindal",
-        "F06 Manuunath Nagar",
-        "F01 Dasarahalli"
-      ],
-      "areas": [],
-      "reason": "Half yealy/Third quarter maintenance work for errection of out door type ACDB",
-      "alternate_supply": "Arranged around 11MW by BESCOM O&M staff",
-      "source_type": "bescom_portal",
-      "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-      "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-      "sources": [
-        {
-          "source_type": "bescom_portal",
-          "source_label": "BESCOM Portal (KPTCL Planned Outages)",
-          "source_url": "https://bescom.karnataka.gov.in/uploads/media_to_upload1795245663.pdf",
-          "discovered_at_utc": "2026-12-10T18:55:14Z",
           "source_document": "Approved Line Clear details for the month of November-2026 (KPTCL)"
         }
       ]

@@ -116,6 +116,7 @@
     "lon": 77.75348
   },
   "dooddayennegere": null,
+  "dyavaranhally": null,
   "electronic city": {
     "lat": 12.84876,
     "lon": 77.64825
@@ -170,6 +171,10 @@
     "lat": 12.88521,
     "lon": 77.66502
   },
+  "hosakote": {
+    "lat": 13.07216,
+    "lon": 77.78675
+  },
   "hosdurga": null,
   "hulimangala": {
     "lat": 12.8227,
@@ -214,6 +219,11 @@
     "lon": 77.31711
   },
   "kalpa industrial area": null,
+  "kanakapura": {
+    "lat": 12.91894,
+    "lon": 77.57393
+  },
+  "kanakapura-kunuru line": null,
   "kanakapura-maniyambal line": null,
   "kanakapura-tk halli line-2": null,
   "kanakapura-tk halli line-3": null,
@@ -269,6 +279,7 @@
   "mittemari": null,
   "mussbevinahalli": null,
   "musstavarekere": null,
+  "mylanahally": null,
   "nagasamudra": null,
   "nandigudi": null,
   "nandihalli": null,
@@ -287,6 +298,7 @@
     "lon": 77.56249
   },
   "nrs dbpura": null,
+  "nrs gis": null,
   "padmanabhanagara": {
     "lat": 12.91581,
     "lon": 77.55422
@@ -299,6 +311,10 @@
     "lon": 77.52425
   },
   "platinumcity": null,
+  "prestige city": {
+    "lat": 12.8783,
+    "lon": 77.78089
+  },
   "prestige shantiniketan power transformer-ii bank-ii bank-2a": null,
   "prestige tech park bay": null,
   "primal tech park": null,
@@ -431,6 +447,10 @@
     "lon": 77.53739
   },
   "vijaypura": null,
+  "vishweshwarapura": {
+    "lat": 12.95315,
+    "lon": 77.5771
+  },
   "vr doddi line": null,
   "widia": {
     "lat": 13.05119,

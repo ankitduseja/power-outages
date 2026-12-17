@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T13:30:14Z",
+  "generated_at_utc": "2026-12-17T02:30:15Z",
   "country": "in",
   "city": "bengaluru",
   "region_path": "in/bengaluru",
@@ -94,7 +94,7 @@
     {
       "slug": "davangere",
       "name": "Davangere",
-      "event_count": 23,
+      "event_count": 22,
       "total_archived_count": 23,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/davangere.ics"
@@ -190,7 +190,7 @@
     {
       "slug": "hsr-layout-koramangala",
       "name": "HSR Layout & Koramangala",
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/hsr-layout-koramangala.ics"
@@ -422,7 +422,7 @@
     {
       "slug": "o-m-division-bescom-kengeri",
       "name": "O&M Division, BESCOM, Kengeri",
-      "event_count": 3,
+      "event_count": 2,
       "total_archived_count": 3,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/o-m-division-bescom-kengeri.ics"
@@ -446,7 +446,7 @@
     {
       "slug": "peenya-sub-division",
       "name": "Peenya Sub Division",
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/peenya-sub-division.ics"
@@ -1206,7 +1206,7 @@
       "slug": "kiadb",
       "name": "220/66/11kV KIADB R/S",
       "in_directory": true,
-      "event_count": 3,
+      "event_count": 2,
       "total_archived_count": 3,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/kiadb.ics",
@@ -1778,7 +1778,7 @@
       "slug": "srs-davangere",
       "name": "220kV SRS Davangere",
       "in_directory": false,
-      "event_count": 7,
+      "event_count": 6,
       "total_archived_count": 7,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/srs-davangere.ics",
@@ -6107,7 +6107,7 @@
       "slug": "shoba-apartment",
       "name": "66/11kV Shoba Apartment S/s",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/shoba-apartment.ics",
@@ -6272,7 +6272,7 @@
       "slug": "widia",
       "name": "66/11kV WIDIA Sub Station",
       "in_directory": true,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/widia.ics",
@@ -7153,7 +7153,7 @@
       "slug": "bwssb-harohalli",
       "name": "BWSSB 220kV Harohalli",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/bwssb-harohalli.ics",
@@ -9495,7 +9495,7 @@
       "slug": "somanahalli",
       "name": "Somanahalli Substation",
       "in_directory": true,
-      "event_count": 9,
+      "event_count": 7,
       "total_archived_count": 13,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/somanahalli.ics",
