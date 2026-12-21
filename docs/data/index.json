@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T13:30:17Z",
+  "generated_at_utc": "2026-12-21T02:30:15Z",
   "country": "in",
   "city": "bengaluru",
   "region_path": "in/bengaluru",
@@ -14,7 +14,7 @@
     {
       "slug": "benkikere",
       "name": "Benkikere",
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/benkikere.ics"
@@ -22,7 +22,7 @@
     {
       "slug": "bial-division",
       "name": "BIAL Division",
-      "event_count": 2,
+      "event_count": 1,
       "total_archived_count": 2,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/bial-division.ics"
@@ -70,7 +70,7 @@
     {
       "slug": "chilur",
       "name": "Chilur",
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/chilur.ics"
@@ -78,7 +78,7 @@
     {
       "slug": "chitradurga",
       "name": "Chitradurga",
-      "event_count": 2,
+      "event_count": 1,
       "total_archived_count": 17,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/chitradurga.ics"
@@ -134,7 +134,7 @@
     {
       "slug": "hebbal",
       "name": "Hebbal",
-      "event_count": 2,
+      "event_count": 1,
       "total_archived_count": 4,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/hebbal.ics"
@@ -222,7 +222,7 @@
     {
       "slug": "indirangara",
       "name": "Indirangara",
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/indirangara.ics"
@@ -294,7 +294,7 @@
     {
       "slug": "k-b-cross",
       "name": "K.B Cross",
-      "event_count": 3,
+      "event_count": 2,
       "total_archived_count": 5,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/k-b-cross.ics"
@@ -366,7 +366,7 @@
     {
       "slug": "madhugiri",
       "name": "Madhugiri",
-      "event_count": 9,
+      "event_count": 7,
       "total_archived_count": 15,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/madhugiri.ics"
@@ -406,7 +406,7 @@
     {
       "slug": "nrs",
       "name": "NRS",
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/nrs.ics"
@@ -430,7 +430,7 @@
     {
       "slug": "peenya",
       "name": "Peenya",
-      "event_count": 3,
+      "event_count": 2,
       "total_archived_count": 3,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/peenya.ics"
@@ -462,7 +462,7 @@
     {
       "slug": "ramanagara",
       "name": "Ramanagara",
-      "event_count": 12,
+      "event_count": 11,
       "total_archived_count": 18,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/ramanagara.ics"
@@ -494,7 +494,7 @@
     {
       "slug": "srs-peenya",
       "name": "SRS peenya",
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/division/srs-peenya.ics"
@@ -933,7 +933,7 @@
       "slug": "11011kv-keregodi",
       "name": "11011kV Keregodi",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/11011kv-keregodi.ics",
@@ -1411,7 +1411,7 @@
       "slug": "sira",
       "name": "220/66/11KV R/S Sira",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/sira.ics",
@@ -1946,7 +1946,7 @@
       "slug": "chandralayout",
       "name": "66/11 kV Chandralayout MUSS",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/chandralayout.ics",
@@ -2080,7 +2080,7 @@
       "slug": "iggalur",
       "name": "66/11 kV Iggalur substation",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/iggalur.ics",
@@ -2291,7 +2291,7 @@
       "slug": "chikkajuru",
       "name": "66/11 kV MUSS Chikkajuru",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/chikkajuru.ics",
@@ -3753,7 +3753,7 @@
       "slug": "bharathiyacity",
       "name": "66/11kV Bharathiyacity",
       "in_directory": true,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/bharathiyacity.ics",
@@ -4077,7 +4077,7 @@
       "slug": "golflink",
       "name": "66/11KV Golflink Muss",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/golflink.ics",
@@ -4282,7 +4282,7 @@
       "slug": "iisc",
       "name": "66/11kV IISC",
       "in_directory": true,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/iisc.ics",
@@ -4672,7 +4672,7 @@
       "slug": "cb-gere",
       "name": "66/11KV MUSS CB Gere",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/cb-gere.ics",
@@ -5363,7 +5363,7 @@
       "slug": "rajankunte",
       "name": "66/11kV Rajankunte",
       "in_directory": true,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/rajankunte.ics",
@@ -6865,7 +6865,7 @@
       "slug": "benkikere",
       "name": "Benkikere",
       "in_directory": false,
-      "event_count": 2,
+      "event_count": 1,
       "total_archived_count": 4,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/benkikere.ics",
@@ -7255,7 +7255,7 @@
       "slug": "chikkagonigere",
       "name": "Chikkagonigere",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/chikkagonigere.ics",
@@ -7852,7 +7852,7 @@
       "slug": "honnali",
       "name": "Honnali 66kV",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/honnali.ics",
@@ -8272,7 +8272,7 @@
       "slug": "kattige",
       "name": "Kattige",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/kattige.ics",
@@ -8492,7 +8492,7 @@
       "slug": "kundur",
       "name": "Kundur",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/kundur.ics",
@@ -8734,7 +8734,7 @@
       "slug": "mei-layout",
       "name": "MEI Layout",
       "in_directory": true,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/mei-layout.ics",
@@ -8789,7 +8789,7 @@
       "slug": "ngef",
       "name": "MUSS NGEF",
       "in_directory": true,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/ngef.ics",
@@ -8958,7 +8958,7 @@
       "slug": "nymathi",
       "name": "Nymathi",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/nymathi.ics",
@@ -9548,7 +9548,7 @@
       "slug": "sowlanga",
       "name": "Sowlanga",
       "in_directory": false,
-      "event_count": 1,
+      "event_count": 0,
       "total_archived_count": 1,
       "upcoming_count": 0,
       "ics_path": "feeds/in/bengaluru/station/sowlanga.ics",
