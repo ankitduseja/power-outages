@@ -17,68 +17,8 @@ TZNAME:IST
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-10_seegehalli-unit_0700@bescom-outages
-DTSTAMP:20261224T133017Z
-DTSTART;TZID=Asia/Kolkata:20261210T070000
-DTEND;TZID=Asia/Kolkata:20261210T180000
-SUMMARY:Power Cut: Seegehalli unit [News / Press]
-DESCRIPTION:Source: News (oneindia.com)\nSource Link: News (oneindia.com) (
- Bangalore Power Cut Today - Bescom Power Cut In Bengaluru) - https://www.o
- neindia.com/power-cut-bengaluru-292.html\nStation: Seegehalli unit\nSubsta
- tions: Seegehalli unit\nReason: routine work
-LOCATION:Seegehalli unit
-URL:https://www.oneindia.com/power-cut-bengaluru-292.html
-CATEGORIES:BESCOM,Power Outage,News / Press
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10_tavarekere-subdivision_0700@bescom-outages
-DTSTAMP:20261224T133017Z
-DTSTART;TZID=Asia/Kolkata:20261210T070000
-DTEND;TZID=Asia/Kolkata:20261210T180000
-SUMMARY:Power Cut: Tavarekere BESCOM subdivision [News / Press]
-DESCRIPTION:Source: News (oneindia.com)\nSource Link: News (oneindia.com) (
- Bangalore Power Cut Today - Bescom Power Cut In Bengaluru) - https://www.o
- neindia.com/power-cut-bengaluru-292.html\nStation: Tavarekere BESCOM subdi
- vision\nSubstations: Tavarekere BESCOM subdivision\, Tavarekere subdivisio
- n\nReason: routine work
-LOCATION:Tavarekere BESCOM subdivision
-URL:https://www.oneindia.com/power-cut-bengaluru-292.html
-CATEGORIES:BESCOM,Power Outage,News / Press
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10_kodigehalli_0700@bescom-outages
-DTSTAMP:20261224T133017Z
-DTSTART;TZID=Asia/Kolkata:20261210T070000
-DTEND;TZID=Asia/Kolkata:20261210T180000
-SUMMARY:Power Cut: 66/11 kV Kodigehalli [News / Press]
-DESCRIPTION:Source: News (thedailyjagran.com)\nSource 1: News (thedailyjagr
- an.com) (Bengaluru Power Cut On Dec 9-10: BESCOM Announces 11-Hour Electri
- city Shutdown In Several Areas\; Check Timing) - https://www.thedailyjagra
- n.com/india/news/bengaluru-power-cut-on-dec-9-and-dec-10-bescom-announces-
- 11hour-electricity-shutdown-in-several-areas-check-timing-10339142\nSource
-  2: News (newsx.com) (Bengaluru Power Cut On December 9-10: 11-Hour Electr
- icity Shutdown To Hit Multiple Areas\, Check Full List) - https://www.news
- x.com/india/bengaluru-power-cut-on-december-9-10-11-hour-electricity-shutd
- own-to-hit-multiple-areas-check-full-list-297817/\nStation: 66/11 kV Kodig
- ehalli\nDivision: BESCOM Seegehalli unit / Tavarekere subdivision area net
- works and industrial feeders supplied by Kodigehalli MUSS/distribution cen
- tre on Dec 10\, 2026 from 07:00 to 18:00 IST for feeder maintenance work c
- overing Chikkagollarahatti\, Machohalli\, Kachohalli\, Bylakonena Halli\, 
- Byandana Halli\, Vaddarahalli\, Masabul/Masabalu\, Rashi Residency\, Seege
- halli\, Kadabagere\, Kachohalli Industrial Area\, Machohalli Industrial Ar
- ea\, Kalpa Industrial Area\, Forest Gate Industrial Area\, Pipeline Indust
- rial Area\, K.G. Lakkenahalli. / Tavarekere BESCOM subdivision\nSubstation
- s: 66/11 kV Kodigehalli\, 66/11 kV Kodigehalli power distribution centre\,
-  Kodigehalli 66/11kV power distribution centre
-LOCATION:Tavarekere BESCOM subdivision
-URL:https://www.thedailyjagran.com/india/news/bengaluru-power-cut-on-dec-9-
- and-dec-10-bescom-announces-11hour-electricity-shutdown-in-several-areas-c
- heck-timing-10339142
-CATEGORIES:BESCOM,Power Outage,News / Press
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-11_tavarekere-subdivision_0700@bescom-outages
-DTSTAMP:20261224T133017Z
+DTSTAMP:20261225T023018Z
 DTSTART;TZID=Asia/Kolkata:20261211T070000
 DTEND;TZID=Asia/Kolkata:20261211T180000
 SUMMARY:Power Cut: Tavarekere subdivision [News / Press]
