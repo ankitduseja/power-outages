@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "last_run_utc": "2026-12-27T02:30:07Z",
+  "last_run_utc": "2026-12-27T13:30:06Z",
   "consecutive_failures": 0,
   "files_discovered": 5,
   "new_files_detected": 0,
   "new_files_parsed": 0,
   "last_new_file_utc": "2026-12-10T18:54:11Z",
-  "gemini_calls_this_run": 0,
+  "gemini_calls_this_run": 1,
   "fallback_urls_checked": [],
   "sources": {
     "page_319": {
@@ -29,11 +29,13 @@
     },
     "web_search": {
       "ok": true,
-      "rss_items_found": 0,
-      "new_articles_parsed": 0,
+      "rss_items_found": 2,
+      "new_articles_parsed": 1,
       "events_found": 0,
       "error": null,
-      "validation_warnings": [],
+      "validation_warnings": [
+        "Row 0 (2026-12-29): invalid time window ''-''"
+      ],
       "skipped": false
     }
   },
