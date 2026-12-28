@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T13:30:12Z",
+  "generated_at_utc": "2026-12-28T02:30:13Z",
   "country": "in",
   "city": "bengaluru",
   "region_path": "in/bengaluru",
@@ -7524,9 +7524,9 @@
       "slug": "epip-whitefield",
       "name": "EPIP Whitefield Substation",
       "in_directory": true,
-      "event_count": 0,
-      "total_archived_count": 3,
-      "upcoming_count": 0,
+      "event_count": 1,
+      "total_archived_count": 4,
+      "upcoming_count": 1,
       "ics_path": "feeds/in/bengaluru/station/epip-whitefield.ics",
       "areas": [
         "Epip Whitefield",

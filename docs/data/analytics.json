@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-27T13:30:16Z",
+  "generated_at_utc": "2026-12-28T02:30:16Z",
   "totals": {
-    "total_events": 278,
-    "total_hours": 2444.5,
-    "avg_duration_hours": 8.79,
+    "total_events": 279,
+    "total_hours": 2448.5,
+    "avg_duration_hours": 8.78,
     "months_tracked": 2,
     "earliest_date": "2026-11-02",
-    "latest_date": "2026-12-11"
+    "latest_date": "2026-12-29"
   },
   "monthly_totals": [
     {
@@ -19,11 +19,11 @@
     },
     {
       "month": "2026-12",
-      "event_count": 5,
-      "total_hours": 55.0,
+      "event_count": 6,
+      "total_hours": 59.0,
       "portal_count": 0,
-      "news_count": 5,
-      "avg_hours": 11.0
+      "news_count": 6,
+      "avg_hours": 9.83
     }
   ],
   "by_day_of_week": [
@@ -33,7 +33,7 @@
     },
     {
       "day": "Tue",
-      "event_count": 28
+      "event_count": 29
     },
     {
       "day": "Wed",
@@ -103,19 +103,19 @@
     },
     {
       "hour": 11,
-      "active_count": 275
+      "active_count": 276
     },
     {
       "hour": 12,
-      "active_count": 275
+      "active_count": 276
     },
     {
       "hour": 13,
-      "active_count": 270
+      "active_count": 271
     },
     {
       "hour": 14,
-      "active_count": 267
+      "active_count": 268
     },
     {
       "hour": 15,

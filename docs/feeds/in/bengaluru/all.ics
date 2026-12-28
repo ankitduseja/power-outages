@@ -16,4 +16,24 @@ TZOFFSETTO:+0530
 TZNAME:IST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-29_whitefield_1100@bescom-outages
+DTSTAMP:20261228T023019Z
+DTSTART;TZID=Asia/Kolkata:20261229T110000
+DTEND;TZID=Asia/Kolkata:20261229T150000
+SUMMARY:Power Cut: Whitefield [News / Press]
+DESCRIPTION:Source: News (The Bengaluru Live)\nSource Link: News (The Benga
+ luru Live) (Bengaluru Power Cut on December 29: Whitefield\, Varthur\, Gun
+ jur Areas Affected from 11 AM to 3 PM - The Bengaluru Live) - https://news
+ .google.com/rss/articles/CBMinwFBVV95cUxPYW9BWlpJNFNpZDZXeUUtcF9kTDFVRjE1b
+ 0NlYkFlazhUZnkzSjl0TFZBdFBoYy1zQWVxcHpRNTJjY0hCMWpmN1ZrRTQ4c3FqaVYyTDNyanZ
+ oVTYxb2U5YzFtNFh4NXBqczlmXzdkQ2ZPbTVVdmJhdlNwanJrY19fQThneWhqNnQtOXNaUThHa
+ nlUSy1ES241akdNbUQ4NTA?oc=5\nStation: Whitefield\nSubstations: Whitefield
+LOCATION:Whitefield
+URL:https://news.google.com/rss/articles/CBMinwFBVV95cUxPYW9BWlpJNFNpZDZXeU
+ UtcF9kTDFVRjE1b0NlYkFlazhUZnkzSjl0TFZBdFBoYy1zQWVxcHpRNTJjY0hCMWpmN1ZrRTQ4
+ c3FqaVYyTDNyanZoVTYxb2U5YzFtNFh4NXBqczlmXzdkQ2ZPbTVVdmJhdlNwanJrY19fQThneW
+ hqNnQtOXNaUThHanlUSy1ES241akdNbUQ4NTA?oc=5
+CATEGORIES:BESCOM,Power Outage,News / Press
+END:VEVENT
 END:VCALENDAR
