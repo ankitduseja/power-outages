@@ -1,12 +1,12 @@
 {
   "status": "ok",
-  "last_run_utc": "2026-12-28T02:30:07Z",
+  "last_run_utc": "2026-12-28T13:30:07Z",
   "consecutive_failures": 0,
   "files_discovered": 5,
   "new_files_detected": 0,
   "new_files_parsed": 0,
   "last_new_file_utc": "2026-12-10T18:54:11Z",
-  "gemini_calls_this_run": 1,
+  "gemini_calls_this_run": 0,
   "fallback_urls_checked": [],
   "sources": {
     "page_319": {
@@ -30,10 +30,12 @@
     "web_search": {
       "ok": true,
       "rss_items_found": 2,
-      "new_articles_parsed": 1,
-      "events_found": 1,
+      "new_articles_parsed": 0,
+      "events_found": 0,
       "error": null,
-      "validation_warnings": [],
+      "validation_warnings": [
+        "google_news RSS error: 404 Client Error: Not Found for url: https://news.google.com/rss/search?q=BESCOM+(%22power+cut%22+OR+%22power+outage%22)+Bengaluru+when:7d&hl=en-IN&gl=IN&ceid=IN:en"
+      ],
       "skipped": false
     }
   },
